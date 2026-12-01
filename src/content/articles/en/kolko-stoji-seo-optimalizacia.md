@@ -50,7 +50,7 @@ If search demand in your field is small, monthly management makes little sense. 
 
 ## What is in the €99 audit
 
-The audit price is low because the scope is clearly defined: indexing, main technical errors, titles and meta descriptions, and a prioritised task list. Fixes based on the audit are billed hourly (€30/h) with an estimate upfront. Details are on the [services page](/en/services/).
+The audit price is low because the scope is clearly defined: indexing, main technical errors, titles and meta descriptions, and a prioritised task list. Fixes based on the audit are billed hourly (€30/h) with an estimate upfront. Details are on the [services page](/en/services/). How to judge another provider's offer and what an audit should include is covered in [SEO audit: what it includes, what it costs and how to judge an offer](/en/blog/seo-audit-co-obsahuje-cena/).
 
 ## What to watch out for
 

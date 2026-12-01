@@ -1,5 +1,6 @@
 ---
-title: "Slovenské platobné brány v 2026: GoPay, Stripe, Tatra Banka, ComGate"
+title: "Porovnanie platobných brán 2026: GoPay, Stripe, CardPay, ComGate"
+metaDescription: "Porovnanie platobných brán pre slovenský eshop: poplatky, WooCommerce integrácia, výplaty a refundy. GoPay, Stripe, CardPay a ComGate."
 date: 2026-04-22
 read: 7
 tags: ["WooCommerce", "Process"]

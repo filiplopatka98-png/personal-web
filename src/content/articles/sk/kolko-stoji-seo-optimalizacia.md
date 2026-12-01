@@ -50,7 +50,7 @@ Ak je vo vašom odbore malé hľadanie, mesačná správa nedáva zmysel. Stač�
 
 ## Čo je v audite za 99 €
 
-Cena za audit je nízka preto, že je rozsah jasne vymedzený: indexácia, hlavné technické chyby, tituly a metaopisy a zoznam úloh podľa priority. Opravy podľa auditu idú po hodinách (30 €/h) s odhadom vopred. Detaily sú v [ponuke služieb](/sluzby/).
+Cena za audit je nízka preto, že je rozsah jasne vymedzený: indexácia, hlavné technické chyby, tituly a metaopisy a zoznam úloh podľa priority. Opravy podľa auditu idú po hodinách (30 €/h) s odhadom vopred. Detaily sú v [ponuke služieb](/sluzby/). Ako posúdiť cudziu ponuku a čo má audit obsahovať, nájdeš v článku [SEO audit: čo obsahuje, koľko stojí a ako posúdiť ponuku](/blog/seo-audit-co-obsahuje-cena/).
 
 ## Na čo si dať pozor
 

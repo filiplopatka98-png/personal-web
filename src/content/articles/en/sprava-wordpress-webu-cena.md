@@ -1,10 +1,10 @@
 ---
-title: "WordPress Website Maintenance: Cost and What Should Be Included (2026)"
+title: "WordPress Maintenance Cost: Monthly Prices and What to Expect (2026)"
 date: 2026-11-25
 read: 6
 tags: ["WordPress", "Website maintenance", "Support"]
 excerpt: "What WordPress website maintenance costs in Slovakia, what should be in the price and what to ask before you give anyone access to your admin."
-metaDescription: "WordPress website maintenance: monthly cost, what the price should include (updates, backups, monitoring) and what to ask before you sign."
+metaDescription: "WordPress maintenance cost per month in Slovakia: typical prices (€30–160), what a plan should include and what to ask before you sign."
 featured: false
 faq:
   - q: "How much does WordPress website maintenance cost per month?"
