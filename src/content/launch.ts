@@ -62,6 +62,8 @@ export const ARTICLE_ALLOWLIST: string[] | null = [
   'en/webnode-vs-wordpress-pre-malu-firmu',
   'sk/sprava-wordpress-webu-cena',
   'en/sprava-wordpress-webu-cena',
+  'sk/oprava-wordpress-webu-postup-cena',
+  'en/oprava-wordpress-webu-postup-cena',
   'sk/seo-audit-co-obsahuje-cena',
   'en/seo-audit-co-obsahuje-cena',
   'sk/migracia-opencart-woocommerce-seo',
