@@ -151,6 +151,7 @@ Priamo z Woo adminu, bez problémov. Refund prebehne vzorovo do 24 hodín.
 - **Predvolená voľba:** Stripe. Najlepšie nástroje, rýchle výplaty, najľahšia vývojárska skúsenosť. Poplatky sú mierne vyššie, ale hodnotu za ne dostaneš.
 - **Lokálni klienti, ktorí chcú podporu po slovensky/česky:** ComGate alebo GoPay. ComGate má rýchlejšiu výplatu, GoPay je zaužívanejší.
 - **Eshop s vysokým obratom (nad €500k/rok) a účtom v Tatra banke:** CardPay sa vyplatí, sadzba 1,2 % pokryje aj ~€180/rok na mesačných poplatkoch.
+- **Chceš vedieť, koľko celý e-shop stojí?** Platobná brána je len jedna položka; rozpočet vrátane dopravy a fakturácie rozpisujem v článku [koľko stojí e-shop a web na Slovensku](/blog/kolko-stoji-web-eshop-2026/).
 - **Kombinácia:** Stripe (predvolený) + GoPay (pre tých, čo preferujú „lokálnu“ bránu). Woo to umožňuje natívne — zákazník si vyberá pri pokladni.
 
 ## Slabé miesta, o ktorých sa nehovorí

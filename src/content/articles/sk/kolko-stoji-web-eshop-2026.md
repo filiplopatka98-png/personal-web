@@ -1,7 +1,7 @@
 ---
 title: "Tvorba eshopu a webu: cena na Slovensku (2026)"
 date: 2026-08-08
-updated: 2026-11-17
+updated: 2026-12-03
 read: 7
 tags: ["Process"]
 excerpt: "Orientačne: firemný web od 390 €, e-shop na WooCommerce od 1 490 €, zrýchlenie existujúceho webu od 390 €. Cenu neurčuje počet stránok, ale rozsah funkcií a integrácií."
@@ -18,6 +18,8 @@ faq:
     a: "Najviac váži rozsah funkcií (správa obsahu, viacjazyčnosť, e-shop), počet a náročnosť integrácií (platobné brány, ERP, fakturácia) a miera dizajnu na mieru. Až potom nasleduje počet podstránok."
   - q: "Koľko stojí tvorba eshopu na mieru?"
     a: "Eshop na WooCommerce na mieru sa u mňa začína od 1 490 € a realizácia trvá 4 – 8 týždňov. Konečná cena závisí od počtu produktov, platobných brán, dopravy a napojení na sklad či účtovníctvo."
+  - q: "Koľko stojí e-shop na WordPresse (WooCommerce)?"
+    a: "E-shop na WooCommerce sa u mňa začína od 1 490 € vrátane platobnej brány, dopravy a napojenia na fakturáciu, realizácia trvá 4 – 8 týždňov. Cena rastie s počtom produktov a integrácií (sklad, účtovníctvo, dopravcovia). Údržba e-shopu je od 79 € mesačne."
   - q: "Koľko stojí vytvorenie eshopu?"
     a: "Vytvorenie eshopu sa začína od 1 490 € vrátane platobnej brány, dopravy a napojenia na fakturáciu. Firemný web bez eshopu je lacnejší, od 390 €."
 ---
@@ -42,7 +44,7 @@ Skok z 390 € (firemný web) na 1 490 € (e-shop) je skok v komplexnosti. Fire
 
 Konkrétne: platobná brána musí byť napojená a otestovaná (vrátane zlyhanej platby či vrátenia tovaru), sklad musí mať aktuálne stavy, aby ste nepredávali niečo, čo nemáte, a objednávka musí byť odladená tak, aby ľudí neodrádzala — o úpravách, ktoré reálne zvyšujú počet objednávok, píšem v [samostatnom článku](/blog/checkout-konvertuje-9-uprav/). K tomu pribúda počet produktov: e-shop s 50 produktmi je jednoduchší než e-shop s 5 000 produktmi, kde treba riešiť import, kategórie, filtre a rýchlosť pri veľkom katalógu.
 
-## Konkrétne čísla
+## Koľko stojí e-shop a web: konkrétne čísla (2026)
 
 Toto sú moje balíky — ceny „od“, od ktorých sa dá odraziť pri plánovaní rozpočtu:
 

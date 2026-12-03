@@ -155,6 +155,8 @@ Ak chceš ísť preč z WordPressu úplne (povedzme na Medusa.js), CSV export fu
 - Viacjazyčný storefront so silným SEO v každom jazyku.
 - Máš vývojára alebo agentúru, ktorá WordPress pozná.
 
+Koľko e-shop na WooCommerce vychádza, rozpisujem v článku [koľko stojí e-shop a web na Slovensku](/blog/kolko-stoji-web-eshop-2026/).
+
 ## Pre ktorú platformu sa rozhodne väčšina mojich klientov
 
 Za posledné 2 roky som nasadil ~14 SK eshopov. **WooCommerce 11×, Shopify 3×.** Tie tri Shopify projekty boli: 1) founder z USA so slovenskou pobočkou, 2) startup so 6-týždňovým launch deadlinom, 3) klient, ktorý chcel **čo najmenej** technického zápasu (a akceptoval +2,5 tis. EUR ročne).

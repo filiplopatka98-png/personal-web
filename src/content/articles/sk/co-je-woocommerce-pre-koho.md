@@ -11,7 +11,7 @@ faq:
     a: "WooCommerce je open-source plugin pre WordPress, ktorý z webu urobí e-shop: produkty, košík, pokladňa, objednávky, dane a doprava. Samotný plugin je bezplatný, platíš za hosting, doménu, tému a prípadné rozšírenia."
   - q: "Je WooCommerce zadarmo?"
     a: "Plugin áno, prevádzka nie. Rátaj s hostingom, doménou, SSL, platobnou bránou (poplatky z transakcií), prípadnými platenými rozšíreniami a so službami na údržbu a aktualizácie."
-  - q: "Hodí sa WooCommerce pre malý e-shop?"
+  - q: "Je WooCommerce vhodný pre malý e-shop?"
     a: "Áno, ak chceš mať e-shop pod kontrolou a prepojený s obsahovým webom alebo blogom. Ak nechceš nič spravovať a stačí ti štandardný predaj, môže byť jednoduchšia prenajatá platforma."
   - q: "Zvládne WooCommerce veľký e-shop?"
     a: "Áno, ale vyžaduje kvalitné hostovanie, rozumný počet pluginov a správne nastavenú cache. Pri tisíckach produktov a objednávok treba riešiť výkon vyhľadávania, filtrov a databázy."
