@@ -68,6 +68,8 @@ export const ARTICLE_ALLOWLIST: string[] | null = [
   'en/seo-audit-co-obsahuje-cena',
   'sk/migracia-opencart-woocommerce-seo',
   'en/migracia-opencart-woocommerce-seo',
+  'sk/zrychlenie-webu-cena-co-je-v-cene',
+  'en/zrychlenie-webu-cena-co-je-v-cene',
 ];
 
 /** Je článok (id `sk/slug` / `en/slug`) na webe? Bez allowlistu áno každý. */
