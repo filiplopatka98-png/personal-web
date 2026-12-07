@@ -26,13 +26,13 @@ process:
     desc: "Wireframy, mobile-first prototyp s portfóliom rozdeleným podľa kategórií (rodinné domy, reštaurácie, garáže) a kontaktným formulárom v dosahu."
   - title: "Build"
     duration: "9 dní"
-    desc: "Custom WordPress theme, ACF polia pre realizácie s pred/po galériami, Contact Form 7 napojený na e-mail klienta."
+    desc: "WordPress na téme Impreza s builderom WPBakery, ACF polia pre realizácie s pred/po galériami, Contact Form 7 napojený na e-mail klienta."
   - title: "Launch"
     duration: "1 deň"
     desc: "Produkčné nasadenie, Search Console, GA4, sitemap, technický SEO audit."
   - title: "Optimalizácia rýchlosti"
     duration: "2 dni"
-    desc: "Lazy-loading galérií, image compression do WebP, server caching — výsledné LCP pod 1.5s."
+    desc: "Lazy-loading galérií, kompresia obrázkov a serverová cache."
 stack:
   - "WordPress"
   - "Custom theme"
@@ -49,3 +49,9 @@ Firemný web pre stavebnú spoločnosť so zameraním na výstavbu, rekonštrukc
 Portfolio je rozdelené podľa kategórií (rodinné domy, reštaurácie, garáže) s pred/po galériami. Lokálne SEO cielenie pre stavebné dopyty v regióne.
 
 Build trval 3 týždne, web odvtedy **stále aktívne spravujem** — pridávanie nových realizácií, plugin updates, drobné UX úpravy podľa feedbacku z analytics.
+
+### 2026: ten istý web, nový základ
+
+Po roku sme web Profi House presunuli z hotovej témy a buildera na vlastnú WordPress tému. Pre návštevníka sa nezmenilo nič: rovnaký dizajn, rovnaké texty, rovnaké adresy, takže si Google ani klienti nemuseli na nič zvykať odznova. Zmenilo sa to, čo nevidno: obsah webu sa upravuje v prehľadných poliach, obrázky sa ukladajú v úspornom formáte WebP a v Google testoch kvality, prístupnosti a SEO má úvodná stránka 100 bodov.
+
+Dôvod: menej kódu navyše, jednoduchšia údržba a web, ktorý sa dá ďalej rozvíjať bez závislosti od buildera.

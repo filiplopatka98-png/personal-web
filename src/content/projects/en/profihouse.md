@@ -26,13 +26,13 @@ process:
     desc: "Wireframes, mobile-first prototype with portfolio split by category (family houses, restaurants, garages) and a free-consultation form within reach."
   - title: "Build"
     duration: "9 days"
-    desc: "Custom WordPress theme, ACF fields for projects with before/after galleries, Contact Form 7 wired to the client's inbox."
+    desc: "WordPress on the Impreza theme with the WPBakery builder, ACF fields for projects with before/after galleries, Contact Form 7 wired to the client's inbox."
   - title: "Launch"
     duration: "1 day"
     desc: "Production deployment, Search Console, GA4, sitemap, technical SEO audit."
   - title: "Speed optimization"
     duration: "2 days"
-    desc: "Gallery lazy-loading, WebP image compression, server caching — final LCP under 1.5s."
+    desc: "Gallery lazy-loading, image compression and server caching."
 stack:
   - "WordPress"
   - "Custom theme"
@@ -49,3 +49,9 @@ Business website for a construction company specializing in new builds, renovati
 Portfolio is organized by category (family houses, restaurants, garages) with before/after galleries. Local SEO targeted at regional construction inquiries.
 
 Build took 3 weeks, and I've been **actively maintaining the site since** — adding new project entries, plugin updates, small UX tweaks based on analytics feedback.
+
+### 2026: the same website, a new foundation
+
+A year in, we moved the Profi House website from an off-the-shelf theme and page builder to a custom WordPress theme. For visitors nothing changed: the same design, the same copy, the same URLs, so neither Google nor customers had to get used to anything new. What changed is what you don't see: content is edited in clear, structured fields, images are stored in the lightweight WebP format, and the homepage scores 100 in Google's best-practices, accessibility and SEO tests.
+
+The reason: less extra code, simpler maintenance and a website that can keep growing without depending on a page builder.
