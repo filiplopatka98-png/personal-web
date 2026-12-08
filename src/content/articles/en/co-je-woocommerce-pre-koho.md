@@ -58,7 +58,7 @@ For a store with a larger catalogue it is often the sensible route, provided it 
 
 ## Who should look elsewhere
 
-- **You don't want to deal with the technical side at all** and have nobody to manage it. For simple selling a hosted platform (for example Shoptet or Shopify) may be better, since the provider handles upkeep.
+- **You don't want to deal with the technical side at all** and have nobody to manage it. For simple selling a hosted platform (for example Shoptet or Shopify) may be better, since the provider handles upkeep. See how Shoptet and WooCommerce plans compare, and which store each fits, in [Shoptet or WooCommerce](/en/blog/shoptet-alebo-woocommerce/).
 - **You want to launch in a few days** with a ready-made template and configure nothing.
 - **You have few products and a minimal maintenance budget.** Then also read the [WooCommerce vs Shopify comparison](/en/blog/woocommerce-vs-shopify/) to see the difference in cost and flexibility.
 

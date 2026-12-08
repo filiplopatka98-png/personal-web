@@ -73,6 +73,8 @@ If you have a small static site that you change once a year and your hosting bac
 
 Paid maintenance pays off where the site brings enquiries or sales, has many plugins or is a store. There a single bad update is counted in lost orders, not minutes.
 
+Not sure whether to run your own WordPress or stay on a builder? See [Webnode vs. WordPress for a Small Business](/en/blog/webnode-vs-wordpress-pre-malu-firmu/).
+
 ## Want to know what state your site is in?
 
 I will look at the site, we will go through what needs updating and whether regular maintenance makes sense or a one-off update is enough. The site review is free. If you are deciding what kind of site you need in the first place, the article [WordPress or a custom-built site](/en/blog/wordpress-alebo-web-na-mieru/) will help. Services and prices are on the [services page](/en/services/).

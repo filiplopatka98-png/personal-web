@@ -58,7 +58,7 @@ Pri e-shope s väčším katalógom je to často najrozumnejšia cesta, ak sa po
 
 ## Pre koho radšej nie
 
-- **Nechceš sa o technickú stránku starať vôbec** a nemáš nikoho, kto by ju spravoval. Pre jednoduchý predaj môže byť lepšia prenajatá platforma (napríklad Shoptet či Shopify), kde údržbu rieši poskytovateľ.
+- **Nechceš sa o technickú stránku starať vôbec** a nemáš nikoho, kto by ju spravoval. Pre jednoduchý predaj môže byť lepšia prenajatá platforma (napríklad Shoptet či Shopify), kde údržbu rieši poskytovateľ. Konkrétne tarify Shoptetu a WooCommerce a pre aký e-shop sa ktorý hodí som porovnal v článku [Shoptet alebo WooCommerce](/blog/shoptet-alebo-woocommerce/).
 - **Chceš e-shop spustiť o pár dní** s hotovou šablónou a nič nenastavovať.
 - **Máš malé množstvo produktov a minimálny rozpočet na údržbu.** Vtedy pozri aj [porovnanie WooCommerce a Shopify](/blog/woocommerce-vs-shopify/), aby si videl rozdiel v nákladoch a flexibilite.
 

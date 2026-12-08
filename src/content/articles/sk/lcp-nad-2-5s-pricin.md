@@ -135,3 +135,5 @@ export default function Hero() {
 4. Identifikuj jednu z týchto siedmich príčin a oprav ju. Otestuj. Ďalšia.
 
 Najlepší LCP fix je často kombinácia 2–3 z nich: hero `fetchpriority` + WebP + page cache. To spravidla stačí na presun z „Poor" do „Good" za pár hodín práce.
+
+Ak hľadáš, čo zrýchlenie zvyčajne stojí a ako porovnať ponuky, pozri [Koľko stojí zrýchlenie webu](/blog/zrychlenie-webu-cena-co-je-v-cene/).

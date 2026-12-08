@@ -73,6 +73,8 @@ Ak máš malý statický web, ktorý meníš raz za rok, a hosting ti zálohuje 
 
 Platená správa sa oplatí tam, kde web prináša dopyty alebo predaje, má viac pluginov alebo je to e-shop. Tam sa jeden zlý update ráta v stratených objednávkach, nie v minútach.
 
+Zvažuješ, či sa oplatí vlastný WordPress, alebo ostať na builderi? Pozri [Webnode vs. WordPress pre malú firmu](/blog/webnode-vs-wordpress-pre-malu-firmu/).
+
 ## Chceš vedieť, v akom stave je tvoj web?
 
 Pozriem sa na web, povieme si, čo treba aktualizovať a či má zmysel pravidelná správa alebo stačí jednorazová aktualizácia. Posúdenie webu je bezplatné. Ak sa rozhoduješ, aký web vlastne potrebuješ, pomôže ti článok [WordPress alebo web na mieru](/blog/wordpress-alebo-web-na-mieru/). Služby a ceny sú v [ponuke služieb](/sluzby/).

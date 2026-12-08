@@ -66,3 +66,5 @@ What is usually not included: custom copywriting (you typically supply it, or it
 A 30-minute [intro call](/en/blog/discovery-call-30-minut/) is usually enough. Not sure whether you need a new site or just fixes? Start with a [free website check](/en/brief/?typ=audit).
 
 The full overview of packages is on the [services page](/en/services/).
+
+If you only need a simple brochure site, the builder-versus-WordPress comparison is in [Webnode vs. WordPress for a Small Business](/en/blog/webnode-vs-wordpress-pre-malu-firmu/).

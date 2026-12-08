@@ -60,4 +60,4 @@ Pri e-shope natur-life.sk (WooCommerce) som skóre detailu produktu na mobile po
 
 ## Chceš vedieť, kde si na tom?
 
-Základný SEO audit malého webu (do približne 10 stránok) robím za **99 €**: indexácia, technické chyby vrátane rýchlosti, tituly a metaopisy a prioritizovaný zoznam úloh. Samotné zrýchlenie webu alebo e-shopu je od 390 € podľa auditu, viac v článku [Koľko stojí web a e-shop](/blog/kolko-stoji-web-eshop-2026/) a v [ponuke služieb](/sluzby/). Ak začínaš, pozri najprv [návod na SEO optimalizáciu](/blog/seo-optimalizacia-webu-navod/).
+Základný SEO audit malého webu (do približne 10 stránok) robím za **99 €**: indexácia, technické chyby vrátane rýchlosti, tituly a metaopisy a prioritizovaný zoznam úloh. Samotné zrýchlenie webu alebo e-shopu je od 390 € podľa auditu, viac v článku [Koľko stojí web a e-shop](/blog/kolko-stoji-web-eshop-2026/) a v [ponuke služieb](/sluzby/). Ak začínaš, pozri najprv [návod na SEO optimalizáciu](/blog/seo-optimalizacia-webu-navod/). Ako posúdiť ponuku na zrýchlenie a čo má byť v cene, rozoberám v článku [Koľko stojí zrýchlenie webu](/blog/zrychlenie-webu-cena-co-je-v-cene/).

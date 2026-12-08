@@ -135,3 +135,5 @@ export default function Hero() {
 4. Identify one of these seven causes and fix it. Test. Next one.
 
 The best LCP fix is often a combination of 2–3 of these: hero `fetchpriority` + WebP + page cache. That's usually enough to move from "Poor" to "Good" in a couple of hours of work.
+
+For what a speed-up typically costs and how to compare offers, see [Website Speed Optimisation Cost](/en/blog/zrychlenie-webu-cena-co-je-v-cene/).

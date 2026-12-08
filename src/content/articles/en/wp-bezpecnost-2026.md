@@ -192,6 +192,8 @@ URL: *example.com/xmlrpc.php
 Settings: Block (or JS Challenge)
 ```
 
+If the site is already down or shows a critical error, the step-by-step fix is in [WordPress Site Repair](/en/blog/oprava-wordpress-webu-postup-cena/).
+
 ## TL;DR
 
 Six measures, ordered by return on effort:

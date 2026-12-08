@@ -86,3 +86,5 @@ Ak si nie ste istí, či potrebujete nový web, alebo len opraviť ten súčasn�
 Pred hovorom sa oplatí mať pripravené tri veci: rozpočtový rámec (aj orientačný), zoznam funkcií „musí mať“ oddelený od „bolo by fajn“ a príklady webov, ktoré sa vám páčia. Čím konkrétnejšie zadanie, tým presnejšia a rýchlejšia ponuka.
 
 Kompletný prehľad balíkov nájdete na [stránke služieb](/sluzby/).
+
+Ak potrebuješ len jednoduchú vizitku, porovnanie predplatného buildera a WordPressu je v článku [Webnode vs. WordPress pre malú firmu](/blog/webnode-vs-wordpress-pre-malu-firmu/).

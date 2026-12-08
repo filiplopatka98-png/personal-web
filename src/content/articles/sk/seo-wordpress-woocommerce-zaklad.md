@@ -65,4 +65,4 @@ Po úprave sleduj v Search Console počet indexovaných adries, zobrazenia a CTR
 
 ## Chceš to prejsť na svojom e-shope?
 
-Základný SEO audit malého webu (do približne 10 stránok) robím za **99 €**: indexácia, technické chyby, tituly a metaopisy a prioritizovaný zoznam úloh. Opravy podľa auditu po hodinách (30 €/h) s odhadom vopred, e-shopy s väčším katalógom na ponuku. Ceny sú v [ponuke služieb](/sluzby/) a súvisiace náklady v článku [Koľko stojí SEO optimalizácia](/blog/kolko-stoji-seo-optimalizacia/).
+Základný SEO audit malého webu (do približne 10 stránok) robím za **99 €**: indexácia, technické chyby, tituly a metaopisy a prioritizovaný zoznam úloh. Opravy podľa auditu po hodinách (30 €/h) s odhadom vopred, e-shopy s väčším katalógom na ponuku. Ceny sú v [ponuke služieb](/sluzby/) a súvisiace náklady v článku [Koľko stojí SEO optimalizácia](/blog/kolko-stoji-seo-optimalizacia/). Čo audit obsahuje a ako posúdiť cudziu ponuku, je v článku [SEO audit: čo obsahuje a koľko stojí](/blog/seo-audit-co-obsahuje-cena/).

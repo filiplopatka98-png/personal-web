@@ -65,4 +65,4 @@ After a change, watch the number of indexed URLs, impressions and CTR in Search 
 
 ## Want to go through your own store?
 
-I do a basic SEO audit of a small website (up to about 10 pages) for **€99**: indexing, technical errors, titles and meta descriptions and a prioritised task list. Fixes based on the audit are billed hourly (€30/h) with an estimate upfront; stores with a larger catalogue are quoted. Prices are on the [services page](/en/services/) and related costs in [How much SEO costs](/en/blog/kolko-stoji-seo-optimalizacia/).
+I do a basic SEO audit of a small website (up to about 10 pages) for **€99**: indexing, technical errors, titles and meta descriptions and a prioritised task list. Fixes based on the audit are billed hourly (€30/h) with an estimate upfront; stores with a larger catalogue are quoted. Prices are on the [services page](/en/services/) and related costs in [How much SEO costs](/en/blog/kolko-stoji-seo-optimalizacia/). What an audit includes and how to judge an offer: [SEO Audit: What It Includes, What It Costs](/en/blog/seo-audit-co-obsahuje-cena/).

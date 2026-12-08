@@ -192,6 +192,8 @@ URL: *example.com/xmlrpc.php
 Settings: Block (alebo JS Challenge)
 ```
 
+Keď už web spadol alebo ukazuje kritickú chybu, postup krok za krokom je v článku [Oprava WordPress webu](/blog/oprava-wordpress-webu-postup-cena/).
+
 ## TL;DR
 
 Šesť opatrení v poradí podľa návratnosti:

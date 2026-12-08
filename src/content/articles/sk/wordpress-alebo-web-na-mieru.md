@@ -67,6 +67,8 @@ Táto kombinácia dáva zmysel, keď potrebuješ oboje naraz — jednoduchú edi
 
 Kľúčové slovo je „trade-off“ — pri WordPress-e platíš neskôr časom (pomalšie zmeny pri raste, väčšia údržba pluginov), pri custom riešení platíš vopred (vyššia vstupná investícia, každá zmena obsahu ide cez vývojára, pokiaľ si nedorobíš vlastný CMS vrstvu).
 
+Ak váhaš skôr medzi WordPressom a hotovým builderom, porovnanie je v článku [Webnode vs. WordPress pre malú firmu](/blog/webnode-vs-wordpress-pre-malu-firmu/).
+
 ## Vyberaj podľa cieľa, nie podľa módy
 
 Headless a „web na mieru“ dnes znejú sexy — pôsobia moderne, technicky vyspelo. Ale sexy nie je dôvod na výber architektúry. Ak máš firemný web s desiatimi podstránkami, blogom a chceš si sám meniť texty, headless ti nepridá nič, za čo by si sa mal preplácať — len pridá zložitosť a vyššiu cenu bez reálneho benefitu.

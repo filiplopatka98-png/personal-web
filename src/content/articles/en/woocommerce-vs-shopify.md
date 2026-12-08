@@ -159,6 +159,8 @@ If you want to leave WordPress entirely (say, for Medusa.js), CSV export works t
 
 Over the last 2 years I've launched ~14 SK stores. **WooCommerce 11×, Shopify 3×.** Those three Shopify projects were: 1) a US founder with a Slovak branch, 2) a startup with a 6-week launch deadline, 3) a client who wanted **as little** technical wrestling as possible (and accepted +2.5k EUR per year for it).
 
+If it is a Slovak store and you are choosing between Shoptet and WooCommerce, read [Shoptet or WooCommerce](/en/blog/shoptet-alebo-woocommerce/).
+
 ## TL;DR
 
 For a small SK store on a budget, Woo wins the 3-year TCO by ~10k EUR, plus SK/CZ localization, payment gateways, and exit cost. Shopify wins on setup speed, polished UX, and maintenance. Recommend Shopify only when the founder explicitly has no dev support and wants to pay extra for convenience. Otherwise, Woo.

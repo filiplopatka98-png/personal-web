@@ -67,6 +67,8 @@ Neither option is universally "better." Here's a quick rundown of where each one
 
 The key word is "trade-off" — with WordPress you pay later, over time (slower changes as you grow, more plugin upkeep); with a custom build you pay upfront (higher initial investment, and every content change goes through a developer unless you build your own CMS layer on top).
 
+If you are choosing between WordPress and a ready-made builder, see [Webnode vs. WordPress for a Small Business](/en/blog/webnode-vs-wordpress-pre-malu-firmu/).
+
 ## Choose based on the goal, not the trend
 
 Headless and "custom-built" sound sexy right now — modern, technically sophisticated. But sexy isn't a reason to pick an architecture. If you have a company website with ten subpages, a blog, and you want to edit copy yourself, headless doesn't add anything worth paying extra for — it just adds complexity and cost without a real benefit.
