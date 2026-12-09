@@ -52,7 +52,13 @@ Porovnanie v Google PageSpeed Insights, medián z troch meraní každého webu:
 - dostupnosť: 85 → 100
 - SEO a osvedčené postupy nového webu: 100
 
-Sú to laboratórne čísla; dáta od skutočných návštevníkov doplním, keď ich nazbiera Search Console.
+Sú to laboratórne čísla, merané 12. 11. 2026.
+
+### Prvých 30 dní
+
+Za prvý mesiac (5. 11. – 5. 12. 2026) sa web zobrazil vo výsledkoch Googlu 99-krát a priniesol 11 kliknutí. Priemerná pozícia je 3,6 — web sa ukazuje na prvej strane aj pri všeobecných hľadaniach ako „čistiareň kobercov“ či „upratovacie služby“, nielen pri názve firmy.
+
+Návštevníci z webu klikali najmä priamo na telefón a e-mail; cez formulár za prvý mesiac dopyt neprišiel. Je to štart nového webu — Google ho ešte len spoznáva. Čísla po 90 dňoch doplním začiatkom februára.
 
 ### Čo hovorí klient
 

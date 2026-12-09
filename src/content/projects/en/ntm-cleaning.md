@@ -52,7 +52,13 @@ Comparison in Google PageSpeed Insights, median of three runs per site:
 - accessibility: 85 → 100
 - SEO and best practices of the new site: 100
 
-These are lab numbers; I will add data from real visitors once Search Console has collected it.
+These are lab numbers, measured on 12 November 2026.
+
+### The first 30 days
+
+In its first month (5 November – 5 December 2026) the site appeared in Google results 99 times and brought 11 clicks. Its average position is 3.6, so it shows on the first page for general searches such as “carpet cleaning” or “cleaning services”, not only for the company name.
+
+Visitors mostly clicked straight on the phone number and e-mail; no request came through the form in the first month. This is the start of a new site and Google is still getting to know it. I will add the 90-day numbers in early February.
 
 ### What the client says
 
