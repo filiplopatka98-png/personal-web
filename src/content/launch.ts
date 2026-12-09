@@ -8,6 +8,7 @@
  * OBNOVENIE CELÉHO BLOGU: nastav `ARTICLE_ALLOWLIST = null` (alebo prázdne pole).
  */
 export const ARTICLE_ALLOWLIST: string[] | null = [
+  'sk/import-xml-feed-dodavatela-woocommerce', 'en/import-xml-feed-dodavatela-woocommerce',
   'sk/shoptet-alebo-woocommerce', 'en/shoptet-alebo-woocommerce',
   'sk/checkout-konvertuje-9-uprav',
   'sk/lcp-nad-2-5s-pricin',
