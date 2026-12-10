@@ -6,7 +6,7 @@ tags: ["SEO"]
 excerpt: "Praktický návod na SEO optimalizáciu webu pre firmy: indexácia, technický základ, kľúčové slová a obsah. Poradie krokov, ktoré ušetrí čas aj peniaze."
 metaDescription: "SEO optimalizácia návod: ako na to krok za krokom. Indexácia, technický základ, kľúčové slová, obsah a odkazy. Prejdi si 7 krokov na svojom webe."
 featured: false
-updated: 2026-11-26
+updated: 2026-12-10
 faq:
   - q: "Ako na SEO, keď s tým začínam?"
     a: "Najprv over v Search Console, že Google web vidí. Potom technický základ a až potom články."
@@ -58,7 +58,11 @@ Z každého nového článku daj odkaz na súvisiacu službu a naopak. Pomáha t
 
 ## 7. Meraj a upravuj
 
-Po 4 až 6 týždňoch pozri v Search Console dotazy s veľa zobrazeniami a nízkym CTR. Tam uprav title a metaopis. Je to najlacnejšia úprava, ktorá často prinesie najviac klikov.
+Po 4 až 6 týždňoch pozri v Search Console dotazy s veľa zobrazeniami a nízkym CTR. Tam uprav title a metaopis. Je to najlacnejšia úprava, ktorá často prinesie najviac klikov. Ak chceš web nechať skontrolovať niekým iným, pozri, [čo má SEO audit obsahovať a koľko stojí](/blog/seo-audit-co-obsahuje-cena/).
+
+## Optimalizácia webu: SEO je len jedna časť
+
+Keď firma hľadá „optimalizáciu webu“, často myslí dve rôzne veci: viditeľnosť v Google (SEO) a rýchlosť načítania. Riešia sa v inom poradí. Najprv over, že Google web vidí (krok 1), potom opravuj to, čo web spomaľuje. Čo z rýchlosti naozaj ovplyvňuje poradie, rozoberám v článku [Rýchlosť webu a SEO](/blog/seo-rychlost-webu-poradie/), a ako posúdiť ponuku na zrýchlenie, v článku [Koľko stojí zrýchlenie webu](/blog/zrychlenie-webu-cena-co-je-v-cene/).
 
 ## Chceš to prejsť s niekým?
 

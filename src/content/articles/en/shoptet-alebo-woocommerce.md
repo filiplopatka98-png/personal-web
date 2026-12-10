@@ -64,7 +64,7 @@ WooCommerce is open source. If the store has an unusual requirement (custom pric
 
 ## Data and leaving
 
-According to the price list Shoptet offers bulk data imports and exports, and data coming from another solution is imported as CSV, XML or XLSX. With WooCommerce the database and files sit on your own hosting, so you can move them anywhere.
+According to the price list Shoptet offers bulk data imports and exports, and data coming from another solution is imported as CSV, XML or XLSX. With WooCommerce the database and files sit on your own hosting, so you can move them anywhere. If you take products from a supplier's XML feed, the WooCommerce setup is described in [Importing a Supplier's XML Feed into WooCommerce](/en/blog/import-xml-feed-dodavatela-woocommerce/).
 
 In any move, though, something trickier than products is at stake: **old URLs**. When they change, they must be redirected, otherwise the store loses its search rankings. How I handled this when moving from OpenCart to WooCommerce is in [Moving from OpenCart to WooCommerce without losing SEO](/en/blog/migracia-opencart-woocommerce-seo/).
 

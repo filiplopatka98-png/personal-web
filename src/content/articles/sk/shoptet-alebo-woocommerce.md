@@ -64,7 +64,7 @@ WooCommerce je otvorený kód. Ak má e-shop nezvyčajnú požiadavku (vlastný 
 
 ## Dáta a odchod
 
-Shoptet má podľa cenníka hromadné importy a exporty dát a dáta sa pri prechode z iného riešenia importujú v CSV, XML alebo XLSX. Pri WooCommerce máš databázu a súbory na vlastnom hostingu, takže ich presunieš kamkoľvek.
+Shoptet má podľa cenníka hromadné importy a exporty dát a dáta sa pri prechode z iného riešenia importujú v CSV, XML alebo XLSX. Pri WooCommerce máš databázu a súbory na vlastnom hostingu, takže ich presunieš kamkoľvek. Ak produkty preberáš od dodávateľa z XML feedu, postup pre WooCommerce je v článku [Import XML feedu dodávateľa do WooCommerce](/blog/import-xml-feed-dodavatela-woocommerce/).
 
 Pri akomkoľvek presune je ale zradnejšie niečo iné než produkty: **staré adresy**. Keď sa zmenia, treba ich presmerovať, inak e-shop stratí pozície vo vyhľadávaní. Ako som to riešil pri prechode z OpenCartu na WooCommerce, popisujem v článku [Prechod z OpenCartu na WooCommerce bez straty SEO](/blog/migracia-opencart-woocommerce-seo/).
 

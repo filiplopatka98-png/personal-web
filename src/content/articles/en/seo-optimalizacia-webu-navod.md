@@ -6,7 +6,7 @@ tags: ["SEO"]
 excerpt: "A practical guide to SEO for business websites: indexing, technical basics, keywords and content. The order of steps that saves time and money."
 metaDescription: "SEO optimization guide: how to do it step by step. Indexing, technical basics, keywords, content and links. Run through 7 steps on your own site."
 featured: false
-updated: 2026-11-26
+updated: 2026-12-10
 faq:
   - q: "How do I do SEO when I'm just starting?"
     a: "First check in Search Console that Google can see your site. Then the technical foundation, and only then articles."
@@ -58,7 +58,11 @@ Link every new article to a related service and back. It helps Google understand
 
 ## 7. Measure and adjust
 
-After 4 to 6 weeks, look in Search Console at queries with many impressions and a low CTR. Rewrite the title and meta description there. It is the cheapest change that often brings the most clicks.
+After 4 to 6 weeks, look in Search Console at queries with many impressions and a low CTR. Rewrite the title and meta description there. It is the cheapest change that often brings the most clicks. If you would rather have someone else review the site, see [what an SEO audit should include and what it costs](/en/blog/seo-audit-co-obsahuje-cena/).
+
+## Website optimization: SEO is only one part
+
+When a company searches for "website optimization", it often means two different things: visibility in Google (SEO) and load speed. They are fixed in a different order. First check that Google can see the site (step 1), then fix what slows it down. What speed really changes in rankings is covered in [Website speed and SEO](/en/blog/seo-rychlost-webu-poradie/), and how to judge a speed-up quote in [How much does speeding up a website cost](/en/blog/zrychlenie-webu-cena-co-je-v-cene/).
 
 ## Want to go through it with someone?
 

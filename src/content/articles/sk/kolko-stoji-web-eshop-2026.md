@@ -42,7 +42,7 @@ Najčastejší omyl pri odhadovaní ceny je počítať podstránky. V praxi na c
 
 Skok z 390 € (firemný web) na 1 490 € (e-shop) je skok v komplexnosti. Firemný web má v podstate jeden typ obsahu: stránky a články. E-shop má navyše celý transakčný tok, ktorý musí fungovať bezchybne, lebo tam tečú peniaze vašich zákazníkov.
 
-Konkrétne: platobná brána musí byť napojená a otestovaná (vrátane zlyhanej platby či vrátenia tovaru), sklad musí mať aktuálne stavy, aby ste nepredávali niečo, čo nemáte, a objednávka musí byť odladená tak, aby ľudí neodrádzala — o úpravách, ktoré reálne zvyšujú počet objednávok, píšem v [samostatnom článku](/blog/checkout-konvertuje-9-uprav/). K tomu pribúda počet produktov: e-shop s 50 produktmi je jednoduchší než e-shop s 5 000 produktmi, kde treba riešiť import, kategórie, filtre a rýchlosť pri veľkom katalógu.
+Konkrétne: platobná brána musí byť napojená a otestovaná (vrátane zlyhanej platby či vrátenia tovaru), sklad musí mať aktuálne stavy, aby ste nepredávali niečo, čo nemáte, a objednávka musí byť odladená tak, aby ľudí neodrádzala — o úpravách, ktoré reálne zvyšujú počet objednávok, píšem v [samostatnom článku](/blog/checkout-konvertuje-9-uprav/). K tomu pribúda počet produktov: e-shop s 50 produktmi je jednoduchší než e-shop s 5 000 produktmi, kde treba riešiť [import produktov z feedu dodávateľa](/blog/import-xml-feed-dodavatela-woocommerce/), kategórie, filtre a rýchlosť pri veľkom katalógu.
 
 ## Koľko stojí e-shop a web: konkrétne čísla (2026)
 

@@ -26,7 +26,7 @@ As a rough guide: building a WooCommerce store costs from €1,490, a company we
 
 ## What drives the price (not page count)
 
-**Scope and features.** A simple company site costs less than one with bookings, multiple languages or a customer area. A store with variants, coupons and shipping rules is a different league from a small catalogue.
+**Scope and features.** A simple company site costs less than one with bookings, multiple languages or a customer area. A store with variants, coupons and shipping rules is a different league from a small catalogue. If products come from a supplier's XML feed, see [Importing a Supplier's XML Feed into WooCommerce](/en/blog/import-xml-feed-dodavatela-woocommerce/).
 
 **Custom theme vs. page builder.** I build on a custom WordPress theme without heavy page builders. The result is faster, original and ranks better on Google — and you still manage content yourself.
 

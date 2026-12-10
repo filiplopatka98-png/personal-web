@@ -1,11 +1,12 @@
 ---
-title: "SEO audit: čo obsahuje, koľko stojí a ako posúdiť ponuku (2026)"
+title: "SEO audit cena 2026: čo obsahuje a ako posúdiť ponuku"
 date: 2026-11-27
 read: 6
 tags: ["SEO"]
 excerpt: "Čo má SEO audit obsahovať, koľko stojí na Slovensku a ako rozlíšiť poriadny audit od exportu z nástroja. Plus 30-minútová kontrola v Search Console zadarmo."
-metaDescription: "SEO audit: čo musí obsahovať, ceny na Slovensku (100 až 250 €) a ako poznať poriadny audit. Plus kontrola vlastného webu v Search Console za 30 minút."
+metaDescription: "SEO audit cena na Slovensku: 100 až 250 €. Čo musí obsahovať a ako poznať poriadny audit. Môj audit malého webu od 99 €, základná kontrola zadarmo."
 featured: false
+updated: 2026-12-10
 faq:
   - q: "Čo má obsahovať SEO audit?"
     a: "Minimálne indexáciu (ktoré stránky Google vidí a ktoré nie a prečo), technické chyby, tituly a metaopisy, vnútorné odkazy a zoznam úloh zoradený podľa dopadu. Ak výstup nemá konkrétne adresy a poradie krokov, je to len export z nástroja."
