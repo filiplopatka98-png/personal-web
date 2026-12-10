@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DK Servis – sklenárske služby Košice | ukážkový návrh</title>
+<meta name="description" content="Spracovanie a montáž plochého skla v Košiciach: sprchové kúty, posuvné dvere, sklenené priečky, zábradlia a zasklenie terás.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preload" href="assets/fonts/saira-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Saira Condensed";font-weight:700;font-display:swap;src:url(assets/fonts/saira-condensed-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+20A0-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Saira Condensed";font-weight:700;font-display:swap;src:url(assets/fonts/saira-condensed-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF}
+@font-face{font-family:"IBM Plex Sans";font-weight:400;font-display:swap;src:url(assets/fonts/ibm-plex-sans-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+20A0-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"IBM Plex Sans";font-weight:400;font-display:swap;src:url(assets/fonts/ibm-plex-sans-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF}
+@font-face{font-family:"IBM Plex Sans";font-weight:500;font-display:swap;src:url(assets/fonts/ibm-plex-sans-latin-ext-500-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+20A0-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"IBM Plex Sans";font-weight:500;font-display:swap;src:url(assets/fonts/ibm-plex-sans-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF}
+@font-face{font-family:"IBM Plex Sans";font-weight:600;font-display:swap;src:url(assets/fonts/ibm-plex-sans-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+20A0-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"IBM Plex Sans";font-weight:600;font-display:swap;src:url(assets/fonts/ibm-plex-sans-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF}
+
+:root{--bg:#141618;--bg2:#1C1F21;--frame:#0B0C0D;--line:#2C3033;--ink:#EDECE8;--soft:#C9CCCC;--mute:#A3A9A7;--glass:#B9C7C1;--cond:"Saira Condensed","Arial Narrow",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:var(--ink)}
+.wrap{width:min(1200px,calc(100% - 48px));margin:0 auto}
+.lbl{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);font-weight:500}
+h1,h2,h3,.logo{font-family:var(--cond);font-weight:700;text-transform:uppercase;line-height:.98;letter-spacing:.01em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none;border:2px solid var(--ink);transition:transform .15s,background .15s;font-size:16px;cursor:pointer;font-family:inherit}
+.btn:hover{background:#fff}
+.btn:active{transform:translateY(1px)}
+.btn.line{background:transparent;color:var(--ink);border-color:#4A4F52}
+.btn.line:hover{border-color:var(--ink)}
+.btn.sm{min-height:44px;padding:0 18px;font-size:15px}
+
+/* hlavička */
+header.main{position:sticky;top:0;z-index:50;background:rgba(20,22,24,.96);border-bottom:2px solid var(--line)}
+header.main .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px}
+.logo{font-size:30px;text-decoration:none;letter-spacing:.04em}
+.logo small{display:block;font-family:"IBM Plex Sans",sans-serif;font-size:11px;letter-spacing:.18em;font-weight:500;color:var(--mute);text-transform:uppercase;margin-top:2px}
+nav{position:static}
+nav ul{list-style:none;display:flex;gap:30px}
+nav a{text-decoration:none;color:var(--soft);font-size:15px}
+nav a:hover{color:var(--ink)}
+.burger{display:none;min-width:44px;min-height:44px;background:none;border:2px solid #4A4F52;color:var(--ink);font:inherit;font-weight:600;padding:0 12px;cursor:pointer}
+
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;padding:64px 0 72px;align-items:center}
+.hero h1{font-size:clamp(48px,6.2vw,84px);margin:18px 0 22px}
+.hero p.lead{font-size:19px;color:var(--soft);max-width:520px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero .facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:34px;font-size:15px;color:var(--mute)}
+.hero .facts b{color:var(--ink);font-weight:600}
+.mullion{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:250px 250px;gap:7px;background:var(--frame);border:7px solid var(--frame)}
+.mullion img{width:100%;height:100%;object-fit:cover}
+.mullion img:first-child{grid-row:span 2}
+
+/* služby */
+section.blk{border-top:2px solid var(--line);padding:72px 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
+.head h2{font-size:clamp(38px,4.4vw,56px)}
+.head p{color:var(--mute);max-width:440px}
+.serv{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;background:var(--frame);border:7px solid var(--frame)}
+.serv article{background:var(--bg2);display:flex;flex-direction:column}
+.serv img{width:100%;height:230px;object-fit:cover}
+.serv .tx{padding:20px 22px 26px}
+.serv h3{font-size:28px;margin-bottom:8px}
+.serv p{font-size:16px;color:var(--soft)}
+.serv .plain{justify-content:flex-end;padding:26px 22px;background:#202426}
+.serv .plain h3{font-size:28px}
+
+/* realizácie */
+.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:7px;background:var(--frame);border:7px solid var(--frame)}
+.gal figure{position:relative;margin:0}
+.gal img{width:100%;height:340px;object-fit:cover}
+.gal figcaption{position:absolute;left:0;bottom:0;background:rgba(11,12,13,.82);font-size:13px;padding:6px 10px}
+.gal .w2{grid-column:span 2}
+.gal .w3{grid-column:span 3}
+
+/* kalkulačka */
+.calc .wrap{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:start}
+.calc h2{font-size:clamp(38px,4.4vw,56px);margin:14px 0 18px}
+.calc .intro p{color:var(--soft)}
+.calc .intro p+p{margin-top:12px}
+.calc ul.why{list-style:none;margin-top:24px;display:grid;gap:10px}
+.calc ul.why li{display:flex;gap:12px;color:var(--soft)}
+.calc ul.why li::before{content:"";flex:none;width:18px;height:2px;margin-top:13px;background:var(--glass)}
+form.box{background:var(--bg2);border:7px solid var(--frame);padding:28px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.full{grid-column:1/-1}
+label,.lg{font-size:14px;font-weight:600}
+input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:2px solid #4A4F52;min-height:48px;padding:0 12px}
+input:focus,select:focus{outline:2px solid var(--glass);outline-offset:1px}
+input[aria-invalid=true]{border-color:#E8A39B}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:flex;align-items:center;gap:8px;border:2px solid #4A4F52;min-height:44px;padding:0 14px;cursor:pointer;font-weight:500}
+.chips input{min-height:0;accent-color:var(--glass)}
+.chips label:has(input:checked){border-color:var(--ink);background:var(--bg)}
+.err{color:#F2B8B0;font-size:14px;min-height:20px}
+.result{margin-top:20px;border-top:2px dashed #4A4F52;padding-top:18px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.result .lg{color:var(--mute);font-weight:500}
+.result .price{font-family:var(--cond);font-size:30px;text-transform:uppercase}
+.result .note{font-size:13px;color:var(--mute)}
+
+/* kontakt */
+.contact .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;background:var(--frame);border:7px solid var(--frame)}
+.contact .c{background:var(--bg2);padding:28px}
+.contact h3{font-size:22px;color:var(--glass);margin-bottom:10px}
+.contact a{font-weight:600}
+.contact .big{font-family:var(--cond);font-size:38px;text-decoration:none;letter-spacing:.02em}
+footer{border-top:2px solid var(--line);padding:28px 0;font-size:15px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* ukážka – popup a odznak */
+#demoBadge{position:fixed;left:16px;bottom:16px;z-index:65;display:flex;align-items:center;gap:10px;background:#EDECE8;color:#141618;border:2px solid var(--frame);padding:7px 8px 7px 14px;font-size:11px;font-weight:600;letter-spacing:.06em;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+#demoBadge button{width:28px;height:28px;border:0;cursor:pointer;background:var(--frame);color:#fff;font-size:15px;line-height:1;font-family:inherit}
+.overlay{display:none;position:fixed;inset:0;z-index:70;background:rgba(5,6,7,.8);align-items:center;justify-content:center;padding:clamp(16px,5vw,40px)}
+.overlay.open{display:flex}
+.modal{position:relative;width:100%;max-width:560px;max-height:90vh;overflow-y:auto;background:#EDECE8;color:#141618;border:7px solid var(--frame);padding:clamp(26px,3vw,40px)}
+.modal a{color:#141618}
+.modal-close{position:absolute;top:10px;right:10px;width:44px;height:44px;border:2px solid #141618;background:transparent;color:#141618;font-size:22px;line-height:1;cursor:pointer;font-family:inherit}
+.modal .lbl{color:#4B5153}
+.modal h3{margin:8px 0 14px;font-size:clamp(30px,3vw,38px)}
+.modal p{font-size:16px;line-height:1.6;color:#3A3F42}
+.modal p+p{margin-top:12px}
+.modal p strong{color:#141618}
+.modal-me{margin:22px 0 16px;display:flex;align-items:center;gap:12px;font-weight:600}
+.modal-me i{width:36px;height:3px;background:#141618;flex:none}
+.modal-actions{display:flex;flex-wrap:wrap;gap:10px}
+.modal .btn{background:#141618;color:#EDECE8;border-color:#141618}
+.modal .btn.line{background:transparent;color:#141618}
+
+/* mobil */
+@media (max-width:1020px){
+ .hero .wrap,.calc .wrap{grid-template-columns:1fr;gap:40px}
+ .serv{grid-template-columns:repeat(2,1fr)}
+ .gal{grid-template-columns:repeat(2,1fr)}
+ .gal .w2,.gal .w3{grid-column:span 1}
+ .gal img{height:280px}
+ .contact .wrap{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+ .burger{display:inline-flex;align-items:center}
+ nav ul{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);flex-direction:column;gap:0;padding:8px 24px 20px;border-bottom:2px solid var(--line)}
+ nav ul.open{display:flex}
+ nav ul li a{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
+ header.main .hdr-call{display:none}
+}
+@media (max-width:600px){
+ body{font-size:16px}
+ .wrap{width:calc(100% - 32px)}
+ .hero .wrap{padding:40px 0 48px}
+ .mullion{grid-template-rows:180px 180px}
+ .serv,.grid2{grid-template-columns:1fr}
+ .gal{grid-template-columns:1fr}
+ .gal img{height:300px}
+ section.blk{padding:52px 0}
+ form.box{padding:20px}
+ .contact .big{font-size:32px}
+}
+</style>
+</head>
+<body>
+
+<header class="main">
+ <div class="wrap">
+  <a class="logo" href="#">DK Servis<small>sklenárstvo · Košice</small></a>
+  <nav aria-label="Hlavná navigácia">
+   <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+   <ul id="menu">
+    <li><a href="#sluzby">Čo montujeme</a></li>
+    <li><a href="#realizacie">Realizácie</a></li>
+    <li><a href="#cena">Orientačná cena</a></li>
+    <li><a href="#kontakt">Kontakt</a></li>
+   </ul>
+  </nav>
+  <a class="btn sm line hdr-call js-demo" href="tel:+421903669575">0903 669 575</a>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <p class="lbl">Sklenárske služby · Košice</p>
+   <h1>Sklo v&nbsp;tenkom oceľovom ráme</h1>
+   <p class="lead">Spracovanie a montáž plochého skla – sprchové kúty, posuvné dvere, priečky v priemyselnom dizajne, celosklenené zábradlia aj zasklenie terás.</p>
+   <div class="cta">
+    <a class="btn" href="#cena">Spočítať orientačnú cenu</a>
+    <a class="btn line" href="#realizacie">Pozrieť realizácie</a>
+   </div>
+   <div class="facts"><span><b>DK Servis s.r.o.</b></span><span>Cottbuská 5, Košice</span><span>Na trhu od roku 2002</span></div>
+  </div>
+  <div class="mullion">
+   <img src="assets/satnik-posuvne-dvere.webp" alt="Posuvné sklenené dvere šatníka v čiernom oceľovom ráme" width="500" height="470" fetchpriority="high">
+   <img src="assets/kancelaria-priecka.webp" alt="Sklenená priečka v kancelárii" width="500" height="672" style="object-position:center 40%">
+   <img src="assets/kupelna-posuvne-dvere.webp" alt="Satinované posuvné dvere a sprchový kút v kúpeľni" width="500" height="672" style="object-position:center 30%">
+  </div>
+ </div>
+</section>
+
+<section class="blk" id="sluzby">
+ <div class="wrap">
+  <div class="head">
+   <h2>Čo montujeme</h2>
+   <p>„A aj také vieme… sklenené priečky s dverami v priemyselnom dizajne.“</p>
+  </div>
+  <div class="serv">
+   <article><img src="assets/sprchovy-kut.webp" alt="Bezrámový sklenený sprchový kút" width="500" height="672" loading="lazy"><div class="tx"><h3>Sprchové kúty</h3><p>Sklenené sprchové kúty a steny na mieru kúpeľne.</p></div></article>
+   <article><img src="assets/satnik-posuvne-dvere.webp" alt="Posuvné sklenené dvere" width="500" height="470" loading="lazy"><div class="tx"><h3>Posuvné dvere</h3><p>Do kúpeľne, šatníka aj obývačky – číre alebo satinované sklo.</p></div></article>
+   <article><img src="assets/kancelaria-priecka.webp" alt="Sklenená priečka v kancelárii" width="500" height="672" loading="lazy"><div class="tx"><h3>Priečky</h3><p>Sklenené priečky do kancelárií a priečky s dverami v priemyselnom dizajne.</p></div></article>
+   <article><img src="assets/zabradlie-schody.webp" alt="Celosklenené zábradlie na schodisku" width="500" height="672" loading="lazy"><div class="tx"><h3>Zábradlia</h3><p>Celosklenené zábradlia na schodiská.</p></div></article>
+   <article><img src="assets/zasklenie-terasy.webp" alt="Bezrámové zasklenie terasy" width="500" height="672" loading="lazy" style="object-position:center 60%"><div class="tx"><h3>Zasklenie terás</h3><p>Bezrámové zasklenie terás a balkónov.</p></div></article>
+   <article class="plain"><p class="lbl">A ďalej</p><h3>Sklenené fasády a ploché sklo</h3><p style="margin-top:8px;color:var(--soft)">Spracovanie a montáž plochého skla podľa Vašich rozmerov.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="blk" id="realizacie">
+ <div class="wrap">
+  <div class="head">
+   <h2>Realizácie</h2>
+   <p>Zopár realizácií z poslednej doby. Ďalšie pribúdajú na našom Facebooku.</p>
+  </div>
+  <div class="gal">
+   <figure class="w2"><img src="assets/kupelna-posuvne-dvere.webp" alt="Kúpeľňa: posuvné dvere a sprchový kút" width="500" height="672" loading="lazy"><figcaption>Kúpeľňa · posuvné dvere</figcaption></figure>
+   <figure class="w2"><img src="assets/zabradlie-schody.webp" alt="Celosklenené zábradlie na schodisku" width="500" height="672" loading="lazy"><figcaption>Zábradlie · schodisko</figcaption></figure>
+   <figure class="w2"><img src="assets/sprchovy-kut.webp" alt="Sprchový kút" width="500" height="672" loading="lazy"><figcaption>Sprchový kút</figcaption></figure>
+   <figure class="w3"><img src="assets/kancelaria-priecka.webp" alt="Sklenená priečka v kancelárii" width="500" height="672" loading="lazy" style="object-position:center 45%"><figcaption>Kancelária · priečka</figcaption></figure>
+   <figure class="w3"><img src="assets/zasklenie-terasy.webp" alt="Zasklenie terasy" width="500" height="672" loading="lazy" style="object-position:center 55%"><figcaption>Terasa · bezrámové zasklenie</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="blk calc" id="cena">
+ <div class="wrap">
+  <div class="intro">
+   <p class="lbl">Orientačná cena</p>
+   <h2>Zadajte rozmery, cenu uvidíte hneď</h2>
+   <p>Vyberte, čo potrebujete, a zadajte približné rozmery. Ukážeme orientačnú cenu od–do a dopyt nám príde rovno s rozmermi – bez zbytočného telefonovania.</p>
+   <ul class="why">
+    <li>Sprchový kút, posuvné dvere, priečka, zábradlie alebo terasa</li>
+    <li>Číre alebo satinované sklo</li>
+    <li>Dopyt príde rovno s rozmermi a telefónom</li>
+   </ul>
+  </div>
+  <form class="box" id="cf" novalidate>
+   <div class="grid2">
+    <fieldset class="f full" style="border:0">
+     <legend class="lg" style="margin-bottom:8px">Čo potrebujete</legend>
+     <div class="chips">
+      <label><input type="radio" name="typ" value="kut"> Sprchový kút</label>
+      <label><input type="radio" name="typ" value="dvere"> Posuvné dvere</label>
+      <label><input type="radio" name="typ" value="pricka"> Priečka</label>
+      <label><input type="radio" name="typ" value="zabradlie"> Zábradlie</label>
+      <label><input type="radio" name="typ" value="terasa"> Zasklenie terasy</label>
+     </div>
+     <div class="err" id="e-typ" aria-live="polite"></div>
+    </fieldset>
+    <div class="f"><label for="sir">Šírka (cm)</label><input id="sir" name="sir" inputmode="numeric" placeholder="napr. 90"></div>
+    <div class="f"><label for="vys">Výška (cm)</label><input id="vys" name="vys" inputmode="numeric" placeholder="napr. 200"></div>
+    <div class="f"><label for="sklo">Sklo</label><select id="sklo" name="sklo"><option>Číre</option><option>Satinované (mliečne)</option></select></div>
+    <div class="f"><label for="tel">Telefón</label><input id="tel" name="tel" type="tel" autocomplete="tel" placeholder="0903 123 456"></div>
+    <div class="err f full" id="e-roz" aria-live="polite"></div>
+   </div>
+   <div class="result">
+    <div><span class="lg">Orientačná cena s montážou</span><div class="price">od – do podľa cenníka</div><div class="note">Ceny a výpočet doplníme podľa Vášho cenníka.</div></div>
+    <button class="btn" type="submit">Poslať dopyt s rozmermi</button>
+   </div>
+  </form>
+ </div>
+</section>
+
+<section class="blk contact" id="kontakt">
+ <div class="wrap">
+  <div class="c"><h3>Zavolajte</h3><a class="big js-demo" href="tel:+421903669575">0903 669 575</a></div>
+  <div class="c"><h3>Napíšte</h3><a class="js-demo" href="mailto:dkserviske@gmail.com">dkserviske@gmail.com</a><p style="margin-top:8px;color:var(--soft)">alebo cez <a class="js-demo" href="https://www.facebook.com/DKServisKosice" target="_blank" rel="noopener">Facebook</a></p></div>
+  <div class="c"><h3>Kde sme</h3><p>DK Servis s.r.o.<br>Cottbuská 5, 040 23 Košice</p><p style="margin-top:8px"><a class="js-demo" href="#">Navigovať</a></p></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p>DK Servis s.r.o. · Cottbuská 5, Košice · IČO 36 215 821</p>
+  <p><a class="js-demo" href="https://www.facebook.com/DKServisKosice" target="_blank" rel="noopener">Facebook</a> · Ochrana osobných údajov</p>
+ </div>
+</footer>
+
+<div id="demoPopup" class="overlay" role="dialog" aria-modal="true" aria-labelledby="demoTitle">
+ <div class="modal">
+  <button type="button" class="modal-close" data-close aria-label="Zavrieť">×</button>
+  <p class="lbl">Ukážkový návrh</p>
+  <h3 id="demoTitle">Toto je zatiaľ len ukážka</h3>
+  <p>Túto stránku som pripravil ako <strong>nezáväzný návrh</strong> pre DK Servis – zadarmo. Nie je to živá stránka, preto odkazy zatiaľ nikam nevedú a formulár nič neodošle. Fotky sú z Vašej stránky na Facebooku.</p>
+  <p>Ak sa Vám páči, rád Vám ju spravím <strong>naostro</strong> – funkčnú, rýchlu a na mieru.</p>
+  <div class="modal-me"><i></i><span>Filip Lopatka · web developer</span></div>
+  <div class="modal-actions">
+   <a class="btn sm" href="mailto:filip@lopatka.sk">Napíšte mi</a>
+   <a class="btn sm line" href="tel:+421904902736">Zavolať</a>
+   <a class="btn sm line" href="https://lopatka.sk" target="_blank" rel="noopener">lopatka.sk</a>
+  </div>
+ </div>
+</div>
+
+<div id="demoBadge"><span>UKÁŽKOVÝ NÁVRH — NIE JE TO ŽIVÁ STRÁNKA</span><button type="button" id="badgeClose" aria-label="Skryť upozornenie">×</button></div>
+
+<script>
+(function(){
+ document.getElementById('badgeClose').addEventListener('click',function(){document.getElementById('demoBadge').style.display='none'});
+ var pop=document.getElementById('demoPopup'),lastF=null;
+ function openPop(){lastF=document.activeElement;pop.classList.add('open');document.body.style.overflow='hidden';pop.querySelector('[data-close]').focus()}
+ function closePop(){pop.classList.remove('open');document.body.style.overflow='';if(lastF&&lastF.focus)lastF.focus()}
+ document.querySelectorAll('.js-demo').forEach(function(el){el.addEventListener('click',function(e){e.preventDefault();openPop()})});
+ pop.addEventListener('click',function(e){if(e.target===pop||e.target.hasAttribute('data-close'))closePop()});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&pop.classList.contains('open'))closePop()});
+ var b=document.querySelector('.burger'),m=document.getElementById('menu');
+ b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+ m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+ var f=document.getElementById('cf');
+ f.addEventListener('submit',function(e){
+  e.preventDefault();
+  var t=f.querySelector('input[name=typ]:checked'),s=f.sir,v=f.vys,tel=f.tel,err='';
+  document.getElementById('e-typ').textContent=t?'':'Vyberte, čo potrebujete.';
+  [s,v,tel].forEach(function(x){x.setAttribute('aria-invalid','false')});
+  if(!/^\d{2,4}$/.test(s.value.trim())){err='Zadajte šírku v centimetroch, napr. 90.';s.setAttribute('aria-invalid','true')}
+  else if(!/^\d{2,4}$/.test(v.value.trim())){err='Zadajte výšku v centimetroch, napr. 200.';v.setAttribute('aria-invalid','true')}
+  else if(tel.value.replace(/\D/g,'').length<9){err='Skontrolujte telefónne číslo – stačí napr. 0903 123 456.';tel.setAttribute('aria-invalid','true')}
+  document.getElementById('e-roz').textContent=err;
+  if(t&&!err)openPop()});
+})();
+</script>
+</body>
+</html>
