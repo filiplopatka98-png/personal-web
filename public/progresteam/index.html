@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Progres team – projekčný ateliér Malženice | ukážkový návrh</title>
+<meta name="description" content="Projekčný ateliér Ing. Lukáš Michalčák – Progres team, Malženice. Projekty rodinných domov, statika, stavebné povolenie, poľnohospodárske, občianske a priemyselné stavby. Projektujeme od roku 1991.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preload" href="assets/fonts/archivo-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Archivo";font-weight:400;font-display:swap;src:url(assets/fonts/archivo-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+20A0-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Archivo";font-weight:400;font-display:swap;src:url(assets/fonts/archivo-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF}
+@font-face{font-family:"Archivo";font-weight:600;font-display:swap;src:url(assets/fonts/archivo-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+20A0-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Archivo";font-weight:600;font-display:swap;src:url(assets/fonts/archivo-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF}
+@font-face{font-family:"Archivo";font-weight:900;font-display:swap;src:url(assets/fonts/archivo-latin-ext-900-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+20A0-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Archivo";font-weight:900;font-display:swap;src:url(assets/fonts/archivo-latin-900-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF}
+@font-face{font-family:"Archivo";font-weight:800;font-style:italic;font-display:swap;src:url(assets/fonts/archivo-latin-800-italic.woff2) format("woff2");unicode-range:U+0000-00FF}
+
+:root{--red:#EC0807;--red-ui:#D3060B;--ink:#111;--txt:#333;--mute:#5C5C5C;--line:#E2E2E2;--light:#D6D6D6}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Archivo",system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:#fff;-webkit-text-size-adjust:100%}
+h1,h2,h3,p,ul{margin:0}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px,4.5vw,56px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font-weight:600;font-size:17px;text-decoration:none;border:2px solid var(--red-ui);background:var(--red-ui);color:#fff;transition:transform .15s ease,background .15s ease}
+.btn:hover{background:#B00508;border-color:#B00508}
+.btn:active{transform:translateY(1px)}
+.btn.line{background:transparent;border-color:#fff;color:#fff}
+.btn.line:hover{background:#fff;color:var(--ink)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.dia{display:inline-block;transform:rotate(45deg);flex:none}
+
+/* hlavička */
+.top{background:var(--ink);color:#fff}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:84px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand .dia{width:32px;height:32px;border:5px solid var(--red);background:var(--ink)}
+.brand b{font-weight:900;font-size:24px;letter-spacing:.02em}
+.brand em{font-weight:800;color:var(--red);margin-left:4px}
+.nav{display:flex;align-items:center;gap:30px;font-size:16px;font-weight:600}
+.nav a{text-decoration:none;color:var(--light)}
+.nav a:hover{color:#fff}
+.nav .tel{white-space:nowrap;color:#fff;border:2px solid #fff;padding:10px 16px}
+.nav .tel:hover{background:#fff;color:var(--ink)}
+
+/* hero */
+.hero{background:var(--ink);color:#fff;padding:clamp(40px,7vw,88px) 0 clamp(56px,8vw,100px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero .lbl{font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#BDBDBD}
+.hero h1{margin:22px 0 24px;font-weight:900;font-size:clamp(46px,6.4vw,78px);line-height:.95;text-transform:uppercase;letter-spacing:-.005em}
+.hero h1 span{color:var(--red)}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:var(--light);max-width:600px}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.sign{display:flex;justify-content:center}
+.sign .dia{width:min(250px,60vw);aspect-ratio:1;border:22px solid var(--red);background:var(--ink);display:flex;align-items:center;justify-content:center}
+.sign .dia span{transform:rotate(-45deg);font-weight:900;font-size:clamp(44px,5vw,64px)}
+.stripes{height:22px;background:linear-gradient(var(--red) 0 10px,#fff 10px 18px,var(--red) 18px 22px)}
+
+/* služby */
+section{scroll-margin-top:20px}
+.serv{padding:clamp(56px,7vw,88px) 0}
+.h2{overflow-wrap:break-word;font-weight:900;font-size:clamp(32px,4vw,46px);line-height:1.05;text-transform:uppercase}
+.cards{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:16px;margin-top:36px}
+.side{display:flex;flex-direction:column;gap:16px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;flex:1}
+.card{padding:clamp(24px,2.6vw,34px);display:flex;flex-direction:column;gap:16px}
+.card h3{font-weight:900;font-size:clamp(22px,2.2vw,28px);line-height:1.1;text-transform:uppercase}
+.ico{width:46px;height:46px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{font-size:15px;line-height:1.3;font-weight:600;padding:7px 12px;border:1.5px solid currentColor}
+.rd{background:var(--ink);color:#fff;padding:0;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0}
+.rd .cbody{padding:clamp(24px,2.6vw,34px);display:flex;flex-direction:column;gap:16px}
+.rd .ico{color:var(--red)}
+.rd .chips li{border-color:#555;color:#EDEDED}
+.rd img{width:100%;height:100%;min-height:320px;object-fit:cover;object-position:30% 30%;filter:invert(1) brightness(2.6);opacity:.85;display:block}
+.perm{margin-top:auto;display:flex;align-items:center;gap:12px;font-weight:900;font-size:18px;text-transform:uppercase;padding-top:8px}
+.perm .dia,.seat .dia{width:12px;height:12px;background:var(--red)}
+.agro{background:var(--red-ui);color:#fff}
+.agro .chips li{border-color:rgba(255,255,255,.55)}
+.small{border:2px solid var(--ink)}
+.small .ico{color:var(--red-ui)}
+.small h3{font-size:20px}
+.small .chips li{border-color:#BDBDBD;color:var(--txt);font-size:14px}
+
+/* okolie */
+.area{background:#F4F4F4;padding:clamp(56px,7vw,88px) 0}
+.area .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:center}
+.mapbox{background:#fff;border-top:10px solid var(--red)}
+.map{display:block;width:100%;height:auto;font-family:"Archivo",sans-serif;font-size:16px;font-weight:600;fill:#333}
+.map .km{font-size:13px;fill:#666}
+.map .home{font-size:24px;font-weight:900;fill:#111}
+.atext{display:flex;flex-direction:column;gap:22px}
+.big{display:flex;align-items:center;gap:18px}
+.big b{font-weight:900;font-size:clamp(72px,8vw,112px);line-height:.85;color:var(--red-ui)}
+.big span{font-size:18px;color:var(--txt);max-width:300px}
+.towns{display:none}
+.towns li{font-size:14px;border-color:#C9C9C9;color:var(--txt);background:#fff}
+.towns li.home{background:var(--ink);color:#fff;border-color:var(--ink)}
+.seat{display:flex;align-items:center;gap:12px;font-weight:600}
+
+/* kontakt */
+.contact{padding:clamp(56px,7vw,88px) 0}
+.cbox{background:var(--ink);color:#fff;border-top:10px solid var(--red);padding:clamp(32px,4vw,52px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+.cbox h2{color:#fff}
+.cbox p{color:var(--light);margin-top:14px}
+.clinks{display:flex;flex-direction:column;gap:14px}
+.clinks a{display:flex;align-items:center;gap:14px;min-height:52px;text-decoration:none;font-weight:600;font-size:clamp(18px,2vw,24px);border-bottom:2px solid #333;padding-bottom:10px;overflow-wrap:anywhere}
+.clinks a:hover{color:#ffb3b3}
+.clinks small{display:block;font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#9E9E9E}
+footer{border-top:1px solid var(--line);padding:26px 0;font-size:15px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* ukážka – popup a odznak */
+#demoBadge{position:fixed;left:16px;bottom:16px;z-index:65;display:flex;align-items:center;gap:10px;background:#fff;color:var(--ink);border:2px solid var(--ink);padding:7px 8px 7px 14px;font-size:11px;font-weight:600;letter-spacing:.06em;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+#demoBadge button{width:28px;height:28px;border:0;cursor:pointer;background:var(--ink);color:#fff;font-size:15px;line-height:1;font-family:inherit}
+.overlay{display:none;position:fixed;inset:0;z-index:70;background:rgba(10,10,10,.8);align-items:center;justify-content:center;padding:clamp(16px,5vw,40px)}
+.overlay.open{display:flex}
+.modal{position:relative;width:100%;max-width:560px;max-height:90vh;overflow-y:auto;background:#fff;color:var(--ink);border-top:10px solid var(--red);padding:clamp(26px,3vw,40px)}
+.modal-close{position:absolute;top:10px;right:10px;width:44px;height:44px;border:2px solid var(--ink);background:transparent;color:var(--ink);font-size:22px;line-height:1;cursor:pointer;font-family:inherit}
+.modal .lbl{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.modal h3{margin:8px 0 14px;font-weight:900;font-size:clamp(28px,3vw,36px);line-height:1.05;text-transform:uppercase}
+.modal p{font-size:16px;color:var(--txt)}
+.modal p+p{margin-top:12px}
+.modal-me{margin:22px 0 16px;display:flex;align-items:center;gap:12px;font-weight:600}
+.modal-me i{width:36px;height:3px;background:var(--red);flex:none}
+.modal-actions{display:flex;flex-wrap:wrap;gap:10px}
+.modal .btn{min-height:46px;font-size:16px;padding:0 18px}
+.modal .btn.line{border-color:var(--ink);color:var(--ink)}
+.modal .btn.line:hover{background:var(--ink);color:#fff}
+
+/* mobil */
+@media (max-width:900px){
+ .nav a:not(.tel){display:none}
+ .hero .wrap,.area .wrap,.cbox{grid-template-columns:minmax(0,1fr)}
+ .hero h1{font-size:clamp(28px,9.3vw,64px)}
+ .sign{display:none}
+ .cards{grid-template-columns:minmax(0,1fr)}
+ .towns{display:flex}
+ .map text{display:none}
+ .map .major,.map .home{display:block;font-size:30px}
+ .map .home{font-size:36px}
+ .atext{order:-1}
+}
+@media (max-width:420px){
+ .brand b{font-size:20px}
+ .brand .dia{width:26px;height:26px;border-width:4px}
+ .nav .tel{padding:9px 12px;font-size:15px}
+ .hero .acts .btn{width:100%}
+ .rd{grid-template-columns:minmax(0,1fr)}
+ .rd img{min-height:0;height:220px}
+ .pair{grid-template-columns:minmax(0,1fr)}
+ .h2{font-size:25px}
+ .cbox{padding:28px 22px}
+}
+@media (max-width:360px){
+ .top .wrap{padding:0 16px;gap:10px}
+ .brand{gap:10px}
+ .brand b{font-size:15px}
+ .nav .tel{padding:8px 8px;font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="#" aria-label="Progres team – úvod"><span class="dia" aria-hidden="true"></span><b>PROGRES<em>team</em></b></a>
+  <nav class="nav" aria-label="Hlavná navigácia">
+   <a href="#projektujeme">Čo projektujeme</a>
+   <a href="#okolie">Kde</a>
+   <a href="#kontakt">Kontakt</a>
+   <a class="tel js-demo" href="tel:+421904312836">0904 312 836</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <p class="lbl">Projekčný ateliér Ing. Lukáš Michalčák</p>
+   <h1>Projektujeme od roku <span>1991</span></h1>
+   <p>Rodinné domy, poľnohospodárske, občianske aj priemyselné stavby. Statika a stavebné povolenie k tomu.</p>
+   <div class="acts">
+    <a class="btn js-demo" href="tel:+421904312836">Zavolať 0904 312 836</a>
+    <a class="btn line js-demo" href="mailto:michalcak@progresteam.sk">Napísať e-mail</a>
+   </div>
+  </div>
+  <div class="sign" aria-hidden="true"><div class="dia"><span>1991</span></div></div>
+ </div>
+</section>
+<div class="stripes" aria-hidden="true"></div>
+
+<section class="serv" id="projektujeme">
+ <div class="wrap">
+  <h2 class="h2">Čo projektujeme</h2>
+  <div class="cards">
+   <article class="card rd">
+    <div class="cbody">
+     <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 22 24 7l18 15"/><path d="M11 18v23h26V18"/><path d="M20 41V29h8v12"/></svg>
+     <h3>Rodinný dom</h3>
+     <ul class="chips"><li>novostavba</li><li>rekonštrukcia</li><li>prístavba</li><li>nadstavba</li><li>podkrovie</li><li>statika na rodinný dom</li><li>osadenie typového projektu</li><li>garáž a rôzne iné stavby</li></ul>
+     <p class="perm"><span class="dia" aria-hidden="true"></span>Vybavím stavebné povolenie</p>
+    </div>
+    <img src="assets/podorys.webp" width="661" height="929" alt="Pôdorys rodinného domu z projekčného ateliéru Progres team" loading="lazy" decoding="async">
+   </article>
+   <div class="side">
+    <article class="card agro">
+     <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 20 14 8h20l9 12"/><path d="M9 17v24h30V17"/><path d="M18 41V27h12v14"/><path d="M18 27l12 14M30 27 18 41"/></svg>
+     <h3>Poľnohospodárske stavby</h3>
+     <ul class="chips"><li>ustajnenie, výkrm, odchov, výbehy</li><li>dojárne</li><li>porážkarne</li><li>komplexné farmy</li><li>sklady techniky, slamy, krmív, obilia, siláže, hnoja</li><li>hnojné hospodárstvo</li><li>jazdiarne pre kone</li><li>nádrže na PHM</li><li>servisné haly</li></ul>
+    </article>
+    <div class="pair">
+     <article class="card small">
+      <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 17 24 7l18 10z"/><path d="M10 21v16M19 21v16M29 21v16M38 21v16"/><path d="M5 41h38"/></svg>
+      <h3>Občianske stavby</h3>
+      <ul class="chips"><li>agroturistické centrá</li></ul>
+     </article>
+     <article class="card small">
+      <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 41V23l10 6v-6l10 6v-6l10 6V9h6v32z"/><path d="M12 35h4M21 35h4M30 35h4"/></svg>
+      <h3>Priemyselné stavby</h3>
+      <ul class="chips"><li>výrobné objekty</li><li>spracovanie</li><li>sklady</li><li>ropné látky</li><li>dielne</li></ul>
+     </article>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="area" id="okolie">
+ <div class="wrap">
+  <div class="mapbox"><svg class="map" aria-hidden="false" viewBox="0 0 760 750" role="img" aria-label="Mapa obcí, v ktorých Progres team projektoval rodinné domy – od Trnavy po Hlohovec, sídlo Malženice">
+<circle cx="380" cy="372" r="171" fill="none" stroke="#111" stroke-opacity=".22" stroke-dasharray="4 6"/>
+<text x="380" y="194" text-anchor="middle" class="km">10 km od Malženíc</text>
+<circle cx="380" cy="372" r="342" fill="none" stroke="#111" stroke-opacity=".22" stroke-dasharray="4 6"/>
+<text x="380" y="23" text-anchor="middle" class="km">20 km od Malženíc</text>
+<rect x="224.3" y="515.7" width="9" height="9" transform="rotate(45 228.8 520.2)" fill="#EC0807"/><text class="major" x="219.8" y="524.2" text-anchor="end">Trnava</text>
+<rect x="248.2" y="551.8" width="9" height="9" transform="rotate(45 252.7 556.3)" fill="#EC0807"/><text x="243.7" y="560.3" text-anchor="end">Modranka</text>
+<rect x="224.3" y="599.3" width="9" height="9" transform="rotate(45 228.8 603.8)" fill="#EC0807"/><text x="219.8" y="607.8" text-anchor="end">Zeleneč</text>
+<rect x="197.8" y="701.9" width="9" height="9" transform="rotate(45 202.3 706.4)" fill="#EC0807"/><text x="211.3" y="710.4" text-anchor="start">Voderady</text>
+<rect x="92.0" y="462.5" width="9" height="9" transform="rotate(45 96.5 467.0)" fill="#EC0807"/><text x="105.5" y="471.0" text-anchor="start">Suchá</text>
+<rect x="46.6" y="386.5" width="9" height="9" transform="rotate(45 51.1 391.0)" fill="#EC0807"/><text x="60.1" y="395.0" text-anchor="start">Orešany</text>
+<rect x="28.9" y="270.6" width="9" height="9" transform="rotate(45 33.4 275.1)" fill="#EC0807"/><text x="42.4" y="279.1" text-anchor="start">Smolenice</text>
+<rect x="146.1" y="143.3" width="9" height="9" transform="rotate(45 150.6 147.8)" fill="#EC0807"/><text x="159.6" y="143.8" text-anchor="start">Krupá</text>
+<rect x="128.5" y="183.2" width="9" height="9" transform="rotate(45 133.0 187.7)" fill="#EC0807"/><text x="124.0" y="195.7" text-anchor="end">Naháč</text>
+<rect x="160.0" y="88.2" width="9" height="9" transform="rotate(45 164.5 92.7)" fill="#EC0807"/><text x="173.5" y="96.7" text-anchor="start">Dobrá Voda</text>
+<rect x="228.1" y="175.6" width="9" height="9" transform="rotate(45 232.6 180.1)" fill="#EC0807"/><text x="241.6" y="184.1" text-anchor="start">Dechtice</text>
+<rect x="277.2" y="270.6" width="9" height="9" transform="rotate(45 281.7 275.1)" fill="#EC0807"/><text x="272.7" y="279.1" text-anchor="end">Kátlovce</text>
+<rect x="291.1" y="327.6" width="9" height="9" transform="rotate(45 295.6 332.1)" fill="#EC0807"/><text x="286.6" y="336.1" text-anchor="end">Jaslovské Bohunice</text>
+<rect x="239.4" y="392.2" width="9" height="9" transform="rotate(45 243.9 396.7)" fill="#EC0807"/><text x="234.9" y="400.7" text-anchor="end">Špačince</text>
+<rect x="373.0" y="407.4" width="9" height="9" transform="rotate(45 377.5 411.9)" fill="#EC0807"/><text x="368.5" y="415.9" text-anchor="end">Trakovice</text>
+<rect x="361.6" y="435.9" width="9" height="9" transform="rotate(45 366.1 440.4)" fill="#EC0807"/><text x="357.1" y="450.4" text-anchor="end">Bučany</text>
+<rect x="380.5" y="301.0" width="9" height="9" transform="rotate(45 385.0 305.5)" fill="#EC0807"/><text x="376.0" y="309.5" text-anchor="end">Pečeňady</text>
+<rect x="402.0" y="268.7" width="9" height="9" transform="rotate(45 406.5 273.2)" fill="#EC0807"/><text x="397.5" y="267.2" text-anchor="end">Veľké Kostoľany</text>
+<rect x="255.8" y="154.7" width="9" height="9" transform="rotate(45 260.3 159.2)" fill="#EC0807"/><text x="269.3" y="163.2" text-anchor="start">Chtelnica</text>
+<rect x="296.1" y="209.8" width="9" height="9" transform="rotate(45 300.6 214.3)" fill="#EC0807"/><text x="309.6" y="218.3" text-anchor="start">Nižná</text>
+<rect x="441.0" y="369.4" width="9" height="9" transform="rotate(45 445.5 373.9)" fill="#EC0807"/><text x="454.5" y="377.9" text-anchor="start">Červeník</text>
+<rect x="482.6" y="323.8" width="9" height="9" transform="rotate(45 487.1 328.3)" fill="#EC0807"/><text x="496.1" y="332.3" text-anchor="start">Madunice</text>
+<rect x="461.2" y="439.7" width="9" height="9" transform="rotate(45 465.7 444.2)" fill="#EC0807"/><text x="456.7" y="458.2" text-anchor="end">Šulekovo</text>
+<rect x="495.2" y="420.7" width="9" height="9" transform="rotate(45 499.7 425.2)" fill="#EC0807"/><text class="major" x="508.7" y="429.2" text-anchor="start">Hlohovec</text>
+<rect x="506.6" y="141.4" width="9" height="9" transform="rotate(45 511.1 145.9)" fill="#EC0807"/><text x="502.1" y="149.9" text-anchor="end">Ostrov</text>
+<rect x="336.4" y="489.1" width="9" height="9" transform="rotate(45 340.9 493.6)" fill="#EC0807"/><text x="331.9" y="497.6" text-anchor="end">Brestovany</text>
+<rect x="318.8" y="551.8" width="9" height="9" transform="rotate(45 323.3 556.3)" fill="#EC0807"/><text x="332.3" y="560.3" text-anchor="start">Zavar</text>
+<rect x="367.0" y="359.0" width="26" height="26" transform="rotate(45 380.0 372.0)" fill="#111" stroke="#EC0807" stroke-width="5"/><text x="354.0" y="378.0" text-anchor="end" class="home">Malženice</text>
+</svg></div>
+  <div class="atext">
+   <h2 class="h2">Kde projektujeme</h2>
+   <p class="big"><b>28</b><span>obcí od Trnavy po Hlohovec, kde sme projektovali rodinné domy – a mnoho ďalších.</span></p>
+   <ul class="chips towns"><li>Trnava</li><li>Modranka</li><li>Zeleneč</li><li>Voderady</li><li>Suchá</li><li>Orešany</li><li>Smolenice</li><li>Krupá</li><li>Naháč</li><li>Dobrá Voda</li><li>Dechtice</li><li>Kátlovce</li><li>Jaslovské Bohunice</li><li>Špačince</li><li class=home>Malženice</li><li>Trakovice</li><li>Bučany</li><li>Pečeňady</li><li>Veľké Kostoľany</li><li>Chtelnica</li><li>Nižná</li><li>Červeník</li><li>Madunice</li><li>Šulekovo</li><li>Hlohovec</li><li>Ostrov</li><li>Brestovany</li><li>Zavar</li></ul>
+   <p class="seat"><span class="dia" aria-hidden="true"></span>Sídlo ateliéru: 919 29 Malženice 257</p>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="kontakt">
+ <div class="wrap">
+  <div class="cbox">
+   <div>
+    <h2 class="h2">Toto všetko sme projektovali. A sme pripravení pomôcť aj vám.</h2>
+    <p>Ing. Lukáš Michalčák – Progres team<br>919 29 Malženice 257</p>
+   </div>
+   <div class="clinks">
+    <a class="js-demo" href="tel:+421904312836"><span><small>Mobil</small>0904 / 312 836</span></a>
+    <a class="js-demo" href="mailto:michalcak@progresteam.sk"><span><small>E-mail</small>michalcak@progresteam.sk</span></a>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p>Progres team · Ing. Lukáš Michalčák · 919 29 Malženice 257</p>
+  <p>Web vytvoril <a class="js-demo" href="https://lopatka.sk">Filip Lopatka</a></p>
+ </div>
+</footer>
+
+<div id="demoPopup" class="overlay" role="dialog" aria-modal="true" aria-labelledby="demoTitle">
+ <div class="modal">
+  <button type="button" class="modal-close" data-close aria-label="Zavrieť">×</button>
+  <p class="lbl">Ukážkový návrh</p>
+  <h3 id="demoTitle">Toto je zatiaľ len ukážka</h3>
+  <p>Túto stránku som pripravil ako <strong>nezáväzný návrh</strong> pre Progres team – zadarmo. Nie je to živá stránka, preto odkazy zatiaľ nikam nevedú. Texty sú z Vášho terajšieho webu.</p>
+  <p>Ak sa Vám páči, rád Vám ju spravím <strong>naostro</strong> – na Vašej doméne, so zabezpečením HTTPS a pre mobil.</p>
+  <div class="modal-me"><i></i><span>Filip Lopatka · web developer</span></div>
+  <div class="modal-actions">
+   <a class="btn" href="mailto:filip@lopatka.sk">Napíšte mi</a>
+   <a class="btn line" href="tel:+421904902736">Zavolať</a>
+   <a class="btn line" href="https://lopatka.sk" target="_blank" rel="noopener">lopatka.sk</a>
+  </div>
+ </div>
+</div>
+
+<div id="demoBadge"><span>UKÁŽKOVÝ NÁVRH — NIE JE TO ŽIVÁ STRÁNKA</span><button type="button" id="badgeClose" aria-label="Skryť upozornenie">×</button></div>
+
+<script>
+(function(){
+ document.getElementById('badgeClose').addEventListener('click',function(){document.getElementById('demoBadge').style.display='none'});
+ var pop=document.getElementById('demoPopup'),lastF=null;
+ function openPop(){lastF=document.activeElement;pop.classList.add('open');document.body.style.overflow='hidden';pop.querySelector('[data-close]').focus()}
+ function closePop(){pop.classList.remove('open');document.body.style.overflow='';if(lastF&&lastF.focus)lastF.focus()}
+ document.querySelectorAll('.js-demo').forEach(function(el){el.addEventListener('click',function(e){e.preventDefault();openPop()})});
+ pop.addEventListener('click',function(e){if(e.target===pop||e.target.hasAttribute('data-close'))closePop()});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&pop.classList.contains('open'))closePop()});
+})();
+</script>
+</body>
+</html>
