@@ -440,11 +440,11 @@ const CO={tech:["Izolácia potrubí (SV, TUV, UK, primár, VZT, solárne, chlad)
 const $=id=>document.getElementById(id),f=$('f'),co=$('co'),err=$('err'),steps=[...f.querySelectorAll('.step')],dots=[...f.querySelectorAll('.prog li')];
 const val=n=>(f.querySelector(`input[name=${n}]:checked`)||{}).value||'';
 let cur=0;
-const show=i=>{cur=i;steps.forEach((s,k)=>s.classList.toggle('on',k===i));dots.forEach((d,k)=>{d.classList.toggle('on',k===i);d.classList.toggle('ok',k<i)});
+const show=(i,go=true)=>{cur=i;steps.forEach((s,k)=>s.classList.toggle('on',k===i));dots.forEach((d,k)=>{d.classList.toggle('on',k===i);d.classList.toggle('ok',k<i)});
  $('back').style.visibility=i?'visible':'hidden';$('next').style.display=i<3?'':'none';$('go').style.display=i===3?'':'none';err.textContent='';
  if(i===3){const t=val('typ')==='tech'?'Technická izolácia':'Strešná izolácia',n=$('foto').files.length;
   $('sum').innerHTML=`<b>${t}</b> – ${co.value}<br>${val('obj')}${$('kde').value.trim()?', '+$('kde').value.trim().replace(/[<>&]/g,''):''}${$('roz').value.trim()?' · '+$('roz').value.trim().replace(/[<>&]/g,'')+' '+($('rozL').dataset.u||''):''} · ${$('ter').value}${n?` · fotky: ${n}`:''}`;}
- const top=f.getBoundingClientRect().top;if(top<0||top>innerHeight*.5)f.scrollIntoView({block:'start'});
+ if(!go)return;const top=f.getBoundingClientRect().top;if(top<0||top>innerHeight*.5)f.scrollIntoView({block:'start'});
  const fo=steps[i].querySelector('input:not([type=radio]):not([type=file]),select');if(i===3&&fo)fo.focus({preventScroll:true});};
 const check=i=>{
  if(i===0){if(!val('typ'))return 'Vyberte, prosím, technickú alebo strešnú izoláciu.';}
@@ -466,7 +466,7 @@ pop.addEventListener('click',e=>{if(e.target===pop||e.target.hasAttribute('data-
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&pop.classList.contains('open'))close();});
 $('badgeX').addEventListener('click',()=>$('badge').remove());
 f.addEventListener('submit',e=>{e.preventDefault();const m=check(3);if(m){err.textContent=m;return;}err.textContent='';open();});
-show(0);
+show(0,false);
 }
 </script>
 </body>
