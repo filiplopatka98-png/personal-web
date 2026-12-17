@@ -55,3 +55,7 @@ Build trval 3 týždne, web odvtedy **stále aktívne spravujem** — pridávani
 Po roku sme web Profi House presunuli z hotovej témy a buildera na vlastnú WordPress tému. Pre návštevníka sa nezmenilo nič: rovnaký dizajn, rovnaké texty, rovnaké adresy, takže si Google ani klienti nemuseli na nič zvykať odznova. Zmenilo sa to, čo nevidno: obsah webu sa upravuje v prehľadných poliach, obrázky sa ukladajú v úspornom formáte WebP a v Google testoch kvality, prístupnosti a SEO má úvodná stránka 100 bodov.
 
 Dôvod: menej kódu navyše, jednoduchšia údržba a web, ktorý sa dá ďalej rozvíjať bez závislosti od buildera.
+
+### Prvých 30 dní na novom základe
+
+Mesiac po prechode (17. 11. – 16. 12. 2026) web ukázal Google 260-krát a priniesol 35 kliknutí, takmer rovnako ako mesiac predtým (237 zobrazení, 37 kliknutí). Presne to bol cieľ: návštevníci ani Google nemuseli nič spoznávať odznova. Pribudli aj prvé zobrazenia na hľadanie „rekonštrukcie domov Piešťany“. Čísla po 90 dňoch doplním vo februári.

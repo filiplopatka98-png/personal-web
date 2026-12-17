@@ -55,3 +55,7 @@ Build took 3 weeks, and I've been **actively maintaining the site since** — ad
 A year in, we moved the Profi House website from an off-the-shelf theme and page builder to a custom WordPress theme. For visitors nothing changed: the same design, the same copy, the same URLs, so neither Google nor customers had to get used to anything new. What changed is what you don't see: content is edited in clear, structured fields, images are stored in the lightweight WebP format, and the homepage scores 100 in Google's best-practices, accessibility and SEO tests.
 
 The reason: less extra code, simpler maintenance and a website that can keep growing without depending on a page builder.
+
+### The first 30 days on the new foundation
+
+In the month after the switch (17 Nov – 16 Dec 2026), Google showed the website 260 times and it brought 35 clicks, almost the same as the month before (237 impressions, 37 clicks). That was exactly the goal: neither visitors nor Google had to learn anything from scratch. The first impressions for the search “rekonštrukcie domov Piešťany” (house renovations Piešťany) also appeared. I'll add the 90-day numbers in February.
