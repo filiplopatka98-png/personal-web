@@ -25,7 +25,7 @@ Web, ktorý fungoval včera, dnes ukazuje bielu obrazovku alebo hlášku o kriti
 
 1. **Zapíš si presný text chyby** a čas, kedy sa objavila. Urob screenshot.
 2. **Zisti, čo sa zmenilo naposledy.** Aktualizácia jadra, pluginu, témy, zmena PHP na hostingu, nový plugin. Vinník je veľmi často to posledné, čo sa menilo.
-3. **Pozri do e-mailu administrátora.** Od WordPressu 5.2 pri kritickej chybe príde e-mail s tajným odkazom na režim obnovy.
+3. **Pozri do e-mailu administrátora.** Od WordPressu 5.2 pri kritickej chybe príde e-mail s tajným odkazom na režim obnovy. Ak e-mail z WordPressu nepríde alebo skončí v spame, pozri [e-maily z webu v spame: SPF, DKIM a DMARC](/blog/objednavkove-emaily-spam-spf-dkim-dmarc/).
 4. **Urob zálohu súborov a databázy**, aj keď je web pokazený. Pri každom ďalšom kroku môžeš niečo zhoršiť a záloha je tvoj návrat.
 5. **Skontroluj, či nepadá hosting.** Ak neodpovedajú ani iné stránky na tom istom serveri, problém nie je vo WordPresse.
 

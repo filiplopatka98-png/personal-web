@@ -62,7 +62,7 @@ When I started watching this site in Search Console, it was clean technically: 1
 
 According to [Google's documentation](https://support.google.com/webmasters/answer/7440203?hl=en) this means Google found the URL but has not crawled it yet, and it need not be a problem on the site. The site was new and had few links from outside. The diagnosis was therefore "the technical side is fine, Google needs a reason to come". What helped was manually requesting indexing of the important URLs in the URL Inspection tool, plus new articles. Today Search Console reports 38 indexed pages and the site appears for 116 different queries, against 5 queries at the start. Clicks are still few, so it is not a success yet, only the right direction.
 
-The lesson for an audit: tell apart whether the problem is on your site or whether the ball is in Google's court. The first gets fixed; the second takes patience and links.
+The lesson for an audit: tell apart whether the problem is on your site or whether the ball is in Google's court. The first gets fixed; the second takes patience and links. How to track results after an audit is covered in [How to measure SEO in Search Console](/en/blog/ako-vyhodnotit-seo-search-console/).
 
 ## A basic audit in 30 minutes, free
 

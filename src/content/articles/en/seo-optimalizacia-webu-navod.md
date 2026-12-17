@@ -1,12 +1,12 @@
 ---
-title: "SEO optimization guide: how to do it step by step (2026)"
+title: "SEO optimization guide: 7 steps from indexing to content (2026)"
 date: 2026-11-17
 read: 6
 tags: ["SEO"]
 excerpt: "A practical guide to SEO for business websites: indexing, technical basics, keywords and content. The order of steps that saves time and money."
-metaDescription: "SEO optimization guide: how to do it step by step. Indexing, technical basics, keywords, content and links. Run through 7 steps on your own site."
+metaDescription: "SEO optimization guide in 7 steps. Start with indexing, not articles: technical basics, keywords, content and links in an order that saves time."
 featured: false
-updated: 2026-12-10
+updated: 2026-12-17
 faq:
   - q: "How do I do SEO when I'm just starting?"
     a: "First check in Search Console that Google can see your site. Then the technical foundation, and only then articles."
@@ -58,7 +58,7 @@ Link every new article to a related service and back. It helps Google understand
 
 ## 7. Measure and adjust
 
-After 4 to 6 weeks, look in Search Console at queries with many impressions and a low CTR. Rewrite the title and meta description there. It is the cheapest change that often brings the most clicks. If you would rather have someone else review the site, see [what an SEO audit should include and what it costs](/en/blog/seo-audit-co-obsahuje-cena/).
+After 4 to 6 weeks, look in Search Console at queries with many impressions and a low CTR. Rewrite the title and meta description there. It is the cheapest change that often brings the most clicks. If you would rather have someone else review the site, see [what an SEO audit should include and what it costs](/en/blog/seo-audit-co-obsahuje-cena/). How to read the numbers in Search Console and which are just noise is in [How to measure SEO in Search Console](/en/blog/ako-vyhodnotit-seo-search-console/).
 
 ## Website optimization: SEO is only one part
 

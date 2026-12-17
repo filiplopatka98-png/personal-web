@@ -63,7 +63,7 @@ Keď som tento web začal sledovať v Search Console, mal som čisto po technick
 
 Podľa [dokumentácie Googlu](https://support.google.com/webmasters/answer/7440203) to znamená, že Google adresu našiel, ale ešte ju neprehľadal, a nemusí ísť o chybu na webe. Web bol nový a mal málo odkazov zvonka. Diagnóza teda znela „technika je v poriadku, treba Googlu dať dôvod prísť“. Pomohlo ručné vyžiadanie indexácie dôležitých adries v Kontrole webovej adresy a nové články. Dnes hlási Search Console 38 indexovaných stránok a web sa zobrazuje na 116 rôznych dopytov, zatiaľ čo na začiatku to bolo 5 dopytov. Kliknutí je zatiaľ málo, takže to ešte nie je úspech, len správny smer.
 
-Poučenie pre audit: dôležité je rozlíšiť, či je problém na tvojom webe, alebo je na ťahu Google. Prvé sa opravuje, na druhé treba trpezlivosť a odkazy.
+Poučenie pre audit: dôležité je rozlíšiť, či je problém na tvojom webe, alebo je na ťahu Google. Prvé sa opravuje, na druhé treba trpezlivosť a odkazy. Ako výsledky sledovať po audite, je v článku [Ako vyhodnotiť SEO v Search Console](/blog/ako-vyhodnotit-seo-search-console/).
 
 ## Základný audit za 30 minút zadarmo
 

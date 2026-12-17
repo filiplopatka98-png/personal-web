@@ -1,12 +1,12 @@
 ---
-title: "SEO optimalizácia: návod krok za krokom, ako na to (2026)"
+title: "SEO optimalizácia návod: 7 krokov od indexácie po obsah (2026)"
 date: 2026-11-17
 read: 6
 tags: ["SEO"]
 excerpt: "Praktický návod na SEO optimalizáciu webu pre firmy: indexácia, technický základ, kľúčové slová a obsah. Poradie krokov, ktoré ušetrí čas aj peniaze."
-metaDescription: "SEO optimalizácia návod: ako na to krok za krokom. Indexácia, technický základ, kľúčové slová, obsah a odkazy. Prejdi si 7 krokov na svojom webe."
+metaDescription: "SEO optimalizácia návod v 7 krokoch. Začni indexáciou, nie článkami: technický základ, kľúčové slová, obsah a odkazy v poradí, ktoré šetrí čas."
 featured: false
-updated: 2026-12-10
+updated: 2026-12-17
 faq:
   - q: "Ako na SEO, keď s tým začínam?"
     a: "Najprv over v Search Console, že Google web vidí. Potom technický základ a až potom články."
@@ -58,7 +58,7 @@ Z každého nového článku daj odkaz na súvisiacu službu a naopak. Pomáha t
 
 ## 7. Meraj a upravuj
 
-Po 4 až 6 týždňoch pozri v Search Console dotazy s veľa zobrazeniami a nízkym CTR. Tam uprav title a metaopis. Je to najlacnejšia úprava, ktorá často prinesie najviac klikov. Ak chceš web nechať skontrolovať niekým iným, pozri, [čo má SEO audit obsahovať a koľko stojí](/blog/seo-audit-co-obsahuje-cena/).
+Po 4 až 6 týždňoch pozri v Search Console dotazy s veľa zobrazeniami a nízkym CTR. Tam uprav title a metaopis. Je to najlacnejšia úprava, ktorá často prinesie najviac klikov. Ak chceš web nechať skontrolovať niekým iným, pozri, [čo má SEO audit obsahovať a koľko stojí](/blog/seo-audit-co-obsahuje-cena/). Ako čítať čísla v Search Console a ktoré sú len šum, je v článku [Ako vyhodnotiť SEO v Search Console](/blog/ako-vyhodnotit-seo-search-console/).
 
 ## Optimalizácia webu: SEO je len jedna časť
 

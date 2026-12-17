@@ -1,10 +1,10 @@
 ---
-title: "SEO pre WordPress a WooCommerce: technický základ, ktorý treba mať v poriadku"
+title: "SEO optimalizácia WordPress a WooCommerce: technický základ"
 date: 2026-11-18
 read: 7
 tags: ["SEO", "WooCommerce", "WordPress"]
 excerpt: "SEO optimalizácia WordPressu a WooCommerce e-shopu: duplicitné URL z filtrov, indexácia, presmerovania po migrácii a rýchlosť. Postup z reálnych e-shopov."
-metaDescription: "SEO optimalizácia WordPress a WooCommerce: filtre a duplicity, kanonické adresy, sitemap, presmerovania po migrácii a rýchlosť. Praktický postup."
+metaDescription: "SEO optimalizácia WordPress a WooCommerce: duplicitné URL z filtrov, kanonické adresy, sitemap, presmerovania po migrácii a rýchlosť. Praktický postup."
 featured: false
 faq:
   - q: "Je WordPress dobrý na SEO?"

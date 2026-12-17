@@ -25,7 +25,7 @@ A site that worked yesterday shows a white screen or a critical error today. It 
 
 1. **Write down the exact error text** and the time it appeared. Take a screenshot.
 2. **Find out what changed last.** A core, plugin or theme update, a PHP change at the host, a new plugin. The culprit is very often the last thing that changed.
-3. **Check the admin email.** Since WordPress 5.2, a fatal error triggers an email with a secret recovery mode link.
+3. **Check the admin email.** Since WordPress 5.2, a fatal error triggers an email with a secret recovery mode link. If the email from WordPress does not arrive or lands in spam, see [site emails going to spam: SPF, DKIM and DMARC](/en/blog/objednavkove-emaily-spam-spf-dkim-dmarc/).
 4. **Back up the files and the database**, even though the site is broken. Every further step can make things worse, and the backup is your way back.
 5. **Check whether the hosting is down.** If other sites on the same server do not respond either, the problem is not in WordPress.
 
