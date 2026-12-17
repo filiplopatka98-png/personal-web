@@ -1,13 +1,16 @@
 ---
-title: "Slovak payment gateways in 2026: GoPay, Stripe, Tatra Banka, ComGate"
+title: "Slovak payment gateways 12/2026: GoPay, Stripe, Tatra Banka, ComGate"
 date: 2026-04-22
 read: 7
 tags: ["WooCommerce", "Process"]
 excerpt: "A comparison of four payment gateways for a small Slovak online store. Fees, integration, payout speed, sandbox, and refunds — concrete numbers and when each one wins."
 featured: false
+updated: 2026-12-17
 ---
 
 A client, two months ago: "we spent a whole day picking a payment gateway, because every comparison site was just copy-pasted marketing fluff." Fair complaint. Here's a comparison of the four main players for a **small-to-mid Slovak online store** — from the perspective of a developer who has integrated all of them.
+
+> **Updated 17 December 2026:** GoPay, Stripe and ComGate fees checked against their current public price lists for Slovakia. Tatra banka does not publish CardPay pricing; fees are set in the contract. Prices exclude VAT and can change, so check them before you sign.
 
 Comparison criteria:
 1. Fees (transaction %, monthly fees)
@@ -21,10 +24,10 @@ Comparison criteria:
 A Czech player, long dominant in both Slovakia and Czechia.
 
 **Fees:**
-- Monthly fee: €0
-- Transaction fee: 1.4% + €0.10 (cards), 0.6% (Apple Pay / Google Pay), 0.8% (bank transfer)
-- Setup fee: €0
-- Refund fee: €0
+- Transaction fee: **0.95% + €0**, the same for cards, Apple Pay, Google Pay and bank transfers
+- Monthly fee: €3.50 with monthly volume up to €2,000 (Growth plan); the Start plan for new stores is free for 6 months up to €2,000 a month
+- Setup and cancellation: €0
+- New-merchant offer: the Growth plan has no transaction fees for the first 3 months or up to €20,000 in volume
 
 **WooCommerce integration:**
 - Official plugin: [GoPay Payment Gateway for WooCommerce](https://www.gopay.com/sk/integrations) — decent quality, updated quarterly. Installation: enter your goid, secret, flip sandbox/production. About 20 minutes.
@@ -41,7 +44,7 @@ GoPay has a separate sandbox account (`gw.sandbox.gopay.com`). Test cards (4444 
 **Refund flow:**
 From the Woo admin via Order → Refund, which triggers a refund through the GoPay API. It works, but **partial refunds** occasionally have a bug where the amount is off by a few cents. Full refunds are trouble-free.
 
-**When GoPay wins:** a Czech or Slovak client who wants support in their native language; a lower-volume store where T+3 doesn't hurt; no monthly fee.
+**When GoPay wins:** a Czech or Slovak client who wants support in their native language; a store where T+3 doesn't hurt; a low percentage rate with no fixed fee per payment, which wins on small orders.
 
 ## Stripe
 
@@ -49,7 +52,7 @@ A global player, fully available in the EU. It has worked in Slovakia since 2019
 
 **Fees:**
 - Monthly fee: €0
-- Transaction fee: 1.5% + €0.25 (EEA cards), 3.25% + €0.25 (non-EEA cards), 0.8% + €0.30 capped at €6 (SEPA Direct Debit)
+- Transaction fee: 1.5% + €0.25 (standard EEA cards), 2.8% + €0.25 (premium EEA cards), 2.5% + €0.25 (UK cards), 3.15% + €0.25 (other international cards); +2% if currency conversion is needed
 - Setup fee: €0
 - Apple Pay / Google Pay: same as cards
 
@@ -84,10 +87,9 @@ Flawless. Partial and full refunds straight from the Woo admin, and Stripe proce
 A traditional Slovak player. The bank sets up a merchant account for you.
 
 **Fees:**
-- Monthly fee: ~€15/month (depends on the plan)
-- Transaction fee: 1.2% (the lowest in the lineup, if you're counting on high volume)
-- Setup fee: ~€100 (negotiable)
-- Refund fee: €0
+- Tatra banka does not publish CardPay pricing (it is not in the business price list effective 31 March 2026); fees are negotiated in the contract.
+- Requirement: a business account at Tatra banka.
+- Payout: the next business day to your Tatra banka account.
 
 **WooCommerce integration:**
 The official CardPay module works, but the integration is a slog. Setup: you have to request a test account from the bank (about a week's wait), get a certificate, and integrate via API configuration.
@@ -108,17 +110,17 @@ The bank gives you a test endpoint and test card numbers. The UX is very 2010. I
 **Refund flow:**
 Historically, refunds were handled through the bank (for example, Internet banking → refund request) rather than directly from the Woo admin, which was unintuitive for the people managing the store. (Newer modules do support refunds from the Woo admin — check the current version.)
 
-**When CardPay wins:** a client with **high volume (over €500k/year)** for whom the lower 1.2% rate offsets the ~€180/year in monthly fees. Plus a client who already has a business account with Tatra banka and wants a single vendor. For small stores, it's needlessly complicated.
+**When CardPay wins:** a client with **high volume** who negotiates an individual rate with the bank, and a client who already has a business account with Tatra banka and wants a single vendor. For small stores, it's needlessly complicated.
 
 ## ComGate
 
 A Czech player growing fast, and popular in Slovakia too since 2020.
 
 **Fees:**
-- Monthly fee: €0
-- Transaction fee: 1.39% + €0.07 (cards)
-- Setup fee: €0
-- Refund fee: €0
+- Transaction fee (Easy plan): **1% + €0** for EU consumer cards, 2% for business and non-EU cards, 1% for bank transfers
+- Monthly fee: €4, free at higher volume and for a second and further store
+- Refund: €0.20, chargeback: €40
+- Setup: €0; a new client can take card payments up to €2,000 a month free for the first 6 months (Start plan)
 
 **WooCommerce integration:**
 [The ComGate plugin](https://help.comgate.cz/) — reasonably maintained, setup around 25 minutes. The dashboard has nice statistics and a real-time transaction overview.
@@ -137,9 +139,9 @@ Straight from the Woo admin, no problems. A refund goes through cleanly within 2
 
 | | GoPay | Stripe | Tatra CardPay | ComGate |
 |---|---|---|---|---|
-| Monthly fee | €0 | €0 | €15 | €0 |
-| Transaction fee | 1.4% + €0.10 | 1.5% + €0.25 | 1.2% | 1.39% + €0.07 |
-| Setup fee | €0 | €0 | ~€100 | €0 |
+| Monthly fee | €3.50 (up to €2,000 volume) | €0 | contract | €4 (€0 at higher volume) |
+| Transaction fee | 0.95% + €0 | 1.5% + €0.25 | contract | 1% + €0 |
+| Setup fee | €0 | €0 | contract | €0 |
 | Payout speed | T+3 | T+2 | T+1 / T+2 | T+1 |
 | Plugin quality | Decent | Excellent | Dated | Decent |
 | Sandbox | OK | Excellent | Dated | OK |
@@ -147,9 +149,9 @@ Straight from the Woo admin, no problems. A refund goes through cleanly within 2
 
 ## The real recommendation
 
-- **Default choice:** Stripe. Best tooling, fast payouts, the easiest developer experience. The fees are slightly higher, but you get the value for them.
-- **Local clients who want support in Slovak/Czech:** ComGate or GoPay. ComGate has faster payouts, GoPay is more established.
-- **High-volume store (over €500k/year) with an account at Tatra banka:** CardPay pays off — the 1.2% rate covers even the ~€180/year in monthly fees.
+- **Default choice:** Stripe. Best tooling, fast payouts, the easiest developer experience. The fees are higher (a €20 order costs €0.55, versus €0.19 with GoPay), but you get the value for them.
+- **Local clients who want support in Slovak/Czech or the lowest fee:** GoPay (0.95%) or ComGate (1%). ComGate has faster payouts, GoPay a slightly lower rate.
+- **High-volume store with an account at Tatra banka:** CardPay, if you negotiate a rate below the 0.95% to 1% of GoPay and ComGate.
 - **A combination:** Stripe (default) + GoPay (for those who prefer a "local" gateway). Woo supports this natively — the customer chooses at checkout.
 
 ## The weak spots nobody talks about
