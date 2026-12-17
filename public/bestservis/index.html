@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BESTSERVIS SK – prenájom dieselagregátov | ukážkový návrh</title>
+<meta name="description" content="Prenájom dieselagregátov a elektrocentrál – zálohovanie, náhradné dodávky elektriny počas odstávky alebo poruchy, energia pre stavby, výrobu, festivaly a eventy. BESTSERVIS SK s.r.o., Lozorno.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#E8E125">
+<link rel="preload" href="assets/fonts/barlow-condensed-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/festival-podium-760.webp" imagesrcset="assets/festival-podium-760.webp 760w, assets/festival-podium-1080.webp 1080w, assets/festival-podium-1440.webp 1440w" imagesizes="(max-width: 860px) 100vw, 55vw">
+<!-- Umami: cookieless analytika, rovnaké website ID ako lopatka.sk; meria len na živej doméne. -->
+<script defer src="https://cloud.umami.is/script.js" data-website-id="082f80b3-7d25-46e5-b47e-4a20bf11b4e8" data-domains="lopatka.sk"></script>
+<style>
+@font-face{font-family:"BC";font-weight:700;font-display:swap;src:url(assets/fonts/barlow-condensed-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF}
+@font-face{font-family:"BC";font-weight:700;font-display:swap;src:url(assets/fonts/barlow-condensed-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+20A0-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"BC";font-weight:800;font-display:swap;src:url(assets/fonts/barlow-condensed-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF}
+@font-face{font-family:"BC";font-weight:800;font-display:swap;src:url(assets/fonts/barlow-condensed-latin-ext-800-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+20A0-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"B";font-weight:400;font-display:swap;src:url(assets/fonts/barlow-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF}
+@font-face{font-family:"B";font-weight:400;font-display:swap;src:url(assets/fonts/barlow-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+20A0-20C0,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"B";font-weight:600;font-display:swap;src:url(assets/fonts/barlow-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF}
+@font-face{font-family:"B";font-weight:600;font-display:swap;src:url(assets/fonts/barlow-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+20A0-20C0,U+2C60-2C7F,U+A720-A7FF}
+
+:root{--y:#E8E125;--y2:#F4F09A;--k:#141413;--k2:#2A2A27;--paper:#FFFEF4;--line:#14141326;--mute:#55554C}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;font-family:"B",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:18px;line-height:1.55;color:var(--k);background:var(--paper);-webkit-text-size-adjust:100%;overflow-x:clip}
+h1,h2,h3,p,ul,ol,figure,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4.5vw,56px)}
+.c{font-family:"BC","Arial Narrow",sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.005em}
+.k{display:block;font:700 15px/1.2 "BC","Arial Narrow",sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 26px;font:800 19px/1 "BC","Arial Narrow",sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:2px solid var(--k);background:var(--k);color:var(--y);cursor:pointer;transition:transform .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn.ol{background:transparent;color:var(--k)}
+.btn.yl{background:var(--y);color:var(--k);border-color:var(--y)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--k);outline-offset:3px}
+.dark a:focus-visible,.dark button:focus-visible,.dark input:focus-visible{outline-color:var(--y)}
+.hz{height:26px;background:repeating-linear-gradient(-45deg,var(--k) 0 20px,var(--y) 20px 40px)}
+h2.t{font:800 clamp(40px,6.4vw,84px)/.96 "BC","Arial Narrow",sans-serif;text-transform:uppercase;margin:10px 0 22px}
+section{padding:clamp(64px,9vw,112px) 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* hlavička */
+.top{position:sticky;top:0;z-index:50;background:var(--y);border-bottom:2px solid var(--k)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px}
+.logo{display:flex;align-items:baseline;text-decoration:none;font:800 30px/1 "BC","Arial Narrow",sans-serif;letter-spacing:.01em}
+.logo span{font-weight:700;margin-left:1px;position:relative}
+.logo span::after{content:"";position:absolute;left:0;right:-8px;bottom:-5px;height:3px;background:var(--k);clip-path:polygon(0 0,calc(100% - 8px) 0,100% 50%,calc(100% - 8px) 100%,0 100%)}
+.menu{display:flex;gap:30px;font:700 18px "BC","Arial Narrow",sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.menu a{text-decoration:none;padding:12px 0}
+.menu a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+.top .btn{min-height:46px;padding:0 18px;font-size:18px}
+@media(max-width:900px){.menu{display:none}}
+
+/* úvod */
+.hero{background:var(--y);padding:0}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:stretch}
+.hero .txt{padding:clamp(36px,6vw,80px) clamp(18px,4.5vw,56px) clamp(40px,6vw,72px);display:flex;flex-direction:column;justify-content:center;gap:24px;max-width:640px;margin-left:auto;width:100%}
+.hero h1{font:800 clamp(60px,10vw,140px)/.93 "BC","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:-.005em}
+.hero p{font-size:clamp(18px,1.6vw,21px);max-width:30em}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px}
+.hero figure{position:relative;min-height:420px}
+.hero figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:96% 60%}
+.hero figcaption{position:absolute;right:14px;bottom:14px;background:var(--k);color:#fff;font:700 14px/1.2 "BC","Arial Narrow",sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;max-width:calc(100% - 28px)}
+@media(max-width:860px){.hero .grid{grid-template-columns:1fr}.hero .txt{margin:0;max-width:none}.hero figure{min-height:0;aspect-ratio:4/3}}
+
+/* kde */
+.where{background:var(--k);color:var(--y);overflow:hidden}
+.where ul{display:flex;flex-wrap:wrap;gap:6px 28px;padding:18px 0}
+.where li{font:800 clamp(24px,3vw,34px)/1 "BC","Arial Narrow",sans-serif;text-transform:uppercase;display:flex;align-items:center;gap:28px}
+.where li+li::before{content:"";width:10px;height:10px;background:var(--y);transform:rotate(45deg)}
+
+/* služby */
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:3px solid var(--k)}
+.svc li{padding:26px 28px 30px 0;border-bottom:2px solid var(--line);display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px 18px}
+.svc li:nth-child(odd){border-right:2px solid var(--line)}
+.svc li:nth-child(even){padding-left:28px}
+.svc b{font:800 42px/1 "BC","Arial Narrow",sans-serif;grid-row:span 2}
+.svc h3{font:800 clamp(26px,2.6vw,32px)/1 "BC","Arial Narrow",sans-serif;text-transform:uppercase}
+.svc p{color:var(--mute);font-size:17px}
+@media(max-width:760px){.svc{grid-template-columns:1fr}.svc li:nth-child(odd){border-right:0}.svc li:nth-child(even){padding-left:0}}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:end;margin-bottom:36px}
+.intro p{font-size:19px;color:var(--k2)}
+@media(max-width:860px){.intro{grid-template-columns:1fr}}
+
+/* realizácie */
+.refs{background:var(--y)}
+.lineup{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.lineup ol{border-top:3px solid var(--k)}
+.lineup li{border-bottom:2px solid var(--k);padding:10px 0 12px;display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lineup li strong{font:800 clamp(30px,4.4vw,60px)/.95 "BC","Arial Narrow",sans-serif;text-transform:uppercase}
+.lineup li:nth-child(n+3) strong{font-size:clamp(26px,3.4vw,44px)}
+.lineup li:nth-child(n+5) strong{font-size:clamp(22px,2.6vw,34px)}
+.lineup li span{font-size:15px;text-align:right;max-width:15em;flex:none}
+.lineup figure{display:flex;flex-direction:column;gap:12px}
+.lineup figure img{width:100%;aspect-ratio:3/4;object-fit:cover;border:3px solid var(--k)}
+.lineup figcaption{font-size:16px}
+@media(max-width:860px){.lineup{grid-template-columns:1fr}.lineup figure img{aspect-ratio:4/3}.lineup li{flex-direction:column;gap:2px}.lineup li span{text-align:left;max-width:none}}
+
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:clamp(40px,6vw,72px)}
+.gal figure{background:var(--paper);border:3px solid var(--k)}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.gal figcaption{padding:12px 14px 14px;font-size:16px;line-height:1.4;border-top:3px solid var(--k)}
+.gal figcaption b{display:block;font:800 22px/1 "BC","Arial Narrow",sans-serif;text-transform:uppercase;margin-bottom:4px}
+@media(max-width:900px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.gal{grid-template-columns:1fr}}
+.more{margin-top:28px}
+
+
+/* kalkulačky */
+.calcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.cc{border:3px solid var(--k);background:#fff;display:flex;flex-direction:column}
+.cc h3{font:800 26px/1.05 "BC","Arial Narrow",sans-serif;background:var(--y);padding:12px 16px;border-bottom:3px solid var(--k)}
+.cc .in{padding:16px 16px 4px;display:flex;flex-direction:column}
+.cc .fld{margin-bottom:12px}
+.cc .seg{display:flex;gap:6px;margin-bottom:12px}
+.cc .seg label{flex:1;position:relative}
+.cc .seg input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.cc .seg span{display:flex;align-items:center;justify-content:center;min-height:46px;border:2px solid #cfcec4;font-weight:600;font-size:16px}
+.cc .seg input:checked+span{border-color:var(--k);background:var(--y)}
+.cc .seg input:focus-visible+span{outline:3px solid var(--k);outline-offset:2px}
+.cc output{display:block;margin-top:auto;background:var(--k);color:#fff;padding:12px 16px;font-size:15px}
+.cc output b{display:block;font:800 38px/1.05 "BC","Arial Narrow",sans-serif;color:var(--y)}
+.cnote{margin-top:22px;font-size:16px;color:var(--mute);max-width:52em}
+@media(max-width:980px){.calcs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.calcs{grid-template-columns:1fr}}
+
+/* čo je agregát */
+.what{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.what p+p{margin-top:14px}
+.what dl{border-top:3px solid var(--k)}
+.what dl div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:2px solid var(--line)}
+.what dt{font:800 24px/1.1 "BC","Arial Narrow",sans-serif}
+.what dd{font-size:16px;color:var(--mute)}
+@media(max-width:860px){.what{grid-template-columns:1fr}}
+
+/* dopyt */
+.dark{background:var(--k);color:#fff}
+.dark .k{color:var(--y)}
+.form-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start}
+.form-grid .lead p{color:#d6d5cc;font-size:19px}
+.form-grid .lead ul{margin-top:24px;border-top:2px solid #ffffff2e}
+.form-grid .lead li{padding:12px 0;border-bottom:2px solid #ffffff2e;font-size:17px;color:#d6d5cc}
+.form-grid .lead li b{color:#fff}
+@media(max-width:900px){.form-grid{grid-template-columns:1fr}}
+#f{background:#fff;color:var(--k);padding:clamp(22px,3vw,36px);border-top:8px solid var(--y)}
+.prog{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:26px}
+.prog li{font:700 14px/1.2 "BC","Arial Narrow",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);border-top:5px solid #e3e2d8;padding-top:8px}
+.prog li.on{color:var(--k);border-color:var(--k)}
+.prog li.ok{color:var(--k);border-color:var(--y)}
+.step{display:none;border:0;padding:0;margin:0}
+.step.on{display:block}
+.step legend{font:800 34px/1 "BC","Arial Narrow",sans-serif;text-transform:uppercase;margin-bottom:18px;padding:0}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:18px}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.opt span{display:flex;align-items:center;min-height:56px;padding:10px 16px;border:2px solid #cfcec4;font-weight:600;font-size:17px;line-height:1.25}
+.opt input:checked+span{border-color:var(--k);background:var(--y)}
+.opt input:focus-visible+span{outline:3px solid var(--k);outline-offset:2px}
+@media(max-width:520px){.opts{grid-template-columns:1fr}}
+.sub{font:700 15px "BC","Arial Narrow",sans-serif;letter-spacing:.1em;text-transform:uppercase;margin:6px 0 10px;color:var(--mute)}
+.fld{display:flex;flex-direction:column;gap:6px;margin-bottom:16px;font-weight:600;font-size:16px}
+.fld input,.fld select,.fld textarea{font:400 17px/1.3 "B",system-ui,sans-serif;padding:13px 14px;border:2px solid #cfcec4;background:#fff;color:var(--k);border-radius:0;width:100%}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--k)}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:520px){.row2{grid-template-columns:1fr}}
+.calc{border:2px solid var(--k);padding:18px;margin:4px 0 16px;background:#fbfbf3}
+.res{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;background:var(--k);color:#fff;padding:14px 18px;margin-top:6px}
+.res strong{font:800 44px/1 "BC","Arial Narrow",sans-serif;color:var(--y)}
+.res small{flex-basis:100%;font-size:14px;color:#d6d5cc;line-height:1.4}
+.nav{display:flex;justify-content:space-between;gap:12px;margin-top:22px;flex-wrap:wrap}
+#err{color:#B42318;font-weight:600;min-height:1.4em;margin-top:10px}
+#sum{background:var(--y2);padding:14px 16px;margin-bottom:16px;font-size:16px;line-height:1.5}
+.hint{font-size:14px;color:var(--mute);margin-top:-8px;margin-bottom:14px}
+
+/* kontakt */
+.contact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;border-top:3px solid var(--k);padding-top:24px}
+.contact a{text-decoration:none}
+.contact .big{font:800 clamp(30px,3.6vw,44px)/1 "BC","Arial Narrow",sans-serif;display:block;margin-top:6px}
+.contact p{color:var(--mute);font-size:16px;margin-top:8px}
+@media(max-width:860px){.contact{grid-template-columns:1fr}}
+footer{background:var(--k);color:#d6d5cc;font-size:15px;padding:26px 0 90px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
+footer a{color:#fff}
+</style>
+</head>
+<body>
+
+<header class="top">
+ <div class="wrap">
+  <a class="logo" href="#uvod" aria-label="BESTSERVIS SK – úvod">BEST<span>servis</span></a>
+  <nav class="menu" aria-label="Hlavné menu"><a href="#sluzby">Služby</a><a href="#realizacie">Realizácie</a><a href="#kalkulacky">Kalkulačky</a><a href="#kontakt">Kontakt</a></nav>
+  <a class="btn js-demo" href="tel:+421944242020">0944 24 20 20</a>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="uvod" aria-labelledby="h1">
+ <div class="grid">
+  <div class="txt">
+   <span class="k">Prenájom dieselagregátov · Lozorno</span>
+   <h1 id="h1">Energia vždy a všade</h1>
+   <p>Dodávame elektrinu všade tam, kde neexistuje alebo nefunguje klasický rozvod – na stavby, do výroby počas odstávky, na festivaly a eventy. S palivom a obsluhou, alebo len agregát.</p>
+   <div class="acts"><a class="btn" href="#dopyt">Poslať dopyt</a><a class="btn ol" href="#realizacie">Realizácie</a></div>
+  </div>
+  <figure>
+   <img src="assets/festival-podium-760.webp" srcset="assets/festival-podium-760.webp 760w, assets/festival-podium-1080.webp 1080w, assets/festival-podium-1440.webp 1440w" sizes="(max-width: 860px) 100vw, 55vw" width="1440" height="1080" alt="Festivalové pódium a publikum, vpravo dole agregáty BESTSERVIS" fetchpriority="high">
+   <figcaption>Festival · energia pre pódium</figcaption>
+  </figure>
+ </div>
+ <div class="hz" aria-hidden="true"></div>
+</section>
+
+<div class="where" aria-label="Kde nás nájdete">
+ <div class="wrap"><ul><li>Stavby</li><li>Výroba a odstávky</li><li>Festivaly</li><li>Eventy</li><li>Obchodné centrá</li></ul></div>
+</div>
+
+<section id="sluzby" aria-labelledby="h-sluzby">
+ <div class="wrap">
+  <div class="intro">
+   <div><span class="k">Služby</span><h2 class="t" id="h-sluzby">Dodáme šťavu tam, kde nie je</h2></div>
+   <p>Záber máme široký: veľké aj menšie stavby, hudobné festivaly a podujatia známych značiek na Slovensku aj v Česku, obchodné centrá a fabriky počas výpadku a odstávky elektriny.</p>
+  </div>
+  <ul class="svc">
+   <li><b>01</b><h3>Zálohovanie dieselagregátmi</h3><p>Komplexné zálohovanie tam, kde nesmie vypadnúť prúd.</p></li>
+   <li><b>02</b><h3>Náhradná dodávka elektriny</h3><p>Počas odstávky alebo poruchy – trafostanica, VN kábel, odstávka VVN.</p></li>
+   <li><b>03</b><h3>Prenájom elektrocentrál</h3><p>Na stavby, festivaly a eventy. S obsluhou a palivom, alebo len agregát.</p></li>
+   <li><b>04</b><h3>Elektroinštalačné práce</h3><p>Komplexné elektroinštalácie, dočasná kabeláž a prenájom rozvádzačov.</p></li>
+   <li><b>05</b><h3>Energetická pohotovosť</h3><p>Keď elektrina chýba a treba ju rýchlo dostať na miesto.</p></li>
+   <li><b>06</b><h3>Predaj</h3><p>Generátory, čerpadlá a dopravníky Honda – <a class="js-demo" href="#">katalóg (PDF)</a>.</p></li>
+  </ul>
+ </div>
+</section>
+
+<section class="refs" id="realizacie" aria-labelledby="h-ref">
+ <div class="wrap">
+  <span class="k">Realizácie</span>
+  <h2 class="t" id="h-ref">Energia pre nich</h2>
+  <div class="lineup">
+   <ol>
+    <li><strong>Mercedes-Benz</strong><span>predstavenie limitovaného výročného modelu Actros</span></li>
+    <li><strong>Orange Slovensko</strong><span>signál na hudobný festival</span></li>
+    <li><strong>Burger Festival</strong><span>Bratislava, Eurovea</span></li>
+    <li><strong>Adidas</strong><span>LED stena a obrazovky, event v Ostrave</span></li>
+    <li><strong>Jaguar Land Rover</strong><span>výstavba automobilky v Nitre</span></li>
+    <li><strong>Slnečnice Bratislava</strong><span>výstavba komplexu</span></li>
+   </ol>
+   <figure>
+    <img src="assets/event-mercedes-400.webp" srcset="assets/event-mercedes-400.webp 300w, assets/event-mercedes-720.webp 540w" sizes="(max-width: 860px) 100vw, 40vw" width="540" height="720" alt="Nákladné auto Mercedes-Benz Actros na evente, osvetlené" loading="lazy">
+    <figcaption>Event Mercedes-Benz, 2016 – výroba elektrickej energie z dieselagregátu pre celé podujatie.</figcaption>
+   </figure>
+  </div>
+
+  <div class="gal">
+   <figure><img src="assets/odstavka-vvn-480.webp" srcset="assets/odstavka-vvn-480.webp 480w, assets/odstavka-vvn-960.webp 960w" sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 33vw" width="960" height="720" alt="Žltý dieselagregát BESTSERVIS pri rozvodni počas odstávky" loading="lazy"><figcaption><b>Odstávka VVN · 500 kVA</b>Prenájom dieselagregátu 500 kVA / 400 kW počas odstávky, 2016.</figcaption></figure>
+   <figure><img src="assets/tunel-480.webp" srcset="assets/tunel-480.webp 480w, assets/tunel-960.webp 960w" sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 33vw" width="960" height="720" alt="Portály tunela Višňové počas výstavby" loading="lazy"><figcaption><b>Tunel Višňové</b>Prenájom elektrocentrály na stavbe tunela, portál Dubná skala, 2016.</figcaption></figure>
+   <figure><img src="assets/stavba-slnecnice-480.webp" srcset="assets/stavba-slnecnice-480.webp 480w, assets/stavba-slnecnice-960.webp 960w" sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 33vw" width="960" height="720" alt="Agregát na prívese pri stavbe so žeriavom" loading="lazy"><figcaption><b>Slnečnice · 130 kVA</b>Výroba elektriny z dieselagregátu pre stavbu v Bratislave, 2017.</figcaption></figure>
+   <figure><img src="assets/burger-festival-480.webp" srcset="assets/burger-festival-480.webp 480w, assets/burger-festival-960.webp 960w" sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 33vw" width="960" height="466" alt="Žltý agregát na prívese pri Eurovei" loading="lazy" style="aspect-ratio:4/3"><figcaption><b>Burger Festival</b>Dieselagregát na festivale pri Eurovei v Bratislave, 2018.</figcaption></figure>
+   <figure><img src="assets/nakladka-480.webp" srcset="assets/nakladka-480.webp 480w, assets/nakladka-960.webp 960w" sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 33vw" width="960" height="720" alt="Nakladanie dieselagregátu žeriavom" loading="lazy"><figcaption><b>Doprava na miesto</b>Nakládka a preprava elektrocentrál, 2016.</figcaption></figure>
+   <figure><img src="assets/pred-trafostanicou-400.webp" srcset="assets/pred-trafostanicou-400.webp 300w, assets/pred-trafostanicou-720.webp 540w" sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 33vw" width="540" height="720" alt="Žltý agregát pri hale s pripojenou kabelážou" loading="lazy" style="aspect-ratio:4/3"><figcaption><b>Pred trafostanicou · 500 kVA</b>Agregát 500 kVA ako zdroj, kým nebola vybudovaná trafostanica, 2017.</figcaption></figure>
+  </div>
+  <div class="more"><a class="btn" href="#" data-demo>Celá fotogaléria (53 zákaziek)</a></div>
+ </div>
+</section>
+
+
+<section id="kalkulacky" aria-labelledby="h-kal">
+ <div class="wrap">
+  <div class="intro">
+   <div><span class="k">Kalkulačky</span><h2 class="t" id="h-kal">Aký veľký agregát potrebujete?</h2></div>
+   <p>Všetkých šesť výpočtov z terajšieho webu, s rovnakými vzorcami. Rátajú hneď pri písaní, aj na mobile – a s výsledkom môžete rovno <a href="#dopyt">poslať dopyt</a>.</p>
+  </div>
+  <div class="calcs">
+   <form class="cc" id="k1" aria-labelledby="k1h" onsubmit="return false">
+    <h3 id="k1h">Požiadavky na výkon</h3>
+    <div class="in">
+     <div class="seg" role="radiogroup" aria-label="Fáza"><label><input type="radio" name="f" value="1"><span>1 fáza</span></label><label><input type="radio" name="f" value="3" checked><span>3 fázy</span></label></div>
+     <div class="row2"><label class="fld">Napätie (V)<input type="number" name="v" value="400" inputmode="decimal"></label><label class="fld">Prúd (A)<input type="number" name="a" inputmode="decimal" placeholder="napr. 100"></label></div>
+     <div class="seg" role="radiogroup" aria-label="Účinník"><label><input type="radio" name="pf" value="0.8" checked><span>Účinník 0,8</span></label><label><input type="radio" name="pf" value="1"><span>Účinník 1,0</span></label></div>
+    </div>
+    <output aria-live="polite">Výkon<b data-r>– kW</b></output>
+   </form>
+   <form class="cc" id="k2" aria-labelledby="k2h" onsubmit="return false">
+    <h3 id="k2h">kW na kVA</h3>
+    <div class="in"><label class="fld">Výkon (kW)<input type="number" name="x" inputmode="decimal" placeholder="napr. 100"></label></div>
+    <output aria-live="polite">Zdanlivý výkon (účinník 0,8)<b data-r>– kVA</b></output>
+   </form>
+   <form class="cc" id="k3" aria-labelledby="k3h" onsubmit="return false">
+    <h3 id="k3h">kVA na kW</h3>
+    <div class="in"><label class="fld">Výkon agregátu (kVA)<input type="number" name="x" inputmode="decimal" placeholder="napr. 100"></label></div>
+    <output aria-live="polite">Činný výkon (účinník 0,8)<b data-r>– kW</b></output>
+   </form>
+   <form class="cc" id="k4" aria-labelledby="k4h" onsubmit="return false">
+    <h3 id="k4h">kW na HP</h3>
+    <div class="in"><label class="fld">Výkon (kW)<input type="number" name="x" inputmode="decimal" placeholder="napr. 15"></label></div>
+    <output aria-live="polite">Konská sila<b data-r>– HP</b></output>
+   </form>
+   <form class="cc" id="k5" aria-labelledby="k5h" onsubmit="return false">
+    <h3 id="k5h">Rozbeh motora (DOL)</h3>
+    <div class="in"><label class="fld">Výkon 3-fázového elektromotora (HP)<input type="number" name="x" inputmode="decimal" placeholder="napr. 20"></label></div>
+    <output aria-live="polite">Agregát na priame spustenie<b data-r>– kVA</b></output>
+   </form>
+   <form class="cc" id="k6" aria-labelledby="k6h" onsubmit="return false">
+    <h3 id="k6h">Prúd pri známom kVA</h3>
+    <div class="in">
+     <div class="seg" role="radiogroup" aria-label="Fáza"><label><input type="radio" name="f" value="1"><span>1 fáza</span></label><label><input type="radio" name="f" value="3" checked><span>3 fázy</span></label></div>
+     <div class="row2"><label class="fld">Agregát (kVA)<input type="number" name="k" inputmode="decimal" placeholder="napr. 100"></label><label class="fld">Napätie (V)<input type="number" name="v" value="400" inputmode="decimal"></label></div>
+    </div>
+    <output aria-live="polite">Prúd<b data-r>– A</b></output>
+   </form>
+  </div>
+  <p class="cnote">Kalkulačky sú len všeobecný odhad. Presný výpočet ovplyvňuje napríklad nadmorská výška, straty či účinnosť motorov – ak si nie ste istí, <a href="#dopyt">pošlite dopyt</a> alebo zavolajte a výkon spočítame spolu.</p>
+ </div>
+</section>
+
+<section id="agregat" aria-labelledby="h-agr">
+ <div class="wrap what">
+  <div>
+   <span class="k">Čo je dieselagregát</span>
+   <h2 class="t" id="h-agr">Elektráreň na mieste</h2>
+   <p>Elektrický zdrojový agregát (nazývaný aj dieselagregát, motorgenerátor, elektrocentrála alebo záložný generátor) je zariadenie, ktoré slúži ako záložný alebo primárny zdroj elektrickej energie.</p>
+   <p>Jeho základom je dieselový spaľovací motor a synchrónny generátor. Používa sa všade, kde treba zabrániť výpadkom prúdu, alebo kde elektrina zo siete nie je.</p>
+  </div>
+  <dl aria-label="Jednotky, ktoré budete potrebovať">
+   <div><dt>kVA</dt><dd>zdanlivý výkon – v ňom sa udáva veľkosť agregátu</dd></div>
+   <div><dt>kW</dt><dd>činný výkon – koľko reálne odoberajú spotrebiče</dd></div>
+   <div><dt>A</dt><dd>prúd – nájdete ho na ističi alebo štítku spotrebiča</dd></div>
+   <div><dt>cos φ</dt><dd>účinník – bežne 0,8; kW = kVA × 0,8</dd></div>
+  </dl>
+ </div>
+</section>
+
+<section class="dark" id="dopyt" aria-labelledby="h-dop">
+ <div class="wrap form-grid">
+  <div class="lead">
+   <span class="k">Dopyt na prenájom</span>
+   <h2 class="t" id="h-dop">Kedy, kde a koľko</h2>
+   <p>Štyri krátke kroky. Výkon nemusíte vedieť – spočítame ho z ampérov alebo z kW priamo vo formulári.</p>
+   <ul>
+    <li><b>Termín a miesto</b> – hneď vieme, či máme agregát voľný.</li>
+    <li><b>Výkon</b> – orientačne v kVA, presne ho doladíme spolu.</li>
+    <li><b>Obsluha</b> – s palivom a obsluhou, alebo len agregát.</li>
+   </ul>
+  </div>
+
+  <form id="f" novalidate aria-label="Dopyt na prenájom dieselagregátu">
+   <ol class="prog" aria-hidden="true"><li>Na čo</li><li>Kedy a kde</li><li>Výkon</li><li>Kontakt</li></ol>
+
+   <fieldset class="step">
+    <legend>Na čo potrebujete elektrinu?</legend>
+    <div class="opts">
+     <label class="opt"><input type="radio" name="ucel" value="Event / festival"><span>Event alebo festival</span></label>
+     <label class="opt"><input type="radio" name="ucel" value="Stavba"><span>Stavba</span></label>
+     <label class="opt"><input type="radio" name="ucel" value="Výroba – odstávka alebo porucha"><span>Výroba – odstávka alebo porucha</span></label>
+     <label class="opt"><input type="radio" name="ucel" value="Záloha / iné"><span>Záloha alebo iné</span></label>
+    </div>
+    <div class="sub">Obsluha</div>
+    <div class="opts">
+     <label class="opt"><input type="radio" name="obs" value="s obsluhou a palivom" checked><span>S obsluhou a palivom</span></label>
+     <label class="opt"><input type="radio" name="obs" value="bez obsluhy, len agregát"><span>Bez obsluhy, len agregát</span></label>
+    </div>
+   </fieldset>
+
+   <fieldset class="step">
+    <legend>Kedy a kde?</legend>
+    <div class="row2">
+     <label class="fld">Od<input type="date" id="od"></label>
+     <label class="fld">Do<input type="date" id="do"></label>
+    </div>
+    <label class="fld">Miesto (obec alebo adresa)<input type="text" id="kde" autocomplete="address-level2" placeholder="napr. Bratislava, Eurovea"></label>
+   </fieldset>
+
+   <fieldset class="step">
+    <legend>Aký výkon?</legend>
+    <div class="opts">
+     <label class="opt"><input type="radio" name="vm" value="viem" checked><span>Viem výkon v kVA</span></label>
+     <label class="opt"><input type="radio" name="vm" value="amp"><span>Spočítať z ampérov</span></label>
+     <label class="opt"><input type="radio" name="vm" value="kw"><span>Spočítať z kW</span></label>
+     <label class="opt"><input type="radio" name="vm" value="neviem"><span>Neviem, poraďte</span></label>
+    </div>
+    <div class="calc" id="c-viem"><label class="fld">Výkon agregátu (kVA)<input type="number" id="kva" min="1" inputmode="decimal" placeholder="napr. 130"></label></div>
+    <div class="calc" id="c-amp" hidden>
+     <div class="row2">
+      <label class="fld">Fáza<select id="faz"><option value="3">3-fázové, 400 V</option><option value="1">1-fázové, 230 V</option></select></label>
+      <label class="fld">Prúd (A)<input type="number" id="amp" min="1" inputmode="decimal" placeholder="napr. 160"></label>
+     </div>
+     <div class="res" aria-live="polite"><span>Orientačne</span><strong id="r-amp">– kVA</strong><small>kVA = 1,73 × 400 V × A / 1000 (3 fázy) alebo 230 V × A / 1000 (1 fáza). Viac výpočtov v časti <a href="#kalkulacky" style="color:#fff">Kalkulačky</a>.</small></div>
+    </div>
+    <div class="calc" id="c-kw" hidden>
+     <label class="fld">Odber spotrebičov (kW)<input type="number" id="kw" min="1" inputmode="decimal" placeholder="napr. 100"></label>
+     <div class="res" aria-live="polite"><span>Orientačne</span><strong id="r-kw">– kVA</strong><small>kVA = kW / 0,8 (účinník). Pri spúšťaní elektromotorov treba rezervu – doladíme.</small></div>
+    </div>
+    <p class="hint">Výpočty sú len všeobecný odhad. Ovplyvňuje ich napr. nadmorská výška či rozbeh motorov – presný výkon s Vami doladíme.</p>
+   </fieldset>
+
+   <fieldset class="step">
+    <legend>Kam Vám odpovieme?</legend>
+    <div id="sum"></div>
+    <label class="fld">Meno<input type="text" id="meno" autocomplete="name"></label>
+    <div class="row2">
+     <label class="fld">Telefón<input type="tel" id="tel" autocomplete="tel" inputmode="tel"></label>
+     <label class="fld">E-mail<input type="email" id="mail" autocomplete="email"></label>
+    </div>
+    <label class="fld">Poznámka (nepovinné)<textarea id="pozn" rows="3"></textarea></label>
+   </fieldset>
+
+   <p id="err" role="alert"></p>
+   <div class="nav">
+    <button type="button" class="btn ol" id="back">Späť</button>
+    <button type="button" class="btn" id="next">Pokračovať</button>
+    <button type="submit" class="btn" id="go">Odoslať dopyt</button>
+   </div>
+  </form>
+ </div>
+</section>
+
+<section id="kontakt" aria-labelledby="h-kon">
+ <div class="wrap">
+  <span class="k">Kontakt</span>
+  <h2 class="t" id="h-kon">Zavolajte, dohodneme sa</h2>
+  <div class="contact">
+   <div><span class="k">Telefón</span><a class="big js-demo" href="tel:+421944242020">0944 24 20 20</a></div>
+   <div><span class="k">E-mail</span><a class="big js-demo" href="mailto:info@bestservis.sk">info@bestservis.sk</a></div>
+   <div><span class="k">Sídlo</span><span class="big">Lozorno</span><p>BESTSERVIS SK s.r.o.<br>Nová 466/44, 900 55 Lozorno<br>IČO 46649298 · DIČ 2023505880<br>IČ DPH SK2023505880</p></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<div class="hz" aria-hidden="true"></div>
+<footer>
+ <div class="wrap"><span>© 2026 BESTSERVIS SK s.r.o. · Prenájom dieselagregátov</span><span>Ďalšie weby: <a class="js-demo" href="#">prenajomelektrocentral.com</a> · <a class="js-demo" href="#">dieselgenerator.sk</a></span></div>
+</footer>
+
+<style>
+.overlay{position:fixed;inset:0;z-index:80;background:#141413cc;display:none;align-items:center;justify-content:center;padding:18px}
+.overlay.open{display:flex}
+.modal{position:relative;background:#fff;max-width:500px;width:100%;padding:34px 30px 28px;border-top:8px solid var(--y)}
+.modal h3{font:800 34px/1 "BC","Arial Narrow",sans-serif;text-transform:uppercase;margin:8px 0 14px}
+.modal p{color:var(--k2);margin-bottom:12px;font-size:17px}
+.modal .x{position:absolute;right:8px;top:8px;width:44px;height:44px;border:0;background:none;font-size:28px;cursor:pointer}
+.modal .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.modal .acts .btn{min-height:46px;font-size:16px;padding:0 16px}
+#badge{position:fixed;left:14px;bottom:14px;z-index:60;display:flex;align-items:center;gap:10px;background:#fff;color:var(--k);border:2px solid var(--k);padding:6px 6px 6px 14px;font:700 14px/1.2 "BC","Arial Narrow",sans-serif;letter-spacing:.08em;box-shadow:0 6px 20px #0003;max-width:calc(100% - 28px)}
+#badge button{width:32px;height:32px;border:0;background:var(--k);color:#fff;font-size:16px;cursor:pointer;flex:none}
+</style>
+<div id="pop" class="overlay" role="dialog" aria-modal="true" aria-labelledby="popT">
+ <div class="modal">
+  <button type="button" class="x" data-close aria-label="Zavrieť">×</button>
+  <span class="k">Ukážkový návrh</span>
+  <h3 id="popT">Toto je zatiaľ len ukážka</h3>
+  <p>Túto stránku som pripravil ako <strong>nezáväzný návrh</strong> pre BESTSERVIS SK s.r.o. – zadarmo. Nie je to živá stránka, preto kontakty a formulár zatiaľ nikam nevedú. Texty aj fotky sú z Vášho terajšieho webu.</p>
+  <p>Ak sa Vám páči, spravím ju naostro – na Vašej doméne, rýchlu na mobile, a dopyty z formulára budú chodiť na Váš e-mail.</p>
+  <div class="acts">
+   <a class="btn" href="mailto:filip.lopatka98@gmail.com">Napíšte mi</a>
+   <a class="btn ol" href="tel:+421904902736">0904&nbsp;902 736</a>
+   <a class="btn ol" href="https://lopatka.sk" target="_blank" rel="noopener">lopatka.sk</a>
+  </div>
+ </div>
+</div>
+<div id="badge"><span>UKÁŽKOVÝ NÁVRH – NIE JE TO ŽIVÁ STRÁNKA</span><button type="button" id="badgeX" aria-label="Skryť upozornenie">×</button></div>
+
+<script>
+{
+/* Vzorce prevzaté z bestservis.sk a overené 17. 12. 2026 (rovnaké vstupy = rovnaké výsledky): 3 fázy počítajú s 1,73; účinník 0,8; HP = kW / 0,746; rozbeh DOL = HP × k / 1,39 (k = 5,25 pod 30 HP, 4,5 pod 50, 4,2 pod 100, inak 3,25). */
+const nf=x=>x.toLocaleString('sk-SK',{maximumFractionDigits:1});
+const N=(f,n)=>parseFloat(String(f.elements[n].value).replace(',','.'))||0;
+const R=(f)=>[...f.querySelectorAll('input[type=radio]:checked')].reduce((o,r)=>(o[r.name]=r.value,o),{});
+const K={
+ k1:f=>{const r=R(f),v=N(f,'v'),a=N(f,'a');if(!v||!a)return '– kW';const kw=(r.f==='3'?1.73:1)*v*a*parseFloat(r.pf)/1000;return nf(kw)+' kW';},
+ k2:f=>{const x=N(f,'x');return x?nf(x/0.8)+' kVA':'– kVA';},
+ k3:f=>{const x=N(f,'x');return x?nf(x*0.8)+' kW':'– kW';},
+ k4:f=>{const x=N(f,'x');return x?nf(x/0.746)+' HP':'– HP';},
+ k5:f=>{const x=N(f,'x');if(!x)return '– kVA';const k=x<30?5.25:x<50?4.5:x<100?4.2:3.25;return nf(x*k/1.39)+' kVA';},
+ k6:f=>{const r=R(f),k=N(f,'k'),v=N(f,'v');if(!k||!v)return '– A';return nf(k*1000/((r.f==='3'?1.73:1)*v))+' A';}
+};
+Object.keys(K).forEach(id=>{const f=document.getElementById(id);const u=()=>f.querySelector('[data-r]').textContent=K[id](f);f.addEventListener('input',u);f.addEventListener('change',u);u();});
+}
+{
+const $=id=>document.getElementById(id),f=$('f'),err=$('err'),steps=[...f.querySelectorAll('.step')],dots=[...f.querySelectorAll('.prog li')];
+const val=n=>(f.querySelector(`input[name=${n}]:checked`)||{}).value||'';
+const esc=s=>s.replace(/[<>&"]/g,'');
+const num=id=>parseFloat(($(id).value||'').replace(',','.'))||0;
+const fmt=x=>x?Math.round(x).toLocaleString('sk-SK')+' kVA':'– kVA';
+const kvaAmp=()=>{const a=num('amp');if(!a)return 0;return $('faz').value==='3'?1.73*400*a/1000:230*a/1000;};
+const kvaKw=()=>{const k=num('kw');return k?k/0.8:0;};
+const upd=()=>{$('r-amp').textContent=fmt(kvaAmp());$('r-kw').textContent=fmt(kvaKw());};
+['amp','faz','kw'].forEach(i=>$(i).addEventListener('input',upd));
+f.querySelectorAll('input[name=vm]').forEach(r=>r.addEventListener('change',()=>{['viem','amp','kw'].forEach(k=>$('c-'+k).hidden=r.value!==k);err.textContent='';}));
+const vykon=()=>{const m=val('vm');if(m==='viem')return num('kva')?Math.round(num('kva'))+' kVA':'';if(m==='amp')return kvaAmp()?'cca '+fmt(kvaAmp())+' (z '+num('amp')+' A)':'';if(m==='kw')return kvaKw()?'cca '+fmt(kvaKw())+' (z '+num('kw')+' kW)':'';return 'poradiť s výkonom';};
+const d=s=>s?s.split('-').reverse().map(x=>+x).join('. '):'';
+let cur=0;
+const show=(i,go=true)=>{cur=i;steps.forEach((s,k)=>s.classList.toggle('on',k===i));dots.forEach((x,k)=>{x.classList.toggle('on',k===i);x.classList.toggle('ok',k<i)});
+ $('back').style.visibility=i?'visible':'hidden';$('next').style.display=i<3?'':'none';$('go').style.display=i===3?'':'none';err.textContent='';
+ if(i===3){$('sum').innerHTML=`<b>${val('ucel')}</b> · ${val('obs')}<br>${d($('od').value)}${$('do').value?' – '+d($('do').value):''} · ${esc($('kde').value.trim())}<br>Výkon: ${vykon()}`;}
+ if(!go)return;const t=f.getBoundingClientRect().top;if(t<0||t>innerHeight*.5)f.scrollIntoView({block:'start'});};
+const check=i=>{
+ if(i===0&&!val('ucel'))return 'Vyberte, prosím, na čo elektrinu potrebujete.';
+ if(i===1){if(!$('od').value)return 'Doplňte, prosím, od kedy agregát potrebujete.';if($('do').value&&$('do').value<$('od').value)return 'Dátum „do“ je skôr ako „od“.';if(!$('kde').value.trim())return 'Doplňte, prosím, miesto.';}
+ if(i===2&&!vykon())return val('vm')==='viem'?'Doplňte výkon v kVA, alebo zvoľte výpočet.':'Doplňte hodnotu pre výpočet, alebo zvoľte „Neviem, poraďte“.';
+ if(i===3){const m=$('meno').value.trim(),t=$('tel').value.trim(),em=$('mail').value.trim();if(!m)return 'Doplňte, prosím, meno.';if(!t&&!em)return 'Doplňte telefón alebo e-mail, aby sme sa Vám mohli ozvať.';if(em&&!/^\S+@\S+\.\S+$/.test(em))return 'E-mail nevyzerá správne.';}
+ return '';};
+f.querySelectorAll('input[name=ucel]').forEach(r=>r.addEventListener('change',()=>err.textContent=''));
+$('next').addEventListener('click',()=>{const e=check(cur);if(e){err.textContent=e;return;}show(cur+1);});
+$('back').addEventListener('click',()=>show(cur-1));
+f.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT'&&cur<3){e.preventDefault();$('next').click();}});
+const pop=$('pop');let last=null;
+const open=()=>{window.umami&&umami.track&&umami.track('demo-popup',{demo:'bestservis'});last=document.activeElement;pop.classList.add('open');document.body.style.overflow='hidden';pop.querySelector('[data-close]').focus();};
+const close=()=>{pop.classList.remove('open');document.body.style.overflow='';last&&last.focus&&last.focus();};
+document.querySelectorAll('.js-demo,[data-demo]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open();}));
+pop.addEventListener('click',e=>{if(e.target===pop||e.target.hasAttribute('data-close'))close();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&pop.classList.contains('open'))close();});
+$('badgeX').addEventListener('click',()=>$('badge').remove());
+f.addEventListener('submit',e=>{e.preventDefault();const m=check(3);if(m){err.textContent=m;return;}err.textContent='';open();});
+show(0,false);
+}
+</script>
+</body>
+</html>
