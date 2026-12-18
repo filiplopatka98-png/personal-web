@@ -20,6 +20,14 @@ a{color:#0A2E8C}a:hover{color:#1F56D0}
 @keyframes vrt{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.vrtula{animation:none}}
 .up{transition:background-color .18s}.up:hover{background:rgba(169,211,255,.16)!important}.up:focus-within{outline:3px solid #FFFFFF;outline-offset:3px}
+.hl{container-type:inline-size;position:relative;z-index:5}.mb{display:none}.mb path{transform-origin:10px 8px;transition:transform .2s,opacity .2s}.mb[aria-expanded=true] path:nth-child(1){transform:rotate(45deg) translateY(6px)}.mb[aria-expanded=true] path:nth-child(2){opacity:0}.mb[aria-expanded=true] path:nth-child(3){transform:rotate(-45deg) translateY(-6px)}
+@container (max-width:700px){
+.hl .mb{display:inline-flex}
+.hl .mn{display:none!important}
+.hl .mb[aria-expanded=true]+.mn{display:flex!important;flex-direction:column;align-items:stretch!important;flex-wrap:nowrap!important;gap:0!important;position:absolute;left:0;right:0;top:100%;background:#FFFFFF;color:#0A2E8C;padding:4px 20px 24px;font-size:20px!important;box-shadow:0 18px 30px rgba(8,24,56,.22)}
+.hl .mn a{color:#0A2E8C!important;padding:15px 0!important;font-weight:700!important;border-bottom:1px solid #C6D6F4}
+.hl .mn a:last-child{margin-top:20px;background:#0A2E8C!important;color:#FFFFFF!important;border:0;border-radius:0!important;text-align:center;padding:15px!important}
+}
 *{-webkit-tap-highlight-color:transparent}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font-family:var(--f)}
@@ -76,7 +84,7 @@ a[style*="underline-offset"]:hover{text-decoration-thickness:3px}
 <main id="v-main"><div style="font-family: Archivo, 'Archivo nahrada', sans-serif; color: #0A2E8C; background: #FFFFFF; font-size: 18px; line-height: 1.55; overflow: hidden">
 
 <div style="background: #0A2E8C; color: #FFFFFF; position: relative; overflow: hidden">
-<div style="position: absolute; right: 6%; top: max(112px, calc(176px - 5vw)); bottom: 0; width: clamp(230px, 42vw, 600px)">
+<div style="position: absolute; right: 6%; top: 112px; bottom: 0; width: clamp(230px, 42vw, 600px)">
 <svg viewBox="0 0 600 600" aria-hidden="true" style="display: block; width: 100%; height: auto; overflow: visible">
 <path d="M500 420H559Q585 420 585 446V3000" fill="none" stroke="#8F4A17" stroke-width="30"></path><path d="M500 420H559Q585 420 585 446V3000" fill="none" stroke="#CF8146" stroke-width="22"></path><path d="M500 420H559Q585 420 585 446V3000" fill="none" stroke="#F3C09A" stroke-width="5"></path>
 <path d="M96 486v26M434 486v26" stroke="#9CC7FF" stroke-width="34"></path>
@@ -90,15 +98,18 @@ a[style*="underline-offset"]:hover{text-decoration-thickness:3px}
 <rect x="488" y="392" width="32" height="56" rx="5" fill="#9CC7FF"></rect>
 </svg>
 </div>
+<div class="hl">
 <header style="position: relative; max-width: 1280px; margin: 0 auto; padding: 24px clamp(20px, 4vw, 56px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; box-sizing: border-box">
 <div style="font-size: 22px; font-weight: 800; font-stretch: 125%; letter-spacing: -0.01em">GSP Cooling</div>
-<nav style="display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 17px">
+<button type="button" class="mb" aria-expanded="false" style="font: inherit; font-size: 17px; font-weight: 700; min-height: 46px; padding: 8px 16px; align-items: center; gap: 10px; border: 2px solid currentColor; border-radius: 0; background: transparent; color: inherit; cursor: pointer"><svg width="20" height="16" viewBox="0 0 20 16" aria-hidden="true"><g stroke="currentColor" stroke-width="2.5"><path d="M0 2H20"></path><path d="M0 8H20"></path><path d="M0 14H20"></path></g></svg><span>Menu</span></button>
+<nav class="mn" style="display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 17px">
 <a href="#sluzby" style="color: #FFFFFF; text-decoration: none; padding: 10px 0">Služby</a>
 <a href="#cena" style="color: #FFFFFF; text-decoration: none; padding: 10px 0">Cena</a>
 <a href="#realizacie" style="color: #FFFFFF; text-decoration: none; padding: 10px 0">Realizácie</a>
 <a href="#dopyt" style="color: #A9D3FF; text-decoration: none; padding: 10px 0; font-weight: 700">0900 000 000</a>
 </nav>
 </header>
+</div>
 <section style="position: relative; max-width: 1280px; margin: 0 auto; padding: calc(285px - 5.6vw) clamp(20px, 4vw, 56px) clamp(44px, 7vw, 96px); box-sizing: border-box">
 <h1 style="margin: 0; font-size: clamp(40px, 6.2vw, 88px); line-height: 0.98; letter-spacing: -0.035em; font-weight: 800; font-stretch: 112%; max-width: 6.6em; padding-right: 0; text-wrap: balance">Dobrú klímu pokazí zlá montáž</h1>
 <p style="margin: 24px 0 0; font-size: 20px; max-width: 27em; padding-right: 10%">Preto rúrky izolujeme, odskúšame ich tesnosť a vodu odvedieme tak, aby nikomu nekvapkala. Klimatizácie montujeme v domoch a bytoch v Seredi a okolí. Robíme aj rekuperácie a tepelné čerpadlá.</p>
@@ -247,15 +258,18 @@ a[style*="underline-offset"]:hover{text-decoration-thickness:3px}
 </div></main>
 <main id="v-sub" hidden><div style="font-family: Archivo, 'Archivo nahrada', sans-serif; color: #0A2E8C; background: #FFFFFF; font-size: 18px; line-height: 1.55">
 <div style="background: #0A2E8C; color: #FFFFFF; border-bottom: 22px solid #CF8146">
+<div class="hl">
 <header style="max-width: 1280px; margin: 0 auto; padding: 22px clamp(20px, 4vw, 56px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; box-sizing: border-box">
 <a href="#uvod" style="color: inherit; text-decoration: none; font-size: 22px; font-weight: 800; font-stretch: 125%">GSP Cooling</a>
-<nav style="display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 17px">
+<button type="button" class="mb" aria-expanded="false" style="font: inherit; font-size: 17px; font-weight: 700; min-height: 46px; padding: 8px 16px; align-items: center; gap: 10px; border: 2px solid currentColor; border-radius: 0; background: transparent; color: inherit; cursor: pointer"><svg width="20" height="16" viewBox="0 0 20 16" aria-hidden="true"><g stroke="currentColor" stroke-width="2.5"><path d="M0 2H20"></path><path d="M0 8H20"></path><path d="M0 14H20"></path></g></svg><span>Menu</span></button>
+<nav class="mn" style="display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 17px">
 <a href="#uvod" style="color: inherit; text-decoration: none; padding: 10px 0">Úvod</a>
 <a href="#realizacie" aria-current="page" style="color: inherit; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 7px; padding: 10px 0">Realizácie</a>
 <a href="#vsetky-recenzie" style="color: inherit; text-decoration: none; padding: 10px 0">Recenzie</a>
 <a href="#dopyt" style="color: inherit; text-decoration: none; padding: 10px 0; font-weight: 700">0900 000 000</a>
 </nav>
 </header>
+</div>
 <div style="max-width: 1280px; margin: 0 auto; padding: clamp(16px, 3vw, 40px) clamp(20px, 4vw, 56px) clamp(48px, 5vw, 72px); box-sizing: border-box">
 <h1 style="margin: 0; text-wrap: balance; font-size: clamp(40px, 6.2vw, 88px); line-height: 0.98; letter-spacing: -0.035em; font-weight: 800; font-stretch: 112%; max-width: 10em">Kde už chladí</h1>
 <p style="margin: 24px 0 0; font-size: 20px; max-width: 32em">Domy a byty, v ktorých sme montovali. Pri každom nájdete, čo sme riešili a ako dlho to trvalo.</p>
@@ -327,6 +341,12 @@ document.addEventListener('click',e=>{
   show(id,true);
 });
 addEventListener('popstate',()=>show(location.hash.slice(1)));
+
+// menu na mobile
+const menu=(b,o)=>{b.setAttribute('aria-expanded',String(o));$('span',b).textContent=o?'Zavrieť':'Menu'},zavri=()=>$$('.mb[aria-expanded=true]').forEach(b=>menu(b,false));
+$$('.mb').forEach(b=>b.addEventListener('click',()=>menu(b,b.getAttribute('aria-expanded')!=='true')));
+document.addEventListener('click',e=>{if(!e.target.closest('.mb'))zavri()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){const b=$('.mb[aria-expanded=true]');if(b){zavri();b.focus()}}});
 
 // otazky
 $$('.qa button').forEach(b=>b.addEventListener('click',()=>{

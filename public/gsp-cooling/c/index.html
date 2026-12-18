@@ -21,6 +21,14 @@
 body{margin:0}
 a{color:#0E2148}a:hover{color:#1552C4}
 .up{transition:background-color .18s}.up:hover{background:#E3EEFC!important}.up:focus-within{outline:3px solid #1552C4;outline-offset:3px}
+.hl{container-type:inline-size;position:relative;z-index:5}.mb{display:none}.mb path{transform-origin:10px 8px;transition:transform .2s,opacity .2s}.mb[aria-expanded=true] path:nth-child(1){transform:rotate(45deg) translateY(6px)}.mb[aria-expanded=true] path:nth-child(2){opacity:0}.mb[aria-expanded=true] path:nth-child(3){transform:rotate(-45deg) translateY(-6px)}
+@container (max-width:700px){
+.hl .mb{display:inline-flex}
+.hl .mn{display:none!important}
+.hl .mb[aria-expanded=true]+.mn{display:flex!important;flex-direction:column;align-items:stretch!important;flex-wrap:nowrap!important;gap:0!important;position:absolute;left:0;right:0;top:100%;background:#FFFFFF;color:#0E2148;padding:4px 20px 24px;font-size:20px!important;box-shadow:0 18px 30px rgba(8,24,56,.22)}
+.hl .mn a{color:#0E2148!important;padding:15px 0!important;font-weight:600!important;border-bottom:1px solid #A3D2FB}
+.hl .mn a:last-child{margin-top:20px;background:#0E2148!important;color:#FFFFFF!important;border:0;border-radius:999px!important;text-align:center;padding:15px!important}
+}
 *{-webkit-tap-highlight-color:transparent}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font-family:var(--f)}
@@ -73,15 +81,18 @@ a[style*="underline-offset"]:hover{text-decoration-thickness:3px}
 <main id="v-main"><div style="font-family: Onest, 'Onest nahrada', sans-serif; color: #0E2148; background: #FFFFFF; font-size: 18px; line-height: 1.55">
 
 <div style="background: #4F95F5">
+<div class="hl">
 <header style="max-width: 1280px; margin: 0 auto; padding: 22px clamp(20px, 4vw, 56px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; box-sizing: border-box">
 <div style="font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-size: 32px; font-weight: 900; line-height: 1">GSP Cooling</div>
-<nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; font-size: 17px">
+<button type="button" class="mb" aria-expanded="false" style="font: inherit; font-size: 17px; font-weight: 600; min-height: 46px; padding: 8px 16px; align-items: center; gap: 10px; border: 2px solid currentColor; border-radius: 999px; background: transparent; color: inherit; cursor: pointer"><svg width="20" height="16" viewBox="0 0 20 16" aria-hidden="true"><g stroke="currentColor" stroke-width="2.5"><path d="M0 2H20"></path><path d="M0 8H20"></path><path d="M0 14H20"></path></g></svg><span>Menu</span></button>
+<nav class="mn" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; font-size: 17px">
 <a href="#sluzby" style="text-decoration: none; padding: 10px 0">Služby</a>
 <a href="#cena" style="text-decoration: none; padding: 10px 0">Cena</a>
 <a href="#realizacie" style="text-decoration: none; padding: 10px 0">Realizácie</a>
 <a href="#dopyt" style="background: #0E2148; color: #FFFFFF; text-decoration: none; font-weight: 600; padding: 10px 18px; border-radius: 999px">0900 000 000</a>
 </nav>
 </header>
+</div>
 <section style="max-width: 1280px; margin: 0 auto; padding: clamp(16px, 3vw, 40px) clamp(20px, 4vw, 56px) clamp(48px, 5vw, 72px); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 24px 64px">
 <div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
 <h1 style="margin: 0; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-size: clamp(72px, 8.6vw, 120px); line-height: 0.88; font-weight: 900; text-wrap: balance">Dobrú klímu pokazí zlá montáž</h1>
@@ -218,15 +229,18 @@ a[style*="underline-offset"]:hover{text-decoration-thickness:3px}
 </div></main>
 <main id="v-sub" hidden><div style="font-family: Onest, 'Onest nahrada', sans-serif; color: #0E2148; background: #FFFFFF; font-size: 18px; line-height: 1.55">
 <div style="background: #4F95F5">
+<div class="hl">
 <header style="max-width: 1280px; margin: 0 auto; padding: 22px clamp(20px, 4vw, 56px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; box-sizing: border-box">
 <a href="#uvod" style="color: inherit; text-decoration: none; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-size: 32px; font-weight: 900; line-height: 1">GSP Cooling</a>
-<nav style="display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 17px">
+<button type="button" class="mb" aria-expanded="false" style="font: inherit; font-size: 17px; font-weight: 600; min-height: 46px; padding: 8px 16px; align-items: center; gap: 10px; border: 2px solid currentColor; border-radius: 999px; background: transparent; color: inherit; cursor: pointer"><svg width="20" height="16" viewBox="0 0 20 16" aria-hidden="true"><g stroke="currentColor" stroke-width="2.5"><path d="M0 2H20"></path><path d="M0 8H20"></path><path d="M0 14H20"></path></g></svg><span>Menu</span></button>
+<nav class="mn" style="display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 17px">
 <a href="#uvod" style="color: inherit; text-decoration: none; padding: 10px 0">Úvod</a>
 <a href="#realizacie" aria-current="page" style="color: inherit; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 7px; padding: 10px 0">Realizácie</a>
 <a href="#vsetky-recenzie" style="color: inherit; text-decoration: none; padding: 10px 0">Recenzie</a>
 <a href="#dopyt" style="color: inherit; text-decoration: none; padding: 10px 0; font-weight: 700">0900 000 000</a>
 </nav>
 </header>
+</div>
 <div style="max-width: 1280px; margin: 0 auto; padding: clamp(16px, 3vw, 40px) clamp(20px, 4vw, 56px) clamp(48px, 5vw, 72px); box-sizing: border-box">
 <h1 style="margin: 0; text-wrap: balance; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 900; font-size: clamp(72px, 8.6vw, 120px); line-height: 0.88">Kde už chladí</h1>
 <p style="margin: 24px 0 0; font-size: 20px; max-width: 32em">Domy a byty, v ktorých sme montovali. Pri každom nájdete, čo sme riešili a ako dlho to trvalo.</p>
@@ -298,6 +312,12 @@ document.addEventListener('click',e=>{
   show(id,true);
 });
 addEventListener('popstate',()=>show(location.hash.slice(1)));
+
+// menu na mobile
+const menu=(b,o)=>{b.setAttribute('aria-expanded',String(o));$('span',b).textContent=o?'Zavrieť':'Menu'},zavri=()=>$$('.mb[aria-expanded=true]').forEach(b=>menu(b,false));
+$$('.mb').forEach(b=>b.addEventListener('click',()=>menu(b,b.getAttribute('aria-expanded')!=='true')));
+document.addEventListener('click',e=>{if(!e.target.closest('.mb'))zavri()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){const b=$('.mb[aria-expanded=true]');if(b){zavri();b.focus()}}});
 
 // otazky
 $$('.qa button').forEach(b=>b.addEventListener('click',()=>{
