@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>GSP Cooling, návrh C | ukážkový návrh</title>
+<link rel="preload" href="../assets/fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/sofia-sans-extra-condensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="082f80b3-7d25-46e5-b47e-4a20bf11b4e8" data-domains="lopatka.sk"></script>
+<style>
+@font-face{font-family:'Onest';font-weight:100 900;font-display:swap;src:url(../assets/fonts/onest-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:'Onest';font-weight:100 900;font-display:swap;src:url(../assets/fonts/onest-latin-ext.woff2) format('woff2');unicode-range:U+0100-017F}
+@font-face{font-family:'Sofia Sans Extra Condensed';font-weight:1 1000;font-display:swap;src:url(../assets/fonts/sofia-sans-extra-condensed-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:'Sofia Sans Extra Condensed';font-weight:1 1000;font-display:swap;src:url(../assets/fonts/sofia-sans-extra-condensed-latin-ext.woff2) format('woff2');unicode-range:U+0100-017F}
+@font-face{font-family:'Onest nahrada';src:local('Arial'),local('ArialMT'),local('Arimo'),local('Liberation Sans'),local('Roboto');size-adjust:104.6%}
+@font-face{font-family:'Sofia Sans Extra Condensed nahrada';src:local('Arial'),local('ArialMT'),local('Arimo'),local('Liberation Sans'),local('Roboto');size-adjust:67.2%}
+.ukazka{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px 18px;background:#111;color:#fff;font:15px/1.3 system-ui,sans-serif;padding:4px 14px}
+.ukazka a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding:0 12px;font-weight:600}
+.ukazka a:hover{text-decoration:underline;color:#fff}.ukazka a[aria-current]{background:#FED23E;color:#111}.ukazka div{display:flex}
+body{margin:0}
+a{color:#0E2148}a:hover{color:#1552C4}
+.up{transition:background-color .18s}.up:hover{background:#E3EEFC!important}.up:focus-within{outline:3px solid #1552C4;outline-offset:3px}
+*{-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--f)}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--fo);outline-offset:3px}
+button,input,textarea{border-radius:0}
+a,button,input,textarea{transition:background-color .18s,color .18s,border-color .18s,transform .18s,box-shadow .18s}
+button:active,a[style*="background:"]:active{transform:scale(.97)}
+.pick{background:var(--pb,transparent);color:var(--ink)}
+.pick[aria-pressed=true]{background:var(--ink);color:var(--on,#fff)}
+.ans{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .28s ease,visibility .28s}
+.ans>div{overflow:hidden;min-height:0}
+.qa:has([aria-expanded=true]) .ans{grid-template-rows:1fr;visibility:visible}
+.qa svg{transition:transform .28s ease}.plus{transition:opacity .2s}
+.qa [aria-expanded=true] .plus{opacity:0}.qa [aria-expanded=true] svg{transform:rotate(180deg)}
+.ph{display:block;overflow:hidden;position:relative}
+.ph img{transition:transform .45s ease;cursor:zoom-in}
+.ph img:focus-visible{outline-offset:-5px}
+.up.drag{outline:3px solid var(--fo);outline-offset:3px}
+.err{font-size:15px;font-weight:600;color:var(--er)}
+[aria-invalid=true]{box-shadow:0 0 0 3px var(--er)}
+.done{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.done button{font:inherit;font-weight:700;min-height:48px;padding:8px 20px;cursor:pointer;border:2px solid currentColor;background:transparent;color:inherit;border-radius:var(--r)}
+dialog{border:0;padding:0;background:#fff;color:#14181c;width:min(94vw,900px);max-height:94vh;border-radius:var(--rp);overflow:hidden}
+dialog::backdrop{background:rgba(8,20,24,.82)}
+dialog img{display:block;width:100%;max-height:72vh;object-fit:cover}
+.lb{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;padding:14px 18px;font-size:17px}
+.lb div{display:flex;gap:8px}
+.lb button{font:inherit;font-weight:600;min-height:44px;padding:6px 16px;cursor:pointer;border:2px solid var(--ink);background:#fff;color:var(--ink);border-radius:var(--r)}
+.toast{position:fixed;left:50%;bottom:92px;transform:translate(-50%,20px);background:#14181c;color:#fff;padding:13px 20px;border-radius:var(--rp);font-size:16px;max-width:min(88vw,460px);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:9}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.bar{display:none}
+@media(max-width:700px){.bar{display:block;position:fixed;left:14px;right:14px;bottom:14px;z-index:8;text-align:center;text-decoration:none;font-weight:700;padding:16px;background:var(--bb);color:var(--bc);border-radius:var(--r);box-shadow:0 6px 24px rgba(0,0,0,.28);transform:translateY(160%);visibility:hidden;transition:transform .3s ease,visibility .3s}.bar.on{transform:none;visibility:visible}.bar:hover{color:var(--bc)}}
+@media(hover:hover){
+nav a:not([style*="background:"]):hover{text-decoration:underline!important;text-decoration-thickness:2px!important;text-underline-offset:7px!important}
+a[style*="underline-offset"]:hover{text-decoration-thickness:3px}
+.ph:hover img{transform:scale(1.05)}
+.qa button:hover{color:var(--ac)}
+.pick[aria-pressed=false]:hover{background:var(--ph)}
+.lb button:hover{background:var(--ink);color:#fff}
+.done button:hover{background:var(--ph)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+:root{--ink:#0E2148;--ac:#1552C4;--fo:#1552C4;--er:#A3123A;--ph:#E3EEFC;--fh:#fff;--r:999px;--rp:20px;--bb:#78B4F9;--bc:#0E2148;--pb:#fff;--f:Onest,'Onest nahrada',sans-serif}
+@media(hover:hover){a[style*="background: #0E2148"]:hover,button[type=submit]:hover{background:#1552C4!important;color:#fff}}
+</style>
+</head>
+<body>
+<div class="ukazka"><a href="../">Ukážkový návrh, všetky tri</a><div><a href="../a/" aria-label="Návrh A">A</a><a href="../b/" aria-label="Návrh B">B</a><a href="../c/" aria-current="page" aria-label="Návrh C">C</a></div></div>
+<main id="v-main"><div style="font-family: Onest, 'Onest nahrada', sans-serif; color: #0E2148; background: #FFFFFF; font-size: 18px; line-height: 1.55">
+
+<div style="background: #4F95F5">
+<header style="max-width: 1280px; margin: 0 auto; padding: 22px clamp(20px, 4vw, 56px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; box-sizing: border-box">
+<div style="font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-size: 32px; font-weight: 900; line-height: 1">GSP Cooling</div>
+<nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; font-size: 17px">
+<a href="#sluzby" style="text-decoration: none; padding: 10px 0">Služby</a>
+<a href="#cena" style="text-decoration: none; padding: 10px 0">Cena</a>
+<a href="#realizacie" style="text-decoration: none; padding: 10px 0">Realizácie</a>
+<a href="#dopyt" style="background: #0E2148; color: #FFFFFF; text-decoration: none; font-weight: 600; padding: 10px 18px; border-radius: 999px">0900 000 000</a>
+</nav>
+</header>
+<section style="max-width: 1280px; margin: 0 auto; padding: clamp(16px, 3vw, 40px) clamp(20px, 4vw, 56px) clamp(48px, 5vw, 72px); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 24px 64px">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<h1 style="margin: 0; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-size: clamp(72px, 8.6vw, 120px); line-height: 0.88; font-weight: 900; text-wrap: balance">Dobrú klímu pokazí zlá montáž</h1>
+<p style="margin: 0; font-size: 20px; max-width: 25em">Preto rúrky izolujeme, odskúšame ich tesnosť a vodu odvedieme tak, aby nikomu nekvapkala. Klimatizácie montujeme v domoch a bytoch v Seredi a okolí. Robíme aj rekuperácie a tepelné čerpadlá.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 26px"><a href="#dopyt" style="display: inline-block; background: #0E2148; color: #FFFFFF; text-decoration: none; font-weight: 600; padding: 16px 28px; border-radius: 999px">Dohodnúť obhliadku</a><a href="#cena" style="font-weight: 600; text-decoration: underline; text-underline-offset: 5px; padding: 10px 0">Koľko to stojí</a></div>
+</div>
+<img src="../assets/obyvacka-sirka-774.webp" srcset="../assets/obyvacka-sirka-480.webp 480w, ../assets/obyvacka-sirka-774.webp 774w" sizes="(max-width:700px) 92vw, 600px" data-v="../assets/obyvacka-sirka-774.webp" width="774" height="580" fetchpriority="high" alt="Nástenná klimatizácia na lamelovej stene v obývačke" style="flex: 1.15 1 400px; min-width: 0; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 20px; display: block; background: #E3EEFC">
+</section>
+</div>
+
+<section id="sluzby" style="background: #0E2148; color: #FFFFFF">
+<div style="max-width: 1280px; margin: 0 auto; padding: clamp(44px, 7vw, 96px) clamp(20px, 4vw, 56px); box-sizing: border-box">
+<h2 style="text-wrap: balance; margin: 0 0 32px; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 800; font-size: clamp(48px, 5.4vw, 76px); line-height: 0.95">Čo montujeme</h2>
+<div style="border-top: 2px solid #3D5483; padding: 24px 0 28px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 56px"><h3 style="margin: 0; flex: 1 1 360px; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 900; font-size: clamp(44px, 4.7vw, 66px); line-height: 0.95; color: #9ADCFB">Klimatizácie</h3><div style="flex: 1.1 1 340px; min-width: 0"><p style="margin: 0; font-size: 20px">Do jednej izby aj do celého domu. Na obhliadke zistíme, aký výkon potrebujete, aby ste neplatili za väčšiu klímu, než treba.</p><p style="margin: 12px 0 0"><strong>Značky:</strong> Vivax</p></div></div>
+<div style="border-top: 2px solid #3D5483; padding: 24px 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 56px"><h3 style="margin: 0; flex: 1 1 360px; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 800; font-size: clamp(38px, 3.3vw, 46px); line-height: 0.95; color: #8FE3E6">Rekuperácia</h3><div style="flex: 1.1 1 340px; min-width: 0"><p style="margin: 0">Vymieňa vzduch aj pri zatvorených oknách a väčšinu tepla vráti späť do domu. Najľahšie sa robí pri stavbe alebo väčšej rekonštrukcii.</p></div></div>
+<div style="border-top: 2px solid #3D5483; padding: 24px 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 56px"><h3 style="margin: 0; flex: 1 1 360px; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 800; font-size: clamp(38px, 3.3vw, 46px); line-height: 0.95; color: #A9B8FF">Tepelné čerpadlá</h3><div style="flex: 1.1 1 340px; min-width: 0"><p style="margin: 0">Vykúri dom a ohreje vodu. Najviac ušetrí v zateplenom dome s podlahovým kúrením.</p></div></div>
+<div style="border-top: 2px solid #3D5483; border-bottom: 2px solid #3D5483; padding: 24px 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 56px"><h3 style="margin: 0; flex: 1 1 360px; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 800; font-size: clamp(38px, 3.3vw, 46px); line-height: 0.95; color: #78B4F9">Servis</h3><div style="flex: 1.1 1 340px; min-width: 0"><p style="margin: 0">Klíma chladí slabo, kvapká alebo zapácha? Vyčistíme ju a skontrolujeme chladivo aj odtok vody.</p></div></div>
+</div>
+</section>
+
+<section id="cena" style="max-width: 1280px; margin: 0 auto; padding: clamp(44px, 7vw, 96px) clamp(20px, 4vw, 56px); box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 64px; margin-bottom: 32px"><h2 style="text-wrap: balance; margin: 0; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 800; font-size: clamp(48px, 5.4vw, 76px); line-height: 0.95">Koľko to stojí</h2><div style="flex: 0 1 460px; min-width: 0"><p style="margin: 0; font-size: 20px">Klíma je aj s montážou. Presnú cenu dostanete po obhliadke, tá je zadarmo. <strong>Záruka 3 roky.</strong></p><p style="margin: 8px 0 0; font-size: 15px">Ukážkové ceny</p></div></div>
+<ul style="margin: 0; padding: 0; list-style: none; border-bottom: 2px solid #0E2148">
+<li style="border-top: 2px solid #0E2148; padding: 18px 0 14px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 32px"><span style="font-size: 20px; font-weight: 600">Klíma do jednej izby</span><strong style="font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 900; font-size: clamp(48px, 5.4vw, 76px); line-height: 0.88; white-space: nowrap; color: #1552C4">od&nbsp;990&nbsp;€</strong></li>
+<li style="border-top: 2px solid #0E2148; padding: 18px 0 14px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 32px"><span style="font-size: 20px; font-weight: 600">Klíma do dvoch až troch izieb</span><strong style="font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 900; font-size: clamp(48px, 5.4vw, 76px); line-height: 0.88; white-space: nowrap; color: #1552C4">od&nbsp;1&nbsp;990&nbsp;€</strong></li>
+<li style="border-top: 2px solid #0E2148; padding: 18px 0 14px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 32px"><span style="font-size: 20px; font-weight: 600">Rozvody v novostavbe</span><strong style="font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 900; font-size: clamp(48px, 5.4vw, 76px); line-height: 0.88; white-space: nowrap; color: #1552C4">od&nbsp;290&nbsp;€</strong></li>
+<li style="border-top: 2px solid #0E2148; padding: 18px 0 14px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 32px"><span style="font-size: 20px; font-weight: 600">Čistenie a kontrola</span><strong style="font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 900; font-size: clamp(48px, 5.4vw, 76px); line-height: 0.88; white-space: nowrap; color: #1552C4">od&nbsp;60&nbsp;€</strong></li>
+</ul>
+</section>
+
+<div style="background: #E3EEFC">
+<section id="postup" style="max-width: 1280px; margin: 0 auto; padding: clamp(44px, 7vw, 96px) clamp(20px, 4vw, 56px); box-sizing: border-box">
+<h2 style="text-wrap: balance; margin: 0 0 32px; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 800; font-size: clamp(48px, 5.4vw, 76px); line-height: 0.95">Od zavolania po chladnú izbu</h2>
+<ol style="margin: 0; padding: 0; list-style: none; border-radius: 20px; overflow: hidden; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr))">
+<li style="background: #4F95F5; padding: 28px clamp(20px, 2.4vw, 32px); display: flex; flex-wrap: wrap; gap: 12px 20px; align-content: flex-start"><span style="flex: 0 0 48px; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 900; font-size: clamp(72px, 7vw, 96px); line-height: 0.85">1</span><div style="flex: 1 1 208px; min-width: 0"><h3 style="margin: 0 0 8px; font-size: 24px; line-height: 1.2; font-weight: 700; letter-spacing: -0.02em">Obhliadka</h3><p style="margin: 0">Prejdeme s vami izby a ukážeme vám, kam dať jednotky a kadiaľ pôjdu rúrky.</p></div></li>
+<li style="background: #78B4F9; padding: 28px clamp(20px, 2.4vw, 32px); display: flex; flex-wrap: wrap; gap: 12px 20px; align-content: flex-start"><span style="flex: 0 0 48px; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 900; font-size: clamp(72px, 7vw, 96px); line-height: 0.85">2</span><div style="flex: 1 1 208px; min-width: 0"><h3 style="margin: 0 0 8px; font-size: 24px; line-height: 1.2; font-weight: 700; letter-spacing: -0.02em">Cenová ponuka</h3><p style="margin: 0">Jednotky, materiál a práca zvlášť. Vidíte, za čo platíte.</p></div></li>
+<li style="background: #A3D2FB; padding: 28px clamp(20px, 2.4vw, 32px); display: flex; flex-wrap: wrap; gap: 12px 20px; align-content: flex-start"><span style="flex: 0 0 48px; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 900; font-size: clamp(72px, 7vw, 96px); line-height: 0.85">3</span><div style="flex: 1 1 208px; min-width: 0"><h3 style="margin: 0 0 8px; font-size: 24px; line-height: 1.2; font-weight: 700; letter-spacing: -0.02em">Montáž</h3><p style="margin: 0">Zakryjeme podlahu a nábytok, všetko namontujeme a upraceme po sebe.</p></div></li>
+<li style="background: #CBE9FD; padding: 28px clamp(20px, 2.4vw, 32px); display: flex; flex-wrap: wrap; gap: 12px 20px; align-content: flex-start"><span style="flex: 0 0 48px; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 900; font-size: clamp(72px, 7vw, 96px); line-height: 0.85">4</span><div style="flex: 1 1 208px; min-width: 0"><h3 style="margin: 0 0 8px; font-size: 24px; line-height: 1.2; font-weight: 700; letter-spacing: -0.02em">Spustenie</h3><p style="margin: 0">Odskúšame tesnosť, klímu spolu zapneme a ukážeme vám, ako sa ovláda a čistí.</p></div></li>
+</ol>
+<div style="margin-top: clamp(28px, 3.3vw, 44px); display: flex; flex-wrap: wrap; align-items: center; gap: 24px 40px"><img src="../assets/majster-774.webp" srcset="../assets/majster-480.webp 480w, ../assets/majster-774.webp 774w" sizes="(max-width:700px) 92vw, 400px" data-v="../assets/majster-774.webp" width="774" height="774" loading="lazy" decoding="async" alt="Remeselník na rebríku pri práci v interiéri" style="flex: none; width: clamp(130px, 17vw, 220px); height: auto; aspect-ratio: 1 / 1; background: #C9DEF8; border-radius: 50%; display: block; object-fit: cover"><div style="flex: 1 1 280px; min-width: 0"><h3 style="margin: 0 0 8px; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 800; font-size: clamp(38px, 3.3vw, 46px); line-height: 0.95">Lukáš Gašparovič</h3><p style="margin: 0; font-size: 20px; max-width: 28em">Príde k vám na obhliadku, navrhne riešenie a za montáž zodpovedá on.</p><p style="margin: 8px 0 0; font-size: 15px">Ilustračná fotka</p></div></div>
+</section>
+</div>
+
+<section style="max-width: 1280px; margin: 0 auto; padding: clamp(44px, 7vw, 96px) clamp(20px, 4vw, 56px) 0; box-sizing: border-box">
+<h2 style="text-wrap: balance; margin: 0 0 32px; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 800; font-size: clamp(48px, 5.4vw, 76px); line-height: 0.95">Kde už chladí</h2>
+<div style="display: flex; gap: 20px; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity; padding-bottom: 6px">
+<figure style="margin: 0; flex: 1 0 270px; scroll-snap-align: start; min-width: 0"><span class="ph" style="border-radius: 20px"><img src="../assets/jednotka-terasa-774.webp" srcset="../assets/jednotka-terasa-480.webp 480w, ../assets/jednotka-terasa-774.webp 774w" sizes="(max-width:700px) 92vw, 400px" data-v="../assets/jednotka-terasa-774.webp" width="774" height="774" loading="lazy" decoding="async" alt="Vonkajšia klimatizačná jednotka na terase" style="width: 100%; height: auto; aspect-ratio: 1 / 1; background: #E3EEFC; border-radius: 20px; display: block; object-fit: cover; min-width: 0"></span><figcaption style="margin-top: 12px; font-weight: 600">Šaľa, klíma do dvoch izieb<span style="display: block; font-weight: 400; font-size: 15px">Ukážka, ilustračná fotka</span></figcaption></figure>
+<figure style="margin: 0; flex: 1 0 270px; scroll-snap-align: start; min-width: 0"><span class="ph" style="border-radius: 20px"><img src="../assets/jednotka-mur-774.webp" srcset="../assets/jednotka-mur-480.webp 480w, ../assets/jednotka-mur-774.webp 774w" sizes="(max-width:700px) 92vw, 400px" data-v="../assets/jednotka-mur-774.webp" width="774" height="774" loading="lazy" decoding="async" alt="Vonkajšia klimatizačná jednotka pri tehlovom múre" style="width: 100%; height: auto; aspect-ratio: 1 / 1; background: #E3EEFC; border-radius: 20px; display: block; object-fit: cover; min-width: 0"></span><figcaption style="margin-top: 12px; font-weight: 600">Hlohovec, klíma do spálne<span style="display: block; font-weight: 400; font-size: 15px">Ukážka, ilustračná fotka</span></figcaption></figure>
+<figure style="margin: 0; flex: 1 0 270px; scroll-snap-align: start; min-width: 0"><span class="ph" style="border-radius: 20px"><img src="../assets/tepelne-cerpadlo-zahrada-774.webp" srcset="../assets/tepelne-cerpadlo-zahrada-480.webp 480w, ../assets/tepelne-cerpadlo-zahrada-774.webp 774w" sizes="(max-width:700px) 92vw, 400px" data-v="../assets/tepelne-cerpadlo-zahrada-774.webp" width="774" height="774" loading="lazy" decoding="async" alt="Tepelné čerpadlo pri bielom dome so záhradou" style="width: 100%; height: auto; aspect-ratio: 1 / 1; background: #E3EEFC; border-radius: 20px; display: block; object-fit: cover; min-width: 0"></span><figcaption style="margin-top: 12px; font-weight: 600">Sereď, tepelné čerpadlo k domu<span style="display: block; font-weight: 400; font-size: 15px">Ukážka, ilustračná fotka</span></figcaption></figure>
+</div>
+<p style="margin: 24px 0 0"><a href="#realizacie" style="font-weight: 600; text-underline-offset: 5px">Pozrieť všetky realizácie</a></p>
+</section>
+
+<section id="recenzie">
+<div style="max-width: 1280px; margin: 0 auto; padding: clamp(44px, 7vw, 96px) clamp(20px, 4vw, 56px); box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 32px; margin-bottom: 32px"><h2 style="text-wrap: balance; margin: 0; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 800; font-size: clamp(48px, 5.4vw, 76px); line-height: 0.95">Čo hovoria zákazníci</h2><p style="margin: 0; font-weight: 600">Sem sa načítajú recenzie z Google</p></div>
+<div style="display: flex; gap: 20px; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity; padding-bottom: 6px">
+<div style="flex: 1 0 300px; min-width: 0; box-sizing: border-box; scroll-snap-align: start; display: flex; flex-direction: column; gap: 14px; background: #E3EEFC; border-radius: 20px; padding: 24px; min-height: 190px"><svg width="118" height="22" viewBox="0 0 118 22" aria-hidden="true" style="display: block"><g fill="#1552C4" stroke="#1552C4" stroke-width="1.6" stroke-linejoin="round"><path transform="translate(0 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(24 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(48 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(72 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(96 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path></g></svg><p style="margin: 0">Prišli na čas, do obeda bolo hotovo a po sebe upratali.</p><p style="margin: auto 0 0; font-weight: 600">Ukážková recenzia<span style="display: block; font-weight: 400; font-size: 15px">Nahradí ju skutočná z Google</span></p></div>
+<div style="flex: 1 0 300px; min-width: 0; box-sizing: border-box; scroll-snap-align: start; display: flex; flex-direction: column; gap: 14px; background: #E3EEFC; border-radius: 20px; padding: 24px; min-height: 190px"><svg width="118" height="22" viewBox="0 0 118 22" aria-hidden="true" style="display: block"><g fill="#1552C4" stroke="#1552C4" stroke-width="1.6" stroke-linejoin="round"><path transform="translate(0 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(24 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(48 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(72 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(96 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path></g></svg><p style="margin: 0">Poradili nám menšiu jednotku, než sme chceli. Stačí a v spálni ju nepočuť.</p><p style="margin: auto 0 0; font-weight: 600">Ukážková recenzia<span style="display: block; font-weight: 400; font-size: 15px">Nahradí ju skutočná z Google</span></p></div>
+<div style="flex: 1 0 300px; min-width: 0; box-sizing: border-box; scroll-snap-align: start; display: flex; flex-direction: column; gap: 14px; background: #E3EEFC; border-radius: 20px; padding: 24px; min-height: 190px"><svg width="118" height="22" viewBox="0 0 118 22" aria-hidden="true" style="display: block"><g fill="#1552C4" stroke="#1552C4" stroke-width="1.6" stroke-linejoin="round"><path transform="translate(0 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(24 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(48 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(72 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(96 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path></g></svg><p style="margin: 0">Rúrky pripravili ešte pred omietkami, jednotky sme doplnili po nasťahovaní.</p><p style="margin: auto 0 0; font-weight: 600">Ukážková recenzia<span style="display: block; font-weight: 400; font-size: 15px">Nahradí ju skutočná z Google</span></p></div>
+</div>
+<p style="margin: 24px 0 0"><a href="#google" style="font-weight: 600; text-underline-offset: 5px">Všetky recenzie na Google</a></p>
+</div>
+</section>
+
+<section id="kedy" style="background: #4F95F5">
+<div style="max-width: 1280px; margin: 0 auto; padding: clamp(44px, 7vw, 96px) clamp(20px, 4vw, 56px); box-sizing: border-box">
+<h2 style="text-wrap: balance; margin: 0; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 800; font-size: clamp(48px, 5.4vw, 76px); line-height: 0.95; margin-bottom: 32px">Kedy sa ozvať</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 32px 40px">
+<div style="border-top: 2px solid #0E2148; padding-top: 18px"><h3 style="margin: 0 0 8px; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 800; font-size: clamp(38px, 3.3vw, 46px); line-height: 0.95">Staviate</h3><p style="margin: 0">Pred omietkami. Rúrky schováme do stien a jednotky si kúpite, až keď sa budete sťahovať.</p></div>
+<div style="border-top: 2px solid #0E2148; padding-top: 18px"><h3 style="margin: 0 0 8px; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 800; font-size: clamp(38px, 3.3vw, 46px); line-height: 0.95">Rekonštruujete</h3><p style="margin: 0">Kým sú steny a stropy otvorené. Neskôr by rúrky museli ísť po stene v lište.</p></div>
+<div style="border-top: 2px solid #0E2148; padding-top: 18px"><h3 style="margin: 0 0 8px; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 800; font-size: clamp(38px, 3.3vw, 46px); line-height: 0.95">Už bývate</h3><p style="margin: 0">Cez zimu alebo na jar. S prvými horúčavami volajú všetci naraz a na termín sa čaká dlhšie.</p></div>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1280px; margin: 0 auto; padding: clamp(44px, 7vw, 96px) clamp(20px, 4vw, 56px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 32px 80px">
+<h2 style="text-wrap: balance; margin: 0; flex: 1 1 320px; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 800; font-size: clamp(48px, 5.4vw, 76px); line-height: 0.95">Na toto sa ľudia pýtajú</h2>
+<div style="flex: 1.7 1 460px; min-width: 0; border-bottom: 2px solid #0E2148">
+<div class="qa" style="border-top: 2px solid #0E2148">
+<h3 style="margin: 0"><button type="button" aria-controls="ot0" aria-expanded="true" style="font: inherit; font-size: 20px; font-weight: 600; line-height: 1.35; text-align: left; color: inherit; background: transparent; border: 0; padding: 20px 0; width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 24px; cursor: pointer"><span>Ako dlho trvá montáž?</span><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" style="flex: none"><path d="M1 11H21" stroke="currentColor" stroke-width="3"></path><path d="M11 1V21" stroke="currentColor" stroke-width="3" class="plus"></path></svg></button></h3>
+<div class="ans" id="ot0"><div><p style="margin: 0; padding: 0 48px 24px 0; max-width: 38em">Jednu izbu zvyčajne zvládneme za jeden deň. Pri viacerých izbách alebo dlhšej trase rúrok vám presný čas povieme po obhliadke.</p></div></div>
+</div>
+<div class="qa" style="border-top: 2px solid #0E2148">
+<h3 style="margin: 0"><button type="button" aria-controls="ot1" aria-expanded="false" style="font: inherit; font-size: 20px; font-weight: 600; line-height: 1.35; text-align: left; color: inherit; background: transparent; border: 0; padding: 20px 0; width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 24px; cursor: pointer"><span>Bývam v paneláku. Potrebujem súhlas?</span><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" style="flex: none"><path d="M1 11H21" stroke="currentColor" stroke-width="3"></path><path d="M11 1V21" stroke="currentColor" stroke-width="3" class="plus"></path></svg></button></h3>
+<div class="ans" id="ot1"><div><p style="margin: 0; padding: 0 48px 24px 0; max-width: 38em">Ak má byť vonkajšia jednotka na fasáde, spravidla potrebujete súhlas nadpolovičnej väčšiny vlastníkov bytov v dome. Začnite u správcu, povie vám, aké podklady chce.</p></div></div>
+</div>
+<div class="qa" style="border-top: 2px solid #0E2148">
+<h3 style="margin: 0"><button type="button" aria-controls="ot2" aria-expanded="false" style="font: inherit; font-size: 20px; font-weight: 600; line-height: 1.35; text-align: left; color: inherit; background: transparent; border: 0; padding: 20px 0; width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 24px; cursor: pointer"><span>Nebude klíma v noci hučať?</span><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" style="flex: none"><path d="M1 11H21" stroke="currentColor" stroke-width="3"></path><path d="M11 1V21" stroke="currentColor" stroke-width="3" class="plus"></path></svg></button></h3>
+<div class="ans" id="ot2"><div><p style="margin: 0; padding: 0 48px 24px 0; max-width: 38em">Do spálne vyberáme jednotku podľa hlučnosti v nočnom režime. Vonkajšiu dávame čo najďalej od okien, vašich aj susedových.</p></div></div>
+</div>
+<div class="qa" style="border-top: 2px solid #0E2148">
+<h3 style="margin: 0"><button type="button" aria-controls="ot3" aria-expanded="false" style="font: inherit; font-size: 20px; font-weight: 600; line-height: 1.35; text-align: left; color: inherit; background: transparent; border: 0; padding: 20px 0; width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 24px; cursor: pointer"><span>Dá sa klimatizáciou aj kúriť?</span><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" style="flex: none"><path d="M1 11H21" stroke="currentColor" stroke-width="3"></path><path d="M11 1V21" stroke="currentColor" stroke-width="3" class="plus"></path></svg></button></h3>
+<div class="ans" id="ot3"><div><p style="margin: 0; padding: 0 48px 24px 0; max-width: 38em">Áno, väčšina dnešných jednotiek to vie. Najviac ju oceníte na jar a na jeseň, keď sa vám ešte neoplatí spúšťať hlavné kúrenie.</p></div></div>
+</div>
+<div class="qa" style="border-top: 2px solid #0E2148">
+<h3 style="margin: 0"><button type="button" aria-controls="ot4" aria-expanded="false" style="font: inherit; font-size: 20px; font-weight: 600; line-height: 1.35; text-align: left; color: inherit; background: transparent; border: 0; padding: 20px 0; width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 24px; cursor: pointer"><span>Môžem dostať príspevok od štátu?</span><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" style="flex: none"><path d="M1 11H21" stroke="currentColor" stroke-width="3"></path><path d="M11 1V21" stroke="currentColor" stroke-width="3" class="plus"></path></svg></button></h3>
+<div class="ans" id="ot4"><div><p style="margin: 0; padding: 0 48px 24px 0; max-width: 38em">Na tepelné čerpadlo áno, z programu Zelená domácnostiam. Na klímu, ktorá aj kúri, len v dome bez radiátorov a podlahového kúrenia. Zariadenie musí byť v zozname programu a o príspevok žiada domácnosť.</p></div></div>
+</div>
+
+</div>
+</section>
+
+<section id="dopyt" style="background: #9ADCFB">
+<div style="max-width: 1280px; margin: 0 auto; padding: clamp(44px, 7vw, 96px) clamp(20px, 4vw, 56px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px 80px">
+<div style="flex: 1 1 340px; min-width: 0"><h2 style="text-wrap: balance; margin: 0 0 16px; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 900; font-size: clamp(48px, 5.4vw, 76px); line-height: 0.88">Kde vám má chladiť?</h2><p style="margin: 0; font-size: 20px; max-width: 24em">Napíšte, čo riešite a v ktorej obci. Zavoláme vám a dohodneme obhliadku.</p><p style="margin: 14px 0 0; max-width: 26em">Jazdíme do Serede a okolia: Galanta, Šaľa, Hlohovec, Trnava.</p><p style="margin: 24px 0 0; font-size: 26px; font-weight: 700; line-height: 1.4">0900 000 000<br>info@gspcooling.sk</p></div>
+<form novalidate style="flex: 1.1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div role="group" aria-label="Čo riešite" style="display: flex; flex-direction: column; gap: 10px"><span style="font-weight: 600">Čo riešite</span><div style="display: flex; flex-wrap: wrap; gap: 8px"><button class="pick" data-n="k" type="button" aria-pressed="true" style="font: inherit; font-weight: 600; min-width: 64px; min-height: 52px; padding: 8px 20px; border-radius: 999px; border: 2px solid #0E2148; ; cursor: pointer">Klimatizácia</button><button class="pick" type="button" aria-pressed="false" style="font: inherit; font-weight: 600; min-width: 64px; min-height: 52px; padding: 8px 20px; border-radius: 999px; border: 2px solid #0E2148; ; cursor: pointer">Rekuperácia</button><button class="pick" type="button" aria-pressed="false" style="font: inherit; font-weight: 600; min-width: 64px; min-height: 52px; padding: 8px 20px; border-radius: 999px; border: 2px solid #0E2148; ; cursor: pointer">Tepelné čerpadlo</button></div></div>
+<div id="izby">
+<div role="group" aria-label="Počet izieb" style="display: flex; flex-direction: column; gap: 10px"><span style="font-weight: 600">Počet izieb</span><div style="display: flex; flex-wrap: wrap; gap: 8px"><button class="pick" type="button" aria-pressed="false" style="font: inherit; font-weight: 600; min-width: 64px; min-height: 52px; padding: 8px 20px; border-radius: 999px; border: 2px solid #0E2148; ; cursor: pointer">1</button><button class="pick" type="button" aria-pressed="true" style="font: inherit; font-weight: 600; min-width: 64px; min-height: 52px; padding: 8px 20px; border-radius: 999px; border: 2px solid #0E2148; ; cursor: pointer">2</button><button class="pick" type="button" aria-pressed="false" style="font: inherit; font-weight: 600; min-width: 64px; min-height: 52px; padding: 8px 20px; border-radius: 999px; border: 2px solid #0E2148; ; cursor: pointer">3</button><button class="pick" type="button" aria-pressed="false" style="font: inherit; font-weight: 600; min-width: 64px; min-height: 52px; padding: 8px 20px; border-radius: 999px; border: 2px solid #0E2148; ; cursor: pointer">4 a viac</button></div></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 20px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600">Meno<input type="text" name="meno" autocomplete="name" style="font: inherit; font-weight: 400; min-height: 56px; padding: 8px 20px; border: 2px solid #0E2148; border-radius: 16px; background: #FFFFFF; box-sizing: border-box; width: 100%"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600">Telefón<input type="tel" name="telefon" required autocomplete="tel" inputmode="tel" style="font: inherit; font-weight: 400; min-height: 56px; padding: 8px 20px; border: 2px solid #0E2148; border-radius: 16px; background: #FFFFFF; box-sizing: border-box; width: 100%"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; grid-column: 1 / -1">Obec<input type="text" name="obec" required autocomplete="address-level2" style="font: inherit; font-weight: 400; min-height: 56px; padding: 8px 20px; border: 2px solid #0E2148; border-radius: 16px; background: #FFFFFF; box-sizing: border-box; width: 100%"></label>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px"><span style="font-weight: 600">Fotka alebo pôdorys, ak máte</span>
+<div class="up" style="position: relative; display: flex; align-items: center; gap: 16px; min-height: 84px; box-sizing: border-box; padding: 14px 20px; border: 2px dashed #0E2148; border-radius: 16px; background: #FFFFFF; color: #0E2148">
+<input type="file" multiple accept="image/*,.pdf" aria-label="Fotka alebo pôdorys" name="fotka" class="fi" style="position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; font-size: 0">
+<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" style="flex: none"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M32 18V28a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V11a3 3 0 0 1 3-3H19"></path><path d="M5 26l8-8 7 7 4-4 7 7"></path><path d="M28 3V13M23 8H33"></path></g></svg>
+<span style="flex: 1 1 0; min-width: 0"><span style="display: block; font-weight: 600; overflow-wrap: anywhere"><span class="ft">Pridať fotku</span></span><span style="display: block; font-size: 15px; overflow-wrap: anywhere"><span class="fp">Stena, kde má klíma visieť, alebo pôdorys</span></span></span>
+<button type="button" class="fx" hidden style="position: relative; flex: none; font: inherit; font-size: 16px; font-weight: 600; min-height: 44px; padding: 8px 4px; border: 0; background: transparent; color: inherit; text-decoration: underline; text-underline-offset: 4px; cursor: pointer">Zrušiť</button>
+</div></div>
+<button type="submit" style="font: inherit; font-weight: 600; min-height: 60px; border: 0; border-radius: 999px; background: #0E2148; color: #FFFFFF; cursor: pointer">Zavolajte mi</button>
+<p style="margin: 0; font-size: 15px">Údaje použijeme len na vybavenie vášho dopytu.</p>
+</form>
+</div>
+</section>
+
+<footer style="max-width: 1280px; margin: 0 auto; padding: 32px clamp(20px, 4vw, 56px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 12px 48px; justify-content: space-between; font-size: 16px">
+<div>GSP Cooling s.&nbsp;r.&nbsp;o., Kukučínova 4852/23, 926&nbsp;01 Sereď<br>IČO 58008373, zapísaná v OR OS Trnava, oddiel Sro, vložka 65311/T</div>
+<div>Web vytvoril <a href="https://lopatka.sk">Filip Lopatka</a></div>
+</footer>
+</div></main>
+<main id="v-sub" hidden><div style="font-family: Onest, 'Onest nahrada', sans-serif; color: #0E2148; background: #FFFFFF; font-size: 18px; line-height: 1.55">
+<div style="background: #4F95F5">
+<header style="max-width: 1280px; margin: 0 auto; padding: 22px clamp(20px, 4vw, 56px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; box-sizing: border-box">
+<a href="#uvod" style="color: inherit; text-decoration: none; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-size: 32px; font-weight: 900; line-height: 1">GSP Cooling</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 17px">
+<a href="#uvod" style="color: inherit; text-decoration: none; padding: 10px 0">Úvod</a>
+<a href="#realizacie" aria-current="page" style="color: inherit; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 7px; padding: 10px 0">Realizácie</a>
+<a href="#vsetky-recenzie" style="color: inherit; text-decoration: none; padding: 10px 0">Recenzie</a>
+<a href="#dopyt" style="color: inherit; text-decoration: none; padding: 10px 0; font-weight: 700">0900 000 000</a>
+</nav>
+</header>
+<div style="max-width: 1280px; margin: 0 auto; padding: clamp(16px, 3vw, 40px) clamp(20px, 4vw, 56px) clamp(48px, 5vw, 72px); box-sizing: border-box">
+<h1 style="margin: 0; text-wrap: balance; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 900; font-size: clamp(72px, 8.6vw, 120px); line-height: 0.88">Kde už chladí</h1>
+<p style="margin: 24px 0 0; font-size: 20px; max-width: 32em">Domy a byty, v ktorých sme montovali. Pri každom nájdete, čo sme riešili a ako dlho to trvalo.</p>
+</div>
+</div>
+<section id="prace" style="max-width: 1280px; margin: 0 auto; padding: clamp(32px, 4vw, 56px) clamp(20px, 4vw, 56px) clamp(44px, 7vw, 96px); box-sizing: border-box">
+<div role="group" aria-label="Vybrať druh práce" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px">
+<button class="pick" type="button" data-f="all" aria-pressed="true" style="font: inherit; font-size: 17px; font-weight: 600; min-height: 46px; padding: 8px 18px; cursor: pointer; border: 2px solid #0E2148; border-radius: 999px; ">Všetko</button>
+<button class="pick" type="button" data-f="k" aria-pressed="false" style="font: inherit; font-size: 17px; font-weight: 600; min-height: 46px; padding: 8px 18px; cursor: pointer; border: 2px solid #0E2148; border-radius: 999px; ">Klimatizácie</button>
+<button class="pick" type="button" data-f="t" aria-pressed="false" style="font: inherit; font-size: 17px; font-weight: 600; min-height: 46px; padding: 8px 18px; cursor: pointer; border: 2px solid #0E2148; border-radius: 999px; ">Tepelné čerpadlá</button>
+<button class="pick" type="button" data-f="r" aria-pressed="false" style="font: inherit; font-size: 17px; font-weight: 600; min-height: 46px; padding: 8px 18px; cursor: pointer; border: 2px solid #0E2148; border-radius: 999px; ">Rozvody v novostavbe</button>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 40px 24px">
+<figure data-t="k" style="margin: 0"><span class="ph" style="border-radius: 20px"><img src="../assets/obyvacka-774.webp" srcset="../assets/obyvacka-480.webp 480w, ../assets/obyvacka-774.webp 774w" sizes="(max-width:700px) 92vw, 400px" data-v="../assets/obyvacka-774.webp" width="774" height="774" loading="lazy" decoding="async" alt="Nástenná klimatizácia v obývačke" style="width: 100%; height: auto; aspect-ratio: 1 / 1; display: block; object-fit: cover; border-radius: 20px; background: #E3EEFC"></span><figcaption style="margin-top: 12px"><strong style="font-size: 20px">Sereď, byt</strong><span style="display: block">Klíma do obývačky, jeden deň</span><span style="display: block; font-size: 15px">Ukážka, ilustračná fotka</span></figcaption></figure>
+<figure data-t="t" style="margin: 0"><span class="ph" style="border-radius: 20px"><img src="../assets/tepelne-cerpadlo-dom-774.webp" srcset="../assets/tepelne-cerpadlo-dom-480.webp 480w, ../assets/tepelne-cerpadlo-dom-774.webp 774w" sizes="(max-width:700px) 92vw, 400px" data-v="../assets/tepelne-cerpadlo-dom-774.webp" width="774" height="774" loading="lazy" decoding="async" alt="Tepelné čerpadlo pri vchode rodinného domu" style="width: 100%; height: auto; aspect-ratio: 1 / 1; display: block; object-fit: cover; border-radius: 20px; background: #E3EEFC"></span><figcaption style="margin-top: 12px"><strong style="font-size: 20px">Galanta, rodinný dom</strong><span style="display: block">Tepelné čerpadlo, tri dni</span><span style="display: block; font-size: 15px">Ukážka, ilustračná fotka</span></figcaption></figure>
+<figure data-t="k" style="margin: 0"><span class="ph" style="border-radius: 20px"><img src="../assets/jednotka-terasa-774.webp" srcset="../assets/jednotka-terasa-480.webp 480w, ../assets/jednotka-terasa-774.webp 774w" sizes="(max-width:700px) 92vw, 400px" data-v="../assets/jednotka-terasa-774.webp" width="774" height="774" loading="lazy" decoding="async" alt="Vonkajšia klimatizačná jednotka na terase" style="width: 100%; height: auto; aspect-ratio: 1 / 1; display: block; object-fit: cover; border-radius: 20px; background: #E3EEFC"></span><figcaption style="margin-top: 12px"><strong style="font-size: 20px">Šaľa, rodinný dom</strong><span style="display: block">Klíma do dvoch izieb, dva dni</span><span style="display: block; font-size: 15px">Ukážka, ilustračná fotka</span></figcaption></figure>
+<figure data-t="r" style="margin: 0"><span class="ph" style="border-radius: 20px"><img src="../assets/medene-rurky-800.webp" srcset="../assets/medene-rurky-480.webp 480w, ../assets/medene-rurky-800.webp 800w, ../assets/medene-rurky-1032.webp 1032w" sizes="(max-width:700px) 92vw, 400px" data-v="../assets/medene-rurky-1032.webp" width="1032" height="774" loading="lazy" decoding="async" alt="Medené rúrky v otvorenej stene pred omietkou" style="width: 100%; height: auto; aspect-ratio: 1 / 1; display: block; object-fit: cover; border-radius: 20px; background: #E3EEFC"></span><figcaption style="margin-top: 12px"><strong style="font-size: 20px">Trnava, novostavba</strong><span style="display: block">Rozvody pred omietkami, jeden deň</span><span style="display: block; font-size: 15px">Ukážka, ilustračná fotka</span></figcaption></figure>
+<figure data-t="t" style="margin: 0"><span class="ph" style="border-radius: 20px"><img src="../assets/tepelne-cerpadlo-zahrada-774.webp" srcset="../assets/tepelne-cerpadlo-zahrada-480.webp 480w, ../assets/tepelne-cerpadlo-zahrada-774.webp 774w" sizes="(max-width:700px) 92vw, 400px" data-v="../assets/tepelne-cerpadlo-zahrada-774.webp" width="774" height="774" loading="lazy" decoding="async" alt="Tepelné čerpadlo pri dome so záhradou" style="width: 100%; height: auto; aspect-ratio: 1 / 1; display: block; object-fit: cover; border-radius: 20px; background: #E3EEFC"></span><figcaption style="margin-top: 12px"><strong style="font-size: 20px">Sereď, rodinný dom</strong><span style="display: block">Tepelné čerpadlo, tri dni</span><span style="display: block; font-size: 15px">Ukážka, ilustračná fotka</span></figcaption></figure>
+<figure data-t="k" style="margin: 0"><span class="ph" style="border-radius: 20px"><img src="../assets/jednotka-mur-774.webp" srcset="../assets/jednotka-mur-480.webp 480w, ../assets/jednotka-mur-774.webp 774w" sizes="(max-width:700px) 92vw, 400px" data-v="../assets/jednotka-mur-774.webp" width="774" height="774" loading="lazy" decoding="async" alt="Vonkajšia jednotka pri tehlovom múre" style="width: 100%; height: auto; aspect-ratio: 1 / 1; display: block; object-fit: cover; border-radius: 20px; background: #E3EEFC"></span><figcaption style="margin-top: 12px"><strong style="font-size: 20px">Hlohovec, rodinný dom</strong><span style="display: block">Klíma do spálne, jeden deň</span><span style="display: block; font-size: 15px">Ukážka, ilustračná fotka</span></figcaption></figure>
+</div>
+</section>
+<section id="vsetky-recenzie" style="background: #E3EEFC">
+<div style="max-width: 1280px; margin: 0 auto; padding: clamp(44px, 7vw, 96px) clamp(20px, 4vw, 56px); box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 32px; margin-bottom: 32px"><h2 style="text-wrap: balance; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 800; font-size: clamp(48px, 5.4vw, 76px); line-height: 0.95; margin: 0">Čo hovoria zákazníci</h2><p style="margin: 0; font-weight: 600">Sem sa načítajú recenzie z Google</p></div>
+<div style="display: flex; gap: 20px; flex-wrap: wrap">
+<div style="flex: 1 0 280px; min-width: 0; box-sizing: border-box; scroll-snap-align: start; display: flex; flex-direction: column; gap: 14px; background: #FFFFFF; border-radius: 20px; padding: 24px; min-height: 190px"><svg width="118" height="22" viewBox="0 0 118 22" aria-hidden="true" style="display: block"><g fill="#1552C4" stroke="#1552C4" stroke-width="1.6" stroke-linejoin="round"><path transform="translate(0 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(24 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(48 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(72 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(96 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path></g></svg><p style="margin: 0">Prišli na čas, do obeda bolo hotovo a po sebe upratali.</p><p style="margin: auto 0 0; font-weight: 600">Ukážková recenzia<span style="display: block; font-weight: 400; font-size: 15px">Nahradí ju skutočná z Google</span></p></div>
+<div style="flex: 1 0 280px; min-width: 0; box-sizing: border-box; scroll-snap-align: start; display: flex; flex-direction: column; gap: 14px; background: #FFFFFF; border-radius: 20px; padding: 24px; min-height: 190px"><svg width="118" height="22" viewBox="0 0 118 22" aria-hidden="true" style="display: block"><g fill="#1552C4" stroke="#1552C4" stroke-width="1.6" stroke-linejoin="round"><path transform="translate(0 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(24 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(48 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(72 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(96 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path></g></svg><p style="margin: 0">Poradili nám menšiu jednotku, než sme chceli. Stačí a v spálni ju nepočuť.</p><p style="margin: auto 0 0; font-weight: 600">Ukážková recenzia<span style="display: block; font-weight: 400; font-size: 15px">Nahradí ju skutočná z Google</span></p></div>
+<div style="flex: 1 0 280px; min-width: 0; box-sizing: border-box; scroll-snap-align: start; display: flex; flex-direction: column; gap: 14px; background: #FFFFFF; border-radius: 20px; padding: 24px; min-height: 190px"><svg width="118" height="22" viewBox="0 0 118 22" aria-hidden="true" style="display: block"><g fill="#1552C4" stroke="#1552C4" stroke-width="1.6" stroke-linejoin="round"><path transform="translate(0 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(24 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(48 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(72 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(96 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path></g></svg><p style="margin: 0">Rúrky pripravili ešte pred omietkami, jednotky sme doplnili po nasťahovaní.</p><p style="margin: auto 0 0; font-weight: 600">Ukážková recenzia<span style="display: block; font-weight: 400; font-size: 15px">Nahradí ju skutočná z Google</span></p></div>
+<div style="flex: 1 0 280px; min-width: 0; box-sizing: border-box; scroll-snap-align: start; display: flex; flex-direction: column; gap: 14px; background: #FFFFFF; border-radius: 20px; padding: 24px; min-height: 190px"><svg width="118" height="22" viewBox="0 0 118 22" aria-hidden="true" style="display: block"><g fill="#1552C4" stroke="#1552C4" stroke-width="1.6" stroke-linejoin="round"><path transform="translate(0 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(24 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(48 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(72 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(96 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path></g></svg><p style="margin: 0">Klíma nám kvapkala na balkón. Vyčistili ju a je pokoj.</p><p style="margin: auto 0 0; font-weight: 600">Ukážková recenzia<span style="display: block; font-weight: 400; font-size: 15px">Nahradí ju skutočná z Google</span></p></div>
+<div style="flex: 1 0 280px; min-width: 0; box-sizing: border-box; scroll-snap-align: start; display: flex; flex-direction: column; gap: 14px; background: #FFFFFF; border-radius: 20px; padding: 24px; min-height: 190px"><svg width="118" height="22" viewBox="0 0 118 22" aria-hidden="true" style="display: block"><g fill="#1552C4" stroke="#1552C4" stroke-width="1.6" stroke-linejoin="round"><path transform="translate(0 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(24 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(48 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(72 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(96 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path></g></svg><p style="margin: 0">Zaplatili sme presne toľko, koľko bolo v ponuke.</p><p style="margin: auto 0 0; font-weight: 600">Ukážková recenzia<span style="display: block; font-weight: 400; font-size: 15px">Nahradí ju skutočná z Google</span></p></div>
+<div style="flex: 1 0 280px; min-width: 0; box-sizing: border-box; scroll-snap-align: start; display: flex; flex-direction: column; gap: 14px; background: #FFFFFF; border-radius: 20px; padding: 24px; min-height: 190px"><svg width="118" height="22" viewBox="0 0 118 22" aria-hidden="true" style="display: block"><g fill="#1552C4" stroke="#1552C4" stroke-width="1.6" stroke-linejoin="round"><path transform="translate(0 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(24 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(48 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(72 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path><path transform="translate(96 0)" d="M11 2l2.8 5.8 6.2.9-4.5 4.4 1.1 6.3L11 16.4l-5.6 3 1.1-6.3L2 8.7l6.2-.9z"></path></g></svg><p style="margin: 0">Všetko nám vysvetlili, aj ako umyť filtre.</p><p style="margin: auto 0 0; font-weight: 600">Ukážková recenzia<span style="display: block; font-weight: 400; font-size: 15px">Nahradí ju skutočná z Google</span></p></div>
+</div>
+<p style="margin: 24px 0 0"><a href="#google" style="font-weight: 600; text-underline-offset: 5px">Všetky recenzie na Google</a></p>
+</div>
+</section>
+<section style="background: #78B4F9">
+<div style="max-width: 1280px; margin: 0 auto; padding: clamp(48px, 5vw, 72px) clamp(20px, 4vw, 56px); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 48px">
+<h2 style="text-wrap: balance; font-family: 'Sofia Sans Extra Condensed', 'Sofia Sans Extra Condensed nahrada', sans-serif; font-weight: 800; font-size: clamp(48px, 5.4vw, 76px); line-height: 0.95; margin: 0; max-width: 14em">Riešite niečo podobné?</h2>
+<a href="#dopyt" style="background: #0E2148; color: #FFFFFF; border-radius: 999px; text-decoration: none; font-weight: 700; padding: 16px 28px">Dohodnúť obhliadku</a>
+</div>
+</section>
+<footer style="max-width: 1280px; margin: 0 auto; padding: 28px clamp(20px, 4vw, 56px); box-sizing: border-box; font-size: 16px; display: flex; flex-wrap: wrap; gap: 12px 48px; justify-content: space-between"><div>GSP Cooling s.&nbsp;r.&nbsp;o., Kukučínova 4852/23, 926&nbsp;01 Sereď<br>IČO 58008373, zapísaná v OR OS Trnava, oddiel Sro, vložka 65311/T</div><div>Web vytvoril <a href="https://lopatka.sk">Filip Lopatka</a></div></footer>
+</div></main>
+<a class="bar" href="#dopyt">Dohodnúť obhliadku</a>
+<div class="toast" role="status"></div>
+<dialog aria-label="Zväčšená fotka"><img alt=""><div class="lb"><span class="cap"></span><div><button type="button" data-p>Predošlá</button><button type="button" data-n>Ďalšia</button><button type="button" data-x>Zavrieť</button></div></div></dialog>
+<script>
+{
+const T={"main": "GSP Cooling, návrh C | ukážkový návrh", "sub": "Realizácie, návrh C | ukážkový návrh", "thx": "Ďakujeme, máme to.", "thx2": "Zavoláme vám a dohodneme obhliadku.", "notel": "Bez čísla vám nemáme ako zavolať."};
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const V={main:$('#v-main'),sub:$('#v-sub')};
+let tt;const toast=t=>{const e=$('.toast');e.textContent=t;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),3200)};
+
+// prepinanie uvod / realizacie a plynule posuvanie
+function show(id,smooth){
+  const sub=id==='realizacie'||id==='vsetky-recenzie',now=sub?'sub':'main',change=V[now].hidden;
+  V.main.hidden=sub;V.sub.hidden=!sub;
+  document.title=sub?T.sub:T.main;
+  const el=(id==='uvod'||id==='realizacie'||!id)?null:document.getElementById(id);
+  const y=el?el.getBoundingClientRect().top+scrollY:0;
+  scrollTo({top:y,behavior:smooth&&!change?'smooth':'instant'});
+  onScroll();
+}
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href^="#"]');if(!a)return;
+  e.preventDefault();const id=a.getAttribute('href').slice(1);
+  if(id==='google'){toast('Odkaz doplníme, keď bude založený Google firemný profil.');return}
+  if(location.hash.slice(1)!==id){try{history.pushState(null,'','#'+id)}catch(_){}}
+  show(id,true);
+});
+addEventListener('popstate',()=>show(location.hash.slice(1)));
+
+// otazky
+$$('.qa button').forEach(b=>b.addEventListener('click',()=>{
+  const o=b.getAttribute('aria-expanded')==='true';
+  $$('.qa button').forEach(x=>x.setAttribute('aria-expanded',String(x===b&&!o)));
+}));
+
+// filter realizacii
+$$('[data-f]').forEach(b=>b.addEventListener('click',()=>{
+  $$('[data-f]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  $$('#v-sub figure').forEach(f=>f.hidden=b.dataset.f!=='all'&&f.dataset.t!==b.dataset.f);
+}));
+
+// zvacsenie fotky
+const D=$('dialog');let set=[],at=0;
+const draw=()=>{const i=set[at];$('img',D).src=i.dataset.v;$('img',D).alt=i.alt;$('.cap',D).textContent=i.alt+' (ilustračná fotka)'};
+const step=n=>{at=(at+n+set.length)%set.length;draw()};
+$$('.ph img').forEach(i=>{i.tabIndex=0;i.setAttribute('role','button');i.setAttribute('aria-label','Zväčšiť fotku: '+i.alt);
+  const open=()=>{set=$$('.ph img',i.closest('section')).filter(x=>!x.closest('figure').hidden);at=set.indexOf(i);draw();D.showModal()};
+  i.addEventListener('click',open);i.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}})});
+$('[data-p]',D).onclick=()=>step(-1);$('[data-n]',D).onclick=()=>step(1);$('[data-x]',D).onclick=()=>D.close();
+D.addEventListener('click',e=>{if(e.target===D)D.close()});
+D.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+
+// formular: kontrola a podakovanie, nic neodosiela
+const form=$('form'),fi=$('.fi');
+$$('button.pick',form).forEach(b=>b.addEventListener('click',()=>{
+  const g=b.closest('[role=group]');if(g.closest('#izby'))$$('button.pick',g).forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  else b.setAttribute('aria-pressed',String(b.getAttribute('aria-pressed')!=='true'));
+  if(b.dataset.n==='k')$('#izby').hidden=b.getAttribute('aria-pressed')!=='true';
+}));
+const foto=()=>{const n=[...fi.files].map(f=>f.name);$('.ft').textContent=!n.length?'Pridať fotku':n.length===1?n[0]:n.length+(n.length<5?' súbory':' súborov');
+  $('.fp').textContent=!n.length?'Stena, kde má klíma visieť, alebo pôdorys':n.length===1?'Pridané':n.join(', ');$('.fx').hidden=!n.length};
+fi.addEventListener('change',foto);$('.fx').onclick=()=>{fi.value='';foto();fi.focus()};
+for(const t of ['dragenter','dragover'])fi.addEventListener(t,()=>$('.up').classList.add('drag'));for(const t of ['dragleave','drop'])fi.addEventListener(t,()=>$('.up').classList.remove('drag'));
+const check=i=>{const v=i.value.trim(),m=!v?(i.name==='telefon'?T.notel:'Doplňte obec.'):i.name==='telefon'&&v.replace(/\D/g,'').length<9?'Číslo je krátke, skontrolujte ho.':'';
+  const l=i.closest('label');let e=$('.err',l);if(m&&!e){e=document.createElement('span');e.className='err';e.id='e-'+i.name;l.append(e)}
+  if(e)e.textContent=m;i.setAttribute('aria-invalid',String(!!m));if(m)i.setAttribute('aria-describedby','e-'+i.name);return !m};
+$$('[required]',form).forEach(i=>i.addEventListener('input',()=>i.getAttribute('aria-invalid')==='true'&&check(i)));
+form.addEventListener('submit',e=>{e.preventDefault();
+  const bad=$$('[required]',form).filter(i=>!check(i));if(bad.length){bad[0].focus();return}
+  const d=document.createElement('div');d.className='done';d.style.cssText=form.style.cssText;d.tabIndex=-1;
+  d.innerHTML='<h3 style="margin:0;font-size:30px;line-height:1.15">'+T.thx+'</h3><p style="margin:0">'+T.thx2+'</p><p style="margin:0;font-size:15px">Toto je ukážka, dopyt sa nikam neodoslal.</p><button type="button">Vyplniť znova</button>';
+  form.hidden=true;form.after(d);d.focus({preventScroll:true});
+  $('button',d).onclick=()=>{d.remove();form.reset();foto();form.hidden=false};
+});
+
+// lista na mobile: po uvodnej casti, kym nie je vidno formular
+const bar=$('.bar'),dop=$('#dopyt');
+function onScroll(){
+  const r=dop.getBoundingClientRect(),vis=!V.main.hidden&&r.top<innerHeight;
+  bar.classList.toggle('on',scrollY>520&&!vis);
+  if(window.own)own();
+}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);
+
+show(location.hash.slice(1));
+}
+</script>
+</body>
+</html>
