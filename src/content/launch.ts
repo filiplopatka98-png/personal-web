@@ -8,6 +8,7 @@
  * OBNOVENIE CELÉHO BLOGU: nastav `ARTICLE_ALLOWLIST = null` (alebo prázdne pole).
  */
 export const ARTICLE_ALLOWLIST: string[] | null = [
+  'sk/web-bez-stylov-po-aktualizacii-elementor-cache', 'en/web-bez-stylov-po-aktualizacii-elementor-cache',
   'sk/japonsky-seo-spam-wordpress', 'en/japonsky-seo-spam-wordpress',
   'sk/ako-vyhodnotit-seo-search-console', 'en/ako-vyhodnotit-seo-search-console', 'sk/woocommerce-nejde-pridat-viac-kusov-do-kosika', 'en/woocommerce-nejde-pridat-viac-kusov-do-kosika',
   'sk/objednavkove-emaily-spam-spf-dkim-dmarc', 'en/objednavkove-emaily-spam-spf-dkim-dmarc',
