@@ -1,11 +1,11 @@
 ---
-title: "Tvorba eshopu a webu: cena na Slovensku (2026)"
+title: "Koľko stojí eshop? Tvorba eshopu a cena na Slovensku (2026)"
 date: 2026-08-08
-updated: 2026-12-03
+updated: 2026-12-22
 read: 7
 tags: ["Process"]
 excerpt: "Orientačne: firemný web od 390 €, e-shop na WooCommerce od 1 490 €, zrýchlenie existujúceho webu od 390 €. Cenu neurčuje počet stránok, ale rozsah funkcií a integrácií."
-metaDescription: "Tvorba eshopu od 1 490 €, firemný web od 390 €. Z čoho sa skladá cena, čo je v nej a prečo web za 150 € vychádza draho."
+metaDescription: "Koľko stojí eshop? Tvorba eshopu od 1 490 €, firemný web od 390 €. Z čoho sa skladá cena, čo je v nej a prečo web za 150 € vychádza draho."
 featured: false
 faq:
   - q: "Koľko stojí jednoduchá webová stránka?"

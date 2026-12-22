@@ -1,12 +1,15 @@
 ---
-title: "Shoptet alebo WooCommerce: čo sa hodí pre ktorý e-shop (2026)"
+title: "Shoptet vs WooCommerce: čo sa hodí pre ktorý e-shop (2026)"
 date: 2026-12-07
+updated: 2026-12-22
 read: 7
 tags: ["WooCommerce", "Shoptet", "E-shop"]
 excerpt: "Shoptet je prenájom e-shopu s hostingom v cene, WooCommerce vlastný systém na WordPresse. Porovnanie ceny, kontroly nad e-shopom, dát a údržby, a kedy ktorý vybrať."
-metaDescription: "Shoptet alebo WooCommerce: porovnanie ceny (Shoptet od 0 do 173,50 €/mes. bez DPH), kontroly nad e-shopom, dát a údržby. Kedy sa oplatí ktorý."
+metaDescription: "Shoptet vs WooCommerce: porovnanie ceny (Shoptet od 0 do 173,50 €/mes. bez DPH), kontroly nad e-shopom, dát a údržby. Kedy sa oplatí ktorý."
 featured: false
 faq:
+  - q: "Shoptet vs WooCommerce: čo je lepšie?"
+    a: "Ani jedno nie je lepšie vo všetkom. Shoptet sa hodí pre e-shop so štandardným predajom, kde nechceš riešiť server a údržbu. WooCommerce sa hodí, keď potrebuješ úpravy na mieru a plnú kontrolu nad dátami. Cena, kontrola, dáta a údržba sú porovnané vyššie."
   - q: "Je Shoptet lacnejší ako WooCommerce?"
     a: "Na začiatku zvyčajne áno: tarify Shoptetu sú od 0 do 173,50 € mesačne bez DPH a hosting je v cene, WooCommerce má licenciu zadarmo, ale hosting, vzhľad a nastavenie platíš zvlášť. V ďalších rokoch rozhoduje počet produktov, potrebné doplnky a to, koľko úprav na mieru potrebuješ. Porovnávaj celkové ročné náklady, nie len cenu licencie."
   - q: "Zoberie si Shoptet províziu z predaja?"
