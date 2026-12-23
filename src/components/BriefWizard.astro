@@ -50,6 +50,15 @@ const timelines = lang === 'sk' ? [
   { k: 'flex', label: 'Flexible' },
 ];
 
+// Where the lead came from — optional, sent in the e-mail as "Zdroj".
+const sources = lang === 'sk' ? {
+  label: 'Ako ste sa o mne dozvedeli?', none: 'Vyberte (nepovinné)',
+  options: ['Google', 'Odporúčanie', 'Facebook alebo Instagram', 'LinkedIn', 'Napísali ste mi e-mail', 'Web, ktorý ste robili', 'Inak'],
+} : {
+  label: 'How did you hear about me?', none: 'Choose (optional)',
+  options: ['Google', 'Recommendation', 'Facebook or Instagram', 'LinkedIn', 'You e-mailed me', 'A website you built', 'Other'],
+};
+
 // Budget filter — if a project type's starting price exceeds the chosen
 // budget ceiling, a tactful non-blocking notice appears on the next step.
 // Data-driven: adjust prices/ceilings and the rule follows.
@@ -254,6 +263,13 @@ const M = lang === 'sk' ? {
         <div class="brief-field">
           <label for="brief-company" class="brief-field-label mono">{t('brief.label.company', lang)}</label>
           <input type="text" name="company" id="brief-company" autocomplete="organization" class="brief-input" />
+        </div>
+        <div class="brief-field">
+          <label for="brief-source" class="brief-field-label mono">{sources.label}</label>
+          <select name="source" id="brief-source" class="brief-input brief-select">
+            <option value="">{sources.none}</option>
+            {sources.options.map((o) => <option value={o}>{o}</option>)}
+          </select>
         </div>
       </div>
     </fieldset>
@@ -519,6 +535,17 @@ const M = lang === 'sk' ? {
     margin-top: 6px;
     outline: none;
   }
+  .brief-select {
+    appearance: none;
+    border-radius: 0;
+    cursor: pointer;
+    padding-right: 28px;
+    background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
+    background-size: 7px 7px;
+    background-position: calc(100% - 11px) 55%, calc(100% - 4px) 55%;
+    background-repeat: no-repeat;
+  }
+  .brief-select option { color: #111; background: #fff; }
   .brief-input:focus { border-bottom-color: var(--ink); border-bottom-width: 2px; box-shadow: 0 6px 0 -3px var(--accent); }
   /* Restore a visible keyboard-focus ring (outline was suppressed above). */
   .brief-input:focus-visible { outline: none; }
@@ -942,6 +969,7 @@ const M = lang === 'sk' ? {
         Meno: val('name'),
         Email: val('email'),
         Firma: val('company') || '—',
+        Zdroj: val('source') || '—',
       };
 
       if (errorEl) { errorEl.hidden = true; errorEl.textContent = ''; }
