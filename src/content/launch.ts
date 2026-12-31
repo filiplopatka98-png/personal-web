@@ -8,6 +8,8 @@
  * OBNOVENIE CELÉHO BLOGU: nastav `ARTICLE_ALLOWLIST = null` (alebo prázdne pole).
  */
 export const ARTICLE_ALLOWLIST: string[] | null = [
+  'sk/vyprsala-domena-sk-co-robit-lehoty', 'en/vyprsala-domena-sk-co-robit-lehoty',
+  'sk/formular-odoslany-ale-email-nepride-monitoring', 'en/formular-odoslany-ale-email-nepride-monitoring',
   'sk/aktualizacie-woocommerce-co-hned-a-co-otestovat', 'en/aktualizacie-woocommerce-co-hned-a-co-otestovat',
   'sk/vyhladavanie-woocommerce-eshop-plugin-alebo-vlastne', 'en/vyhladavanie-woocommerce-eshop-plugin-alebo-vlastne',
   'sk/web-bez-stylov-po-aktualizacii-elementor-cache', 'en/web-bez-stylov-po-aktualizacii-elementor-cache',
